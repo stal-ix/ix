@@ -5,7 +5,7 @@ act
 {% endblock %}
 
 {% block version %}
-0.2.98
+0.2.99
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/nektos/act/archive/refs/tags/v{{self.version().strip()}}.tar.
 {% endblock %}
 
 {% block go_sha %}
-e5698515654b0ff37674b6c798024aade24fb21f3eaf422ecde5e05a86d42c47
+b769587c27da39f76b0a0cc99118b5accea2de45c2736c7aeb3b9641aada373f
 {% endblock %}
 
 {% block go_bins %}
