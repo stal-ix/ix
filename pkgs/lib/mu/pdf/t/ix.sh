@@ -5,12 +5,12 @@ mupdf
 {% endblock %}
 
 {% block version %}
-1.28.6
+1.28.7
 {% endblock %}
 
 {% block fetch %}
 https://mupdf.com/downloads/archive/mupdf-{{self.version().strip()}}-source.tar.gz
-dc85000640a45d90ca9b77b061f6ca67cce0c4d4fbecf8819647baf573eef101
+4052527c5064dc15033f8c2d842665afd409be520c9f52945ef703e5dec9d3ea
 {% endblock %}
 
 {% block lib_deps %}

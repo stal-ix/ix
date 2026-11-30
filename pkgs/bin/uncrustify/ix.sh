@@ -5,12 +5,12 @@ uncrustify
 {% endblock %}
 
 {% block version %}
-0.83.0
+0.84.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-{{self.version().strip()}}.tar.gz
-1d4d3ab3a991c66eb24cb0a3e690573b4882fd98bc6ec64a01c283998c20dc87
+598d8a47b2d4e162e8466d61dccfd62f72a9f3a74e58318bfc99b1d187d13733
 {% endblock %}
 
 {% block bld_libs %}

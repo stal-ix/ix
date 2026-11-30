@@ -5,7 +5,7 @@ chroma
 {% endblock %}
 
 {% block version %}
-2.27.0
+3.1.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/alecthomas/chroma/archive/refs/tags/v{{self.version().strip()
 {% endblock %}
 
 {% block go_sha %}
-207bace8475db9521c9f264db2657eba55f9b2acd886e4d07b0b5c77689beed1
+7a048e1b1af808f4dc0ebc875c40e8ec667ebd6c4b51d904cd898c23280209d2
 {% endblock %}
 
 {% block unpack %}
@@ -26,5 +26,5 @@ chroma
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/25
+bin/go/lang/27
 {% endblock %}

@@ -5,7 +5,7 @@ loki
 {% endblock %}
 
 {% block version %}
-3.7.10
+3.7.11
 {% endblock %}
 
 {% block go_tool %}
@@ -17,5 +17,5 @@ https://github.com/grafana/loki/archive/refs/tags/v{{self.version().strip()}}.ta
 {% endblock %}
 
 {% block go_sha %}
-48646fccd676b03891b6cb78e0943c501f040055b889b1652b471bb73d2a76ab
+4043d01924d94a4b751198a0ba6f9d8d18831c386fab1421e86bda946974c4ae
 {% endblock %}

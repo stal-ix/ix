@@ -5,12 +5,12 @@ sox
 {% endblock %}
 
 {% block version %}
-14.9.0
+14.9.0.1
 {% endblock %}
 
 {% block fetch %}
 https://codeberg.org/sox_ng/sox_ng/archive/sox_ng-{{self.version().strip()}}.tar.gz
-895e81fc7710e5bc02000bf337ef5f90171fa7ebfeb27575f3a2709e2be6329b
+2d263a30ca40d95f7dcf828dedf293da8310663f64eaa1ff005aeee459df79af
 {% endblock %}
 
 {% block bld_libs %}

@@ -5,12 +5,12 @@ date
 {% endblock %}
 
 {% block version %}
-3.0.5
+3.0.6
 {% endblock %}
 
 {% block fetch %}
 https://github.com/HowardHinnant/date/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-ef786edc203daec76475825640b3af247bd08e31fc52217e5ce8f76107b4bb05
+19f393877190e346ecbded5df4bbbb9bbfcc5aa57008becafeaacf5ea32d210b
 {% endblock %}
 
 {% block lib_deps %}

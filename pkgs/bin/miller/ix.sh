@@ -5,7 +5,7 @@ miller
 {% endblock %}
 
 {% block version %}
-6.22.0
+6.23.1
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/johnkerl/miller/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-5a3a2914fb8b78fa2f65708b726e5e06b653759848a41f09081a868b24c58942
+1a283a4a27ffd54be02dca5d8a7433042754b7fbc51ad0a906e5c24e885fe54c
 {% endblock %}
 
 {% block unpack %}
@@ -26,5 +26,5 @@ mlr
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/26
+bin/go/lang/27
 {% endblock %}

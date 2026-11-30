@@ -5,12 +5,12 @@ memcached
 {% endblock %}
 
 {% block version %}
-1.6.45
+1.6.46
 {% endblock %}
 
 {% block fetch %}
 https://memcached.org/files/memcached-{{self.version().strip()}}.tar.gz
-d362c64e6d8d5287153501eabf7c85b4a761432fbf53f5d7b085d0bb1653c1dd
+a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e
 {% endblock %}
 
 {% block bld_libs %}

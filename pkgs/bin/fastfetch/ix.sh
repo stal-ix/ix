@@ -5,12 +5,12 @@ fastfetch
 {% endblock %}
 
 {% block version %}
-2.71.0
+2.72.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/{{self.version().strip()}}.tar.gz
-e71d93de41e8e4b2554c36d2ae51758112a21ecf3a8c98605a2c689251e62987
+7d5964e7e91a2bc04725cf8fb7f4b0481d528e797dbf2ef60a095cc1b82123e7
 {% endblock %}
 
 {% block bld_libs %}

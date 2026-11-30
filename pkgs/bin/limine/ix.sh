@@ -5,12 +5,12 @@ limine
 {% endblock %}
 
 {% block version %}
-12.11.0
+12.11.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/limine-bootloader/limine/releases/download/v{{self.version().strip()}}/limine-{{self.version().strip()}}.tar.xz
-3c6e61c76badc70e1077cddd402e901721fdfae5756ce272f07ee54f109aa45d
+5e910a82d49cd5006d7ef4cefdeed4851d1bfb0d47429a637910399b12d852f3
 {% endblock %}
 
 {% block bld_libs %}

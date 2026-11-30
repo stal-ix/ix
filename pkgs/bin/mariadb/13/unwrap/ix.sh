@@ -5,11 +5,11 @@ MariaDB
 {% endblock %}
 
 {% block version %}
-13.1.1
+13.2.1
 {% endblock %}
 
 {% block git_sha %}
-243b2cd1dd19e89885b418d1ce2f8355da1e874627249d91c47277bdc781dd4e
+a4b71af2ba98abbe63c7cea2dd30abb5bf403b3dc4876988299d43cef999558a
 {% endblock %}
 
 {% block git_repo %}
@@ -24,7 +24,13 @@ mariadb-{{self.version().strip()}}
 find . -type l -delete
 {% endblock %}
 
+{% block cpp_defines %}
+{{super()}}
+FALLOC_FL_ZERO_RANGE=0x10
+{% endblock %}
+
 {% block patch %}
+sed -i '/# include <fcntl.h>/a # include <linux/falloc.h>' storage/innobase/log/log0log.cc
 cd libmariadb
 find . -type f | while read l; do
     sed -e 's|decimal2string|xxx_decimal2string|' \
