@@ -6658,6 +6658,7 @@ https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.80.1.tar
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.81.0.tar.gz
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.82.0.tar.gz
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.83.0.tar.gz
+https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.84.0.tar.gz
 https://github.com/unicode-org/icu/archive/refs/tags/release-70-1.tar.gz
 https://github.com/unicode-org/icu/archive/refs/tags/release-73-2.tar.gz
 https://github.com/unicode-org/icu/archive/refs/tags/release-75-1.tar.gz
