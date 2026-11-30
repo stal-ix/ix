@@ -1730,6 +1730,7 @@ https://github.com/GNOME/gtk-doc/archive/refs/tags/1.34.0.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/1.35.1.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/1.36.1.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/1.37.0.tar.gz
+https://github.com/GNOME/gtk-doc/archive/refs/tags/1.37.1.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/GTK_DOC_1_32.tar.gz
 https://github.com/GNOME/json-glib/archive/refs/tags/1.10.6.tar.gz
 https://github.com/GNOME/json-glib/archive/refs/tags/1.10.8.tar.gz
