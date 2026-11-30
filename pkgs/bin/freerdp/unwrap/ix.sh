@@ -5,12 +5,12 @@ FreeRDP
 {% endblock %}
 
 {% block version %}
-3.33.1
+3.34.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/{{self.version().strip()}}.tar.gz
-6b6da1e7217f924b033da6896e70eb4c4a447c3900d03c0d10179062f0a7d495
+a7a26f1d208a2239f010ba19b44538d872205973b9eed591c69b5573cd9f6b48
 {% endblock %}
 
 {% block bld_libs %}
