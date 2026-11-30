@@ -8012,6 +8012,7 @@ https://mupdf.com/downloads/archive/mupdf-1.27.0-source.tar.gz
 https://mupdf.com/downloads/archive/mupdf-1.28.3-source.tar.gz
 https://mupdf.com/downloads/archive/mupdf-1.28.5-source.tar.gz
 https://mupdf.com/downloads/archive/mupdf-1.28.6-source.tar.gz
+https://mupdf.com/downloads/archive/mupdf-1.28.7-source.tar.gz
 https://musl.libc.org/releases/musl-1.2.5.tar.gz
 https://musl.libc.org/releases/musl-1.2.6.tar.gz
 https://nav.dl.sourceforge.net/project/sbcl/sbcl/2.2.1/sbcl-2.2.1-source.tar.bz2
