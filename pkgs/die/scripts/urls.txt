@@ -5457,6 +5457,7 @@ https://github.com/oras-project/oras/archive/refs/tags/v1.4.0.tar.gz
 https://github.com/p-gen/smenu/archive/refs/tags/v1.3.0.tar.gz
 https://github.com/p-gen/smenu/archive/refs/tags/v1.4.0.tar.gz
 https://github.com/p-gen/smenu/archive/refs/tags/v1.5.0.tar.gz
+https://github.com/p-gen/smenu/archive/refs/tags/v1.6.0.tar.gz
 https://github.com/p11-glue/p11-kit/archive/refs/tags/0.24.0.tar.gz
 https://github.com/p11-glue/p11-kit/releases/download/0.25.10/p11-kit-0.25.10.tar.xz
 https://github.com/p11-glue/p11-kit/releases/download/0.25.4/p11-kit-0.25.4.tar.xz

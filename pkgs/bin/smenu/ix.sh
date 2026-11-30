@@ -5,12 +5,12 @@ smenu
 {% endblock %}
 
 {% block version %}
-1.5.0
+1.6.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/p-gen/smenu/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-4903990aa870ced8bea48963a5430af170ad2ba3ffc0d3418fd78970fc470a3c
+88a9679281ddfb17f4e0eeff965d7c921e5ce28d7814361a893c63dbbf789011
 {% endblock %}
 
 {% block conf_ver %}2/71{% endblock %}
