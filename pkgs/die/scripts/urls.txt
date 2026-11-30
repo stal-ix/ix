@@ -2526,6 +2526,7 @@ https://github.com/alecthomas/chroma/archive/refs/tags/v2.27.0.tar.gz
 https://github.com/alecthomas/chroma/archive/refs/tags/v2.8.0.tar.gz
 https://github.com/alecthomas/chroma/archive/refs/tags/v2.9.1.tar.gz
 https://github.com/alecthomas/chroma/archive/refs/tags/v3.0.0.tar.gz
+https://github.com/alecthomas/chroma/archive/refs/tags/v3.1.0.tar.gz
 https://github.com/altlinux/libutempter/archive/refs/tags/1.2.3-alt1.tar.gz
 https://github.com/ammen99/wf-recorder/archive/refs/tags/v0.4.1.tar.gz
 https://github.com/analogdevicesinc/libiio/archive/refs/tags/v0.26.tar.gz
