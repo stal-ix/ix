@@ -7869,6 +7869,7 @@ https://memcached.org/files/memcached-1.6.38.tar.gz
 https://memcached.org/files/memcached-1.6.39.tar.gz
 https://memcached.org/files/memcached-1.6.40.tar.gz
 https://memcached.org/files/memcached-1.6.45.tar.gz
+https://memcached.org/files/memcached-1.6.46.tar.gz
 https://mesa.freedesktop.org/archive/mesa-23.1.9.tar.xz
 https://mesa.freedesktop.org/archive/mesa-23.2.1.tar.xz
 https://mesa.freedesktop.org/archive/mesa-23.3.1.tar.xz
