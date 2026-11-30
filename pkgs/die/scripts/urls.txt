@@ -4299,6 +4299,7 @@ https://github.com/johnkerl/miller/archive/refs/tags/v6.15.0.tar.gz
 https://github.com/johnkerl/miller/archive/refs/tags/v6.21.0.tar.gz
 https://github.com/johnkerl/miller/archive/refs/tags/v6.22.0.tar.gz
 https://github.com/johnkerl/miller/archive/refs/tags/v6.23.0.tar.gz
+https://github.com/johnkerl/miller/archive/refs/tags/v6.23.1.tar.gz
 https://github.com/johnsonjh/OpenVi/archive/refs/tags/7.4.23.tar.gz
 https://github.com/johnsonjh/OpenVi/archive/refs/tags/7.4.24.tar.gz
 https://github.com/johnsonjh/OpenVi/archive/refs/tags/7.4.25.tar.gz
