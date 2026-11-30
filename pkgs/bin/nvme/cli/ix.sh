@@ -5,12 +5,12 @@ nvme-cli
 {% endblock %}
 
 {% block version %}
-3.2
+3.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/linux-nvme/nvme-cli/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-8ad36c9fe68a01e73e0dd542afdc38cc51309ed185fa9b80e4b0a8c61831a235
+41cb53ccc6aa2c7678fefef5a047f7920f0c31dee34e3cc96ea4389d236d6fe5
 {% endblock %}
 
 {% block bld_libs %}
