@@ -13,7 +13,7 @@ https://github.com/p-gen/smenu/archive/refs/tags/v{{self.version().strip()}}.tar
 88a9679281ddfb17f4e0eeff965d7c921e5ce28d7814361a893c63dbbf789011
 {% endblock %}
 
-{% block conf_ver %}2/71{% endblock %}
+{% block conf_ver %}2/73{% endblock %}
 
 {% block bld_libs %}
 lib/c
