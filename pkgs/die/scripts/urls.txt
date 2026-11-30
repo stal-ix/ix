@@ -1224,6 +1224,7 @@ https://ftp.gnu.org/gnu/wget/wget2-2.3.0.tar.gz
 https://ftp.gnu.org/gnu/which/which-2.21.tar.gz
 https://ftp.gnu.org/gnu/which/which-2.23.tar.gz
 https://ftp.gnu.org/gnu/which/which-2.25.tar.gz
+https://ftp.gnu.org/gnu/which/which-2.26.tar.gz
 https://ftp.gnu.org/pub/gnu/classpath/classpath-0.93.tar.gz
 https://ftp.gnu.org/pub/gnu/classpath/classpath-0.99.tar.gz
 https://ftp.gnu.org/pub/gnu/gettext/gettext-0.21.1.tar.gz
