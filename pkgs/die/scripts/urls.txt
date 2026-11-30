@@ -2141,6 +2141,7 @@ https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.2.3.tar.gz
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.2.4.tar.gz
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.3.0.tar.gz
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.5.2.tar.gz
+https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.5.3.tar.gz
 https://github.com/NetworkConfiguration/openresolv/archive/refs/tags/v3.13.2.tar.gz
 https://github.com/NetworkConfiguration/openresolv/archive/refs/tags/v3.14.0.tar.gz
 https://github.com/NetworkConfiguration/openresolv/archive/refs/tags/v3.14.1.tar.gz
