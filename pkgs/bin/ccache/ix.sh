@@ -5,12 +5,12 @@ ccache
 {% endblock %}
 
 {% block version %}
-4.14.3
+4.14.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/ccache/ccache/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-f769f9e3ad7fc9e8faf68bcc4f63ba52f246df49bb378924b2529d6f05b76161
+48fae9e7d0bffbf58ed7995527875578d30d7f4c54784c9357ac669577bdb6d3
 {% endblock %}
 
 {% block bld_libs %}
