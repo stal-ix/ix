@@ -2906,6 +2906,7 @@ https://github.com/celluloid-player/celluloid/archive/refs/tags/v0.30.tar.gz
 https://github.com/charmbracelet/freeze/archive/refs/tags/v0.2.2.tar.gz
 https://github.com/charmbracelet/glow/archive/refs/tags/v2.1.1.tar.gz
 https://github.com/charmbracelet/glow/archive/refs/tags/v3.0.0.tar.gz
+https://github.com/charmbracelet/glow/archive/refs/tags/v3.1.0.tar.gz
 https://github.com/charmbracelet/gum/archive/refs/tags/v0.14.5.tar.gz
 https://github.com/charmbracelet/gum/archive/refs/tags/v2.0.0.tar.gz
 https://github.com/charmbracelet/gum/archive/refs/tags/v2.0.1.tar.gz
