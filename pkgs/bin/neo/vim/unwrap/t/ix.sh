@@ -5,12 +5,12 @@ neovim
 {% endblock %}
 
 {% block version %}
-0.12.6
+0.12.7
 {% endblock %}
 
 {% block fetch %}
 https://github.com/neovim/neovim/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-8629fdc5eb951daf89a76f68cad12f2f1e03fab0d539150ba3fe6d177d254b7f
+9cf5b3019131c9394ac4dcf3599ff332872ad351c75e1eef3c6868dc521370e5
 {% endblock %}
 
 {% block bld_libs %}
