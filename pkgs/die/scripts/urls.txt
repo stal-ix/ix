@@ -1593,6 +1593,7 @@ https://github.com/Dr-Noob/cpufetch/archive/refs/tags/v1.07.tar.gz
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.10.1.tar.gz
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.11.0.tar.gz
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.12.6.tar.gz
+https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.12.7.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/js_v4.0.4.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.0.0.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.2.0.tar.gz
