@@ -392,6 +392,7 @@ https://cdn.openbsd.org/pub/OpenBSD/OpenNTPD/openntpd-7.9p1.tar.gz
 https://cmocka.org/files/1.1/cmocka-1.1.7.tar.xz
 https://cmocka.org/files/1.1/cmocka-1.1.8.tar.xz
 https://cmocka.org/files/2.0/cmocka-2.0.2.tar.xz
+https://cmocka.org/files/2.0/cmocka-2.0.3.tar.xz
 https://code.videolan.org/videolan/libbluray/-/archive/1.4.0/libbluray-1.4.0.tar.bz2
 https://code.videolan.org/videolan/libbluray/-/archive/1.5.1/libbluray-1.5.1.tar.bz2
 https://code.videolan.org/videolan/libplacebo/-/archive/v7.349.0/libplacebo-v7.349.0.tar.bz2
