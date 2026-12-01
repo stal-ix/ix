@@ -5,12 +5,12 @@ libwacom
 {% endblock %}
 
 {% block version %}
-2.20.0
+2.20.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-{{self.version().strip()}}/libwacom-{{self.version().strip()}}.tar.xz
-370b45b5e05a91960df0aeb9c9481ae05846aab92ab2d4ec66945a0da4216888
+1749b71f2df795ed4823ff42bb1c46bc98a67d82db6450030736e5a404d75c47
 {% endblock %}
 
 {% block lib_deps %}
