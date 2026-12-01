@@ -385,6 +385,7 @@ https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.3.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.4.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.5.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.6.tar.xz
+https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.tar.xz
 https://cdn.openbsd.org/pub/OpenBSD/OpenNTPD/openntpd-6.8p1.tar.gz
 https://cdn.openbsd.org/pub/OpenBSD/OpenNTPD/openntpd-7.9p1.tar.gz
@@ -1592,6 +1593,7 @@ https://github.com/Dr-Noob/cpufetch/archive/refs/tags/v1.07.tar.gz
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.10.1.tar.gz
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.11.0.tar.gz
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.12.6.tar.gz
+https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v0.12.7.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/js_v4.0.4.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.0.0.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.2.0.tar.gz
@@ -1662,6 +1664,7 @@ https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.32.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.32.2.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.33.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.33.1.tar.gz
+https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.34.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.4.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.5.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.5.1.tar.gz
@@ -1729,6 +1732,7 @@ https://github.com/GNOME/gtk-doc/archive/refs/tags/1.34.0.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/1.35.1.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/1.36.1.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/1.37.0.tar.gz
+https://github.com/GNOME/gtk-doc/archive/refs/tags/1.37.1.tar.gz
 https://github.com/GNOME/gtk-doc/archive/refs/tags/GTK_DOC_1_32.tar.gz
 https://github.com/GNOME/json-glib/archive/refs/tags/1.10.6.tar.gz
 https://github.com/GNOME/json-glib/archive/refs/tags/1.10.8.tar.gz
@@ -1927,7 +1931,7 @@ https://github.com/KhronosGroup/SPIRV-Cross/archive/refs/tags/vulkan-sdk-1.4.321
 https://github.com/KhronosGroup/SPIRV-Cross/archive/refs/tags/vulkan-sdk-1.4.357.0.tar.gz
 https://github.com/KhronosGroup/SPIRV-Cross/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz
 https://github.com/KhronosGroup/SPIRV-Headers/archive/29981f65241605e08b0ede4cfeb999fe3b723c6a.tar.gz
-https://github.com/KhronosGroup/SPIRV-Headers/archive/cb42dec3830d3ac67fa449ecdc0c0f73d5e74498.tar.gz
+https://github.com/KhronosGroup/SPIRV-Headers/archive/5c6004e758e0c80185ef2cee93ae5c10fa342a5b.tar.gz
 https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/sdk-1.3.250.0.tar.gz
 https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/sdk-1.3.261.1.tar.gz
 https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.3.268.0.tar.gz
@@ -1948,6 +1952,7 @@ https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v21.1.12
 https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v22.1.7.tar.gz
 https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v23.1.2.tar.gz
 https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v23.1.3.tar.gz
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v23.1.4.tar.gz
 https://github.com/KhronosGroup/SPIRV-Tools/archive/0d6fd73ca73830ccab5fa1f00ed5ed40124e2c55.zip
 https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/sdk-1.3.261.1.zip
 https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/v2023.2.tar.gz
@@ -2139,6 +2144,7 @@ https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.2.3.tar.gz
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.2.4.tar.gz
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.3.0.tar.gz
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.5.2.tar.gz
+https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v10.5.3.tar.gz
 https://github.com/NetworkConfiguration/openresolv/archive/refs/tags/v3.13.2.tar.gz
 https://github.com/NetworkConfiguration/openresolv/archive/refs/tags/v3.14.0.tar.gz
 https://github.com/NetworkConfiguration/openresolv/archive/refs/tags/v3.14.1.tar.gz
@@ -3647,6 +3653,7 @@ https://github.com/gohugoio/hugo/archive/refs/tags/v0.168.0.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.169.0.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.170.0.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.170.1.tar.gz
+https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.0.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r27.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r31.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r32.tar.gz
@@ -4681,6 +4688,7 @@ https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.14.tar.gz
 https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.16.tar.gz
 https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.18.tar.gz
 https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.20.tar.gz
+https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.22.tar.gz
 https://github.com/libsdl-org/SDL/releases/download/release-2.28.3/SDL2-2.28.3.tar.gz
 https://github.com/libsdl-org/SDL/releases/download/release-2.28.4/SDL2-2.28.4.tar.gz
 https://github.com/libsdl-org/SDL/releases/download/release-2.28.5/SDL2-2.28.5.tar.gz
@@ -4819,6 +4827,7 @@ https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.16.1/libwaco
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.17.0/libwacom-2.17.0.tar.xz
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.19.1/libwacom-2.19.1.tar.xz
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.20.0/libwacom-2.20.0.tar.xz
+https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.20.1/libwacom-2.20.1.tar.xz
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.8.0/libwacom-2.8.0.tar.xz
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.9.0/libwacom-2.9.0.tar.xz
 https://github.com/lite-xl/lite-xl/archive/refs/tags/v2.1.1.tar.gz
@@ -5038,6 +5047,7 @@ https://github.com/microsoft/mimalloc/archive/refs/tags/v3.6.0.tar.gz
 https://github.com/microsoft/mimalloc/archive/refs/tags/v3.6.1.tar.gz
 https://github.com/microsoft/mimalloc/archive/refs/tags/v3.7.0.tar.gz
 https://github.com/microsoft/mimalloc/archive/refs/tags/v3.7.1.tar.gz
+https://github.com/microsoft/mimalloc/archive/refs/tags/v3.7.2.tar.gz
 https://github.com/microsoft/msquic/archive/refs/tags/v2.2.2.tar.gz
 https://github.com/microsoft/msquic/archive/refs/tags/v2.2.3.tar.gz
 https://github.com/microsoft/msquic/archive/refs/tags/v2.2.4.tar.gz
@@ -6214,6 +6224,7 @@ https://github.com/simdutf/simdutf/archive/refs/tags/v9.3.2.tar.gz
 https://github.com/simdutf/simdutf/archive/refs/tags/v9.3.3.tar.gz
 https://github.com/simdutf/simdutf/archive/refs/tags/v9.4.0.tar.gz
 https://github.com/simdutf/simdutf/archive/refs/tags/v9.5.0.tar.gz
+https://github.com/simdutf/simdutf/archive/refs/tags/v9.5.1.tar.gz
 https://github.com/sivel/speedtest-cli/archive/refs/tags/v2.1.3.tar.gz
 https://github.com/skarnet/execline/archive/refs/tags/v2.10.0.0.tar.gz
 https://github.com/skarnet/execline/archive/refs/tags/v2.9.4.0.tar.gz

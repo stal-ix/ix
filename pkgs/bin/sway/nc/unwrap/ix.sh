@@ -5,12 +5,12 @@ SwayNotificationCenter
 {% endblock %}
 
 {% block version %}
-0.12.6
+0.12.7
 {% endblock %}
 
 {% block fetch %}
 https://github.com/ErikReider/SwayNotificationCenter/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-0c844eb5c9524f924495bd4145e5db575096de36f3ec87fb37e4c1ed6eacb897
+eb9bf1a6731815431faa4a1745242a6fb86db880bbae74c32daf58a787e22009
 {% endblock %}
 
 {% block patch %}

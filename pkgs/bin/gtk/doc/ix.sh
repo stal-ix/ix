@@ -5,12 +5,12 @@ gtk-doc
 {% endblock %}
 
 {% block version %}
-1.37.0
+1.37.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/GNOME/gtk-doc/archive/refs/tags/{{self.version().strip()}}.tar.gz
-3059675f07bb5a6b1f92011add493494abd03b64c3e988cc0bc26a1cf44b51c9
+29288f600a9f1f228ca74191cfdd0061e795800d9a9b43a5eebaa9dd38714284
 {% endblock %}
 
 {% block bld_libs %}

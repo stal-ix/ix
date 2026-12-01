@@ -5,12 +5,12 @@ dhcpcd
 {% endblock %}
 
 {% block version %}
-10.5.2
+10.5.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/NetworkConfiguration/dhcpcd/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-6040a01c69a17dc166d350f6dacf8444ab1e1945481bc84ff50d7ca74364b78d
+b68bf57dc0cccf444ee1dca522a07f0547c5c78eca8649193a4cc490eac462d2
 {% endblock %}
 
 {% block bld_libs %}

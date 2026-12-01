@@ -5,12 +5,12 @@ simdutf
 {% endblock %}
 
 {% block version %}
-9.5.0
+9.5.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/simdutf/simdutf/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-833a71de6224a3370e7116af1a2c2e666a6a9efe63c41198e6197f7e047674b3
+c04207d091ad016f2b770f54b27987b9180e4dc303e758b990e7573d28eefa0d
 {% endblock %}
 
 {% block lib_deps %}

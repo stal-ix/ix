@@ -1,2 +1,2 @@
-https://github.com/KhronosGroup/SPIRV-Headers/archive/cb42dec3830d3ac67fa449ecdc0c0f73d5e74498.tar.gz
-117010e525fe36b1ce006e0e58a6e0a3b415aabc9179d912b92737f41f3f994f
+https://github.com/KhronosGroup/SPIRV-Headers/archive/5c6004e758e0c80185ef2cee93ae5c10fa342a5b.tar.gz
+cc1bdb9d3ecee75c00eab4e60387909d27152ec5f13ac928ee984ae952b6f70c
