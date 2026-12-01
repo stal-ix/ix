@@ -3152,6 +3152,7 @@ https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.23.tar.gz
 https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.24.tar.gz
 https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.25.tar.gz
 https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.26.tar.gz
+https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.27.tar.gz
 https://github.com/editorconfig/editorconfig-core-c/archive/refs/tags/v0.12.10.tar.gz
 https://github.com/editorconfig/editorconfig-core-c/archive/refs/tags/v0.12.11.tar.gz
 https://github.com/editorconfig/editorconfig-core-c/archive/refs/tags/v0.12.6.tar.gz

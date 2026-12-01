@@ -5,12 +5,12 @@ libdeflate
 {% endblock %}
 
 {% block version %}
-1.26
+1.27
 {% endblock %}
 
 {% block fetch %}
 https://github.com/ebiggers/libdeflate/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-bba03fffc5538576213675ce6968fcff6ce2e67d82e4d5febea2d05f9f13cf85
+ba2050017be82bac2b18b0bb0e27f1991fc2365cbe5ad5582e05371c617ab1cb
 {% endblock %}
 
 {% block lib_deps %}
