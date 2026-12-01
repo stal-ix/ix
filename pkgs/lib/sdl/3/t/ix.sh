@@ -5,12 +5,12 @@ SDL
 {% endblock %}
 
 {% block version %}
-3.4.20
+3.4.22
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libsdl-org/SDL/archive/refs/tags/release-{{self.version().strip()}}.tar.gz
-5cb56d4223a41283f3c2baf6f1263fba171692409ae405a50417a7c8e7e28deb
+57f2e10625fcc9190e3393d1c28dc9162e86c72414c50fff679d3e3c3519c349
 {% endblock %}
 
 {% block lib_deps %}
