@@ -3,8 +3,8 @@
 # noauto
 
 {% block fetch %}
-https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n4.4.8.tar.gz
-533bf9dd1b07134558490743c12aaf5b3ba3b521a46862b9c3fd764c2d3dd2b2
+https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n4.4.9.tar.gz
+97210120cd8281c29675e3840865a47332ce98413db73d075d2bbf324c80f8f5
 {% endblock %}
 
 {% block lib_deps %}
