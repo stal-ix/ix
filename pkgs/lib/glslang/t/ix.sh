@@ -5,12 +5,12 @@ glslang
 {% endblock %}
 
 {% block version %}
-16.6.0
+16.7.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KhronosGroup/glslang/archive/refs/tags/{{self.version().strip()}}.tar.gz
-9c09b901149c729df745057dafa815278aaa101b84d2b6e14f16a42de52f97f2
+68b6beb0d4575fdac61b0530a46a427993543124f751fd08954048b4bf6ec04e
 {% endblock %}
 
 {% block bld_tool %}

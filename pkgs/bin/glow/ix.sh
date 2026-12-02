@@ -5,7 +5,7 @@ glow
 {% endblock %}
 
 {% block version %}
-3.0.0
+3.1.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/charmbracelet/glow/archive/refs/tags/v{{self.version().strip(
 {% endblock %}
 
 {% block go_sha %}
-5b4d842c651c6b2e28522c2c24d05f7fc62bb744892fe6917dbc644595978bb0
+d14d408f21f31d63da2c94d0c7c57d6c0fb8e756bc6ada7b3bc8485ff953484f
 {% endblock %}
 
 {% block go_bins %}

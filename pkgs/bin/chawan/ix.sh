@@ -2,12 +2,12 @@
 
 {% block pkg_name %}chawan{% endblock %}
 {% block version %}
-0.5.3
+0.5.4
 {% endblock %}
 
 {% block fetch %}
 https://git.sr.ht/~bptato/chawan/archive/v{{self.version().strip()}}.tar.gz
-f0f287b5aaf32ad3987c85a107bfc3452d4ea21eeac03a9fe7286a00f4b101f1
+2be3e06668664e981569c22167543e61cd6ed1a3b114dbcbda6679020eb82ef9
 {% endblock %}
 
 {% block bld_tool %}

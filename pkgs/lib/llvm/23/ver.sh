@@ -1,2 +1,2 @@
-https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.6.tar.gz
-66b37a51976c46ad86f49a2304c4dfd64be971f858846dfffaa8a32632474bb8
+https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.7.tar.gz
+c1ae583704cd0dbe66cc4face8b5ce4c1a0e2424cc019812cea5c2fb739ccea2

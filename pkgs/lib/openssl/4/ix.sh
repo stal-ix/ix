@@ -7,12 +7,12 @@ openssl
 {% endblock %}
 
 {% block version %}
-4.1.0
+4.1.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/openssl/openssl/archive/refs/tags/openssl-{{self.version().strip()}}.tar.gz
-2a54158eb6861c07cefc92f1a1d68b12d5ecc0883d53c61a092995b221c7d5fe
+70c2ff20924032ca78f1fb312dcc80f85e7c20c9c8f034a1b1be1a0fa65fb723
 {% endblock %}
 
 {% block env %}

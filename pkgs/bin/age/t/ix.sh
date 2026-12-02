@@ -5,7 +5,7 @@ age
 {% endblock %}
 
 {% block version %}
-1.3.2
+1.4.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,9 +13,9 @@ https://github.com/FiloSottile/age/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-9eb2714b4c7ac59539a5ef0d62e9cf48a8a3d05b5cd3cd68a304ff216b397f51
+383ed89f8544c1d057a8b6b644bac851c45bcc604609e38cd58d07ee4fc28587
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/26
+bin/go/lang/27
 {% endblock %}

@@ -5,12 +5,12 @@ wpa_supplicant
 {% endblock %}
 
 {% block version %}
-2.12
+2.12.1
 {% endblock %}
 
 {% block fetch %}
 https://w1.fi/releases/wpa_supplicant-{{self.version().strip()}}.tar.gz
-08e23937e16d0155e55cab2b51f51fbe10d80a1aa91c4e15442645059b737ef6
+0685fa6cdc89e22e0c90d94f6ae90b12c8f52dbfc41178d61336950e3c8d23da
 {% endblock %}
 
 {% block bld_libs %}
