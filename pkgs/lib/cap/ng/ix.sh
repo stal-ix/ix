@@ -5,12 +5,12 @@ libcap-ng
 {% endblock %}
 
 {% block version %}
-0.9.6
+1.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-399040138e0ca62fa2bcabd63da9af4431a246ef7a654561a0ca3cb00010a539
+c6d1d1bff16023846300bf73b6b06339a1c0753a9c0557500bc3d71e7764f865
 {% endblock %}
 
 {% block lib_deps %}
