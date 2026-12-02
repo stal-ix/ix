@@ -5,12 +5,12 @@ linux-pam
 {% endblock %}
 
 {% block version %}
-1.7.3
+1.7.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/linux-pam/linux-pam/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-29c2a93f819a62ba981f695b03fe00550b49ce7ae5c5342edaaf860687fbb1a0
+5020001fda50a8af0de8a6e1a9b446d07d4488a3c4d3e4d3460d222548530ac6
 {% endblock %}
 
 {% block bld_tool %}

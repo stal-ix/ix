@@ -4827,6 +4827,7 @@ https://github.com/linux-pam/linux-pam/archive/refs/tags/v1.7.0.tar.gz
 https://github.com/linux-pam/linux-pam/archive/refs/tags/v1.7.1.tar.gz
 https://github.com/linux-pam/linux-pam/archive/refs/tags/v1.7.2.tar.gz
 https://github.com/linux-pam/linux-pam/archive/refs/tags/v1.7.3.tar.gz
+https://github.com/linux-pam/linux-pam/archive/refs/tags/v1.7.4.tar.gz
 https://github.com/linux-ras/sysfsutils/archive/refs/tags/v2.1.1.tar.gz
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.10.0/libwacom-2.10.0.tar.xz
 https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.11.0/libwacom-2.11.0.tar.xz
