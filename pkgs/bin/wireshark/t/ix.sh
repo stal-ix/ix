@@ -42,6 +42,10 @@ lib/ng/http/2
 lib/xiph/speex/dsp
 {% endblock %}
 
+{% block cpp_defines %}
+file_error=wtap_file_error
+{% endblock %}
+
 {% block cmake_flags %}
 USE_STATIC=ON
 ENABLE_DEBUG=OFF
