@@ -4363,6 +4363,7 @@ https://github.com/jovanlanik/gtklock/archive/refs/tags/v5.0.0.tar.gz
 https://github.com/jovanlanik/gtklock/archive/refs/tags/v5.0.1.tar.gz
 https://github.com/jstedfast/gmime/archive/refs/tags/3.2.13.tar.gz
 https://github.com/jstedfast/gmime/archive/refs/tags/3.2.15.tar.gz
+https://github.com/jstedfast/gmime/archive/refs/tags/3.2.16.tar.gz
 https://github.com/jtanx/libclipboard/archive/refs/tags/v1.1.tar.gz
 https://github.com/jtheoof/swappy/archive/refs/tags/v1.5.1.tar.gz
 https://github.com/jtheoof/swappy/archive/refs/tags/v1.7.1.tar.gz
