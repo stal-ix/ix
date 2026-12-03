@@ -39,5 +39,5 @@ USE_CPU_AFFINITY=0
 {% endblock %}
 
 {% block patch %}
-sed -e 's|dlopen|dlopenxxx|g' -i src/tools.c
+sed -e 's|dlopen|dlopenxxx|g' -i src/sym.c
 {% endblock %}
