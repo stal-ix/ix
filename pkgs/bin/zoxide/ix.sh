@@ -5,7 +5,7 @@ zoxide
 {% endblock %}
 
 {% block version %}
-0.10.0
+0.11.0
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v{{self.version().strip(
 {% endblock %}
 
 {% block cargo_sha %}
-377753db6d70fdb0b51cfa76e4880c8b8db36fc2ef395a23f22cb8cc33bc7eca
+49d72295881583d513c9d50ecd4c20a3649812d2af868c8367a57320bc124a95
 {% endblock %}
 
 {% block cargo_bins %}

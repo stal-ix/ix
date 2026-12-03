@@ -2517,6 +2517,7 @@ https://github.com/adsr/mle/archive/refs/tags/v1.7.2.tar.gz
 https://github.com/adsr/mle/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/afify/sfm/archive/refs/tags/v0.4.tar.gz
 https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.10.0.tar.gz
+https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.11.0.tar.gz
 https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.9.9.tar.gz
 https://github.com/akamai/re2g/archive/refs/tags/v0.1.35.tar.gz
 https://github.com/akheron/jansson/archive/refs/tags/v2.14.1.tar.gz
