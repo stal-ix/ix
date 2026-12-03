@@ -5,12 +5,12 @@ wireshark
 {% endblock %}
 
 {% block version %}
-4.6.10
+5.0.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/wireshark/wireshark/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-c271e8d2569fe170bddcf7434fbee8fa20781ecade9e9d6173f00c2215c9061b
+b98e45e079cb4c8eaba720fc63d24970b7137e0c24c827d34866649b944bc8fc
 {% endblock %}
 
 {% block bld_libs %}
