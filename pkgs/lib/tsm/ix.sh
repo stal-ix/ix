@@ -5,12 +5,12 @@ libtsm
 {% endblock %}
 
 {% block version %}
-4.8.0
+4.8.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/kmscon/libtsm/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-50811e9e94fc798eb5dcbaff20f81067c942ec47f329f91bbe4caeb35a61ff05
+575e5da39c7fb90f6f40f4978cd4405e973401edac98160524fcb810ee82719c
 {% endblock %}
 
 {% block lib_deps %}

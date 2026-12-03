@@ -5,12 +5,12 @@ vim
 {% endblock %}
 
 {% block version %}
-9.2.1448
+9.2.1456
 {% endblock %}
 
 {% block fetch %}
 https://github.com/vim/vim/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-e483c63f0be58183033a7d818566eb9eef172ba768bf9cee64db416508794736
+6a60dc54f19f4b3aa68273c411c5e0206bc794ee4f39a0e5c1ad620ed1574378
 {% endblock %}
 
 {% block unpack %}

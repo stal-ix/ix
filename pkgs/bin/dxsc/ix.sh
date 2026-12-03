@@ -7,7 +7,7 @@ DirectXShaderCompiler
 {% endblock %}
 
 {% block version %}
-1.10.2605.37
+1.10.2611
 {% endblock %}
 
 {% block git_repo %}
@@ -19,7 +19,7 @@ v{{self.version().strip()}}
 {% endblock %}
 
 {% block git_sha %}
-94601b00a8147c5c6a6453fd5909d5e751a52b9021dd4eaef4555c5dd7072a6d
+6b59ea41d7775d336aba7bcb6bf96ae94be66974af105b57dc3080a434764493
 {% endblock %}
 
 {% block git_refine %}

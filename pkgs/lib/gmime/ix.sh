@@ -5,12 +5,12 @@ gmime
 {% endblock %}
 
 {% block version %}
-3.2.15
+3.2.16
 {% endblock %}
 
 {% block fetch %}
 https://github.com/jstedfast/gmime/archive/refs/tags/{{self.version().strip()}}.tar.gz
-06662db189ce56782c23c7c4adfebfa512350c2fa9514f0d551df42c7f940076
+73e75ce7b1364c995b3054b4cf2c37d05b49d5638593fdc305d435919d8bac0c
 {% endblock %}
 
 {% block conf_ver %}2/71{% endblock %}

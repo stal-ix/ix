@@ -393,6 +393,7 @@ https://cmocka.org/files/1.1/cmocka-1.1.7.tar.xz
 https://cmocka.org/files/1.1/cmocka-1.1.8.tar.xz
 https://cmocka.org/files/2.0/cmocka-2.0.2.tar.xz
 https://cmocka.org/files/2.0/cmocka-2.0.3.tar.xz
+https://cmocka.org/files/2.0/cmocka-2.0.4.tar.xz
 https://code.videolan.org/videolan/libbluray/-/archive/1.4.0/libbluray-1.4.0.tar.bz2
 https://code.videolan.org/videolan/libbluray/-/archive/1.5.1/libbluray-1.5.1.tar.bz2
 https://code.videolan.org/videolan/libplacebo/-/archive/v7.349.0/libplacebo-v7.349.0.tar.bz2
@@ -2258,6 +2259,7 @@ https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.6.6.tar.gz
 https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.6.7.tar.gz
 https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.6.8.tar.gz
 https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.6.9.tar.gz
+https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.7.10.tar.gz
 https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.7.6.tar.gz
 https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.7.7.tar.gz
 https://github.com/OpenVPN/openvpn/archive/refs/tags/v2.7.8.tar.gz
@@ -2515,6 +2517,7 @@ https://github.com/adsr/mle/archive/refs/tags/v1.7.2.tar.gz
 https://github.com/adsr/mle/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/afify/sfm/archive/refs/tags/v0.4.tar.gz
 https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.10.0.tar.gz
+https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.11.0.tar.gz
 https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.9.9.tar.gz
 https://github.com/akamai/re2g/archive/refs/tags/v0.1.35.tar.gz
 https://github.com/akheron/jansson/archive/refs/tags/v2.14.1.tar.gz
@@ -3114,6 +3117,7 @@ https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.25.2.tar.gz
 https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.26.0.tar.gz
 https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.26.2.tar.gz
 https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.26.3.tar.gz
+https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.27.0.tar.gz
 https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.9.1.tar.gz
 https://github.com/dosbox-staging/dosbox-staging/archive/refs/tags/v0.81.0.tar.gz
 https://github.com/dosbox-staging/dosbox-staging/archive/refs/tags/v0.81.2.tar.gz
@@ -4294,6 +4298,7 @@ https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.65.1.tar.gz
 https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.66.1.tar.gz
 https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.66.2.tar.gz
 https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.66.3.tar.gz
+https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.67.0.tar.gz
 https://github.com/jhawthorn/fzy/archive/refs/tags/1.0.tar.gz
 https://github.com/jhawthorn/fzy/archive/refs/tags/1.1.tar.gz
 https://github.com/jiixyj/epoll-shim/archive/refs/tags/v0.0.20240608.tar.gz
@@ -4361,6 +4366,7 @@ https://github.com/jovanlanik/gtklock/archive/refs/tags/v5.0.0.tar.gz
 https://github.com/jovanlanik/gtklock/archive/refs/tags/v5.0.1.tar.gz
 https://github.com/jstedfast/gmime/archive/refs/tags/3.2.13.tar.gz
 https://github.com/jstedfast/gmime/archive/refs/tags/3.2.15.tar.gz
+https://github.com/jstedfast/gmime/archive/refs/tags/3.2.16.tar.gz
 https://github.com/jtanx/libclipboard/archive/refs/tags/v1.1.tar.gz
 https://github.com/jtheoof/swappy/archive/refs/tags/v1.5.1.tar.gz
 https://github.com/jtheoof/swappy/archive/refs/tags/v1.7.1.tar.gz
@@ -4429,6 +4435,7 @@ https://github.com/kmscon/kmscon/archive/refs/tags/v10.1.0.tar.gz
 https://github.com/kmscon/kmscon/archive/refs/tags/v10.1.1.tar.gz
 https://github.com/kmscon/kmscon/archive/refs/tags/v10.1.2.tar.gz
 https://github.com/kmscon/libtsm/archive/refs/tags/v4.8.0.tar.gz
+https://github.com/kmscon/libtsm/archive/refs/tags/v4.8.1.tar.gz
 https://github.com/knik0/faac/archive/refs/tags/1_30.tar.gz
 https://github.com/knik0/faac/archive/refs/tags/faac-1.31.1.tar.gz
 https://github.com/knik0/faac/archive/refs/tags/faac-1.31.tar.gz
@@ -6878,6 +6885,8 @@ https://github.com/vim/vim/archive/refs/tags/v9.2.1421.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1434.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1439.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1448.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1453.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1456.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/1.3.1.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/2.0.0.tar.gz
 https://github.com/vmt/udis86/archive/refs/tags/v1.7.2.tar.gz
@@ -6967,6 +6976,7 @@ https://github.com/wireshark/wireshark/archive/refs/tags/v4.4.7.tar.gz
 https://github.com/wireshark/wireshark/archive/refs/tags/v4.4.9.tar.gz
 https://github.com/wireshark/wireshark/archive/refs/tags/v4.6.10.tar.gz
 https://github.com/wireshark/wireshark/archive/refs/tags/v4.6.9.tar.gz
+https://github.com/wireshark/wireshark/archive/refs/tags/v5.0.0.tar.gz
 https://github.com/wlrfx/scenefx/archive/refs/tags/0.1.tar.gz
 https://github.com/wlrfx/scenefx/archive/refs/tags/0.5.tar.gz
 https://github.com/wmww/gtk-layer-shell/archive/refs/tags/v0.10.0.tar.gz
@@ -7366,6 +7376,7 @@ https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.4/libslirp-v4.9.4.t
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.5/libslirp-v4.9.5.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.6/libslirp-v4.9.6.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.7/libslirp-v4.9.7.tar.bz2
+https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.bz2
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.90.1/upower-v1.90.1.tar.bz2
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.90.10/upower-v1.90.10.tar.bz2
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.90.7/upower-v1.90.7.tar.bz2
@@ -7764,6 +7775,7 @@ https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.56.tar.bz2
 https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.58.tar.bz2
 https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.59.tar.bz2
 https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2
+https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2
 https://golang.org/dl/go1.4-bootstrap-20170531.tar.gz
 https://hewlettpackard.github.io/wireless-tools/wireless_tools.29.tar.gz
 https://hg.sr.ht/~scoopta/wofi/archive/v1.2.4.tar.gz
@@ -8130,6 +8142,7 @@ https://poppler.freedesktop.org/poppler-26.08.0.tar.xz
 https://poppler.freedesktop.org/poppler-26.09.0.tar.xz
 https://poppler.freedesktop.org/poppler-26.10.0.tar.xz
 https://poppler.freedesktop.org/poppler-26.11.0.tar.xz
+https://poppler.freedesktop.org/poppler-26.12.0.tar.xz
 https://potrace.sourceforge.net/download/1.16/potrace-1.16.tar.gz
 https://pwmt.org/projects/zathura-djvu/download/zathura-djvu-0.2.10.tar.xz
 https://pwmt.org/projects/zathura-djvu/download/zathura-djvu-0.2.9.tar.xz
@@ -8560,6 +8573,7 @@ https://www.haproxy.org/download/3.4/src/haproxy-3.4.5.tar.gz
 https://www.haproxy.org/download/3.4/src/haproxy-3.4.7.tar.gz
 https://www.haproxy.org/download/3.4/src/haproxy-3.4.8.tar.gz
 https://www.haproxy.org/download/3.4/src/haproxy-3.4.9.tar.gz
+https://www.haproxy.org/download/3.5/src/haproxy-3.5.0.tar.gz
 https://www.ibiblio.org/pub/Linux/libs/graphics/t1lib-5.1.2.tar.gz
 https://www.inf.puc-rio.br/~roberto/lpeg/lpeg-1.1.0.tar.gz
 https://www.iozone.org/src/current/iozone3_494.tgz

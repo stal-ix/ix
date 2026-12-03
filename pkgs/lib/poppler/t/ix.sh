@@ -5,12 +5,12 @@ poppler
 {% endblock %}
 
 {% block version %}
-26.11.0
+26.12.0
 {% endblock %}
 
 {% block fetch %}
 https://poppler.freedesktop.org/poppler-{{self.version().strip()}}.tar.xz
-41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb
+1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024
 {% endblock %}
 
 {% block lib_deps %}
