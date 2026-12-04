@@ -92,6 +92,7 @@ pypy/module/_codecs/locale_codec.c
 {# pypy vendors expat and renames every XML_* to PyExpat_XML_* through
    pyexpatns.h, so this clashes with nothing and is the only place
    those symbols can come from #}
+pypy/module/pyexpat/src/expat/xcs.c
 pypy/module/pyexpat/src/expat/xmlparse.c
 pypy/module/pyexpat/src/expat/xmlrole.c
 pypy/module/pyexpat/src/expat/xmltok.c

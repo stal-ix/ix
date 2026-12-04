@@ -5,12 +5,12 @@ shaderc
 {% endblock %}
 
 {% block version %}
-2026.4
+2026.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/google/shaderc/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-f06ce5bcca94e5df7f34e115743597d0ad2e13c5fe9213c67dc8c76031241947
+3fc77a44b18ab866009575675fb0cfd0c2953677d78d78e99b787f898c8b0d4b
 {% endblock %}
 
 {% block lib_deps %}

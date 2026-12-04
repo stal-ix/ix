@@ -5,7 +5,7 @@ jujutsu
 {% endblock %}
 
 {% block version %}
-0.47.1
+0.48.0
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/martinvonz/jj/archive/refs/tags/v{{self.version().strip()}}.t
 {% endblock %}
 
 {% block cargo_sha %}
-d0778bbec8a890a119dfa000fa3d1414d7962451a649ed4c207fd8520aa9ea75
+cf9d442ccec5d881227d7ec5960a75ceac5b3622ad3f4392b90a83f1312fc78c
 {% endblock %}
 
 {% block unpack %}

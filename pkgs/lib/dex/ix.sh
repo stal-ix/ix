@@ -5,12 +5,12 @@ libdex
 {% endblock %}
 
 {% block version %}
-1.2.0
+1.2.1
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.gnome.org/GNOME/libdex/-/archive/{{self.version().strip()}}/libdex-{{self.version().strip()}}.tar.bz2
-0b3b12403ddeac30e5a18ba84010099e2986c07547cc714aeb7ed3b5de40c60c
+c1b99ae56a2ff5e37e20ea2d16af4c1012ad8f24a65a284c607275686601d3b7
 {% endblock %}
 
 {% block lib_deps %}

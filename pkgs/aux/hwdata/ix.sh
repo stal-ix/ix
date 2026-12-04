@@ -5,12 +5,12 @@ hwdata
 {% endblock %}
 
 {% block version %}
-0.413
+0.414
 {% endblock %}
 
 {% block fetch %}
 https://github.com/vcrhonek/hwdata/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-5a71ab7a48c668ef912fcfdbec046949087019f8dd7fb967445d36fbeb778350
+553944a95d4ffedab13745a16a9fa552394f05b273b4a8318b11b0d456b23159
 {% endblock %}
 
 {% block configure %}
