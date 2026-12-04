@@ -1,7 +1,7 @@
 {% extends '//die/c/cmake.sh' %}
 
 {% block version %}
-133
+134
 {% endblock %}
 
 {% block pkg_name %}
@@ -10,7 +10,7 @@ binaryen
 
 {% block fetch %}
 https://github.com/WebAssembly/binaryen/archive/refs/tags/version_{{self.version().strip()}}.tar.gz
-2f3e3d9edc56751499571da073a8a81943ca3fcbc08a945d2c619a7a1d4eb88b
+009e0f68a5a9a688f56c78e0af1610b47cfb7439d7e2eee7791deb63c8eddbcd
 {% endblock %}
 
 {% block bld_libs %}
