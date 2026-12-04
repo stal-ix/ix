@@ -5,12 +5,12 @@ libsrtp
 {% endblock %}
 
 {% block version %}
-2.8.2
+2.8.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/cisco/libsrtp/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-02e8326e12381e27a205ded888a803c6ff55ec7be170cd5e5506251f731fee92
+dd658603493bfca0c66acee174c9655083a267f56f69d92a9d931300eb21b059
 {% endblock %}
 
 {% block lib_deps %}
