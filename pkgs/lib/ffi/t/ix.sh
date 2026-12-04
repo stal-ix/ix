@@ -5,12 +5,12 @@ libffi
 {% endblock %}
 
 {% block version %}
-3.8.2
+3.8.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libffi/libffi/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-613aa7d9f09d1971d67377389a67f833328d5b2d9d9eed621a328e00e1d37df3
+06eacd3a1ff757683b29985b2515e313a6aff09946f8ed56e07da77a2153943f
 {% endblock %}
 
 {% block lib_deps %}
