@@ -5,12 +5,12 @@ xz
 {% endblock %}
 
 {% block version %}
-5.8.4
+5.8.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/tukaani-project/xz/releases/download/v{{self.version().strip()}}/xz-{{self.version().strip()}}.tar.gz
-0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9
+7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789
 {% endblock %}
 
 {% block lib_deps %}
