@@ -5,12 +5,12 @@ mpg123
 {% endblock %}
 
 {% block version %}
-1.34.0
+1.34.1
 {% endblock %}
 
 {% block fetch %}
 https://downloads.sourceforge.net/project/mpg123/mpg123/{{self.version().strip()}}/mpg123-{{self.version().strip()}}.tar.bz2
-1973178986722c26d960ff706607fa409f657c06fba33b085cdf86e76a495e57
+e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad
 {% endblock %}
 
 {% block lib_deps %}
