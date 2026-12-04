@@ -2963,6 +2963,7 @@ https://github.com/cli/cli/archive/refs/tags/v2.103.3.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.104.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.105.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.106.0.tar.gz
+https://github.com/cli/cli/archive/refs/tags/v2.106.1.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.14.4.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.72.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.73.0.tar.gz
