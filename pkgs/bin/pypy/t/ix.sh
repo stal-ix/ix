@@ -75,9 +75,13 @@ lib/c/dl
 {% endblock %}
 
 {% block patch %}
-{# vmprof's libbacktrace wants dl_iterate_phdr and a live dynamic section #}
+{# vmprof's libbacktrace wants dl_iterate_phdr and a live dynamic section.
+   Since 8.1.1 the shadow stack has its own setup_stack() path, so disable
+   both it and the sampling profiler to select the DummyVMProf fallback. #}
 sed -e 's|IS_SUPPORTED = (|IS_SUPPORTED = False and (|' \
+    -e 's|STACK_SUPPORTED = True|STACK_SUPPORTED = False|' \
     -i rpython/rlib/rvmprof/cintf.py
+grep -n 'SUPPORTED = ' rpython/rlib/rvmprof/cintf.py
 
 {# PyPy renames its vendored expat.h to __expat.h, but the new
    hash_table.h added with Expat 2.8.5 still uses the original name. #}
