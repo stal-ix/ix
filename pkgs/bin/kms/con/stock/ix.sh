@@ -5,12 +5,12 @@ kmscon
 {% endblock %}
 
 {% block version %}
-10.1.2
+10.1.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/kmscon/kmscon/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-ba683806d517b1dfc9cfbca0e9d5c2653b62d1fbf41918c00fa1d5c837626044
+e4695251af0ea8584bcd9eb5e426ecdee4b2ef76fb826a9e39c56fc482021e9e
 {% endblock %}
 
 {% block bld_libs %}
