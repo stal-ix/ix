@@ -5,12 +5,12 @@ librevenge
 {% endblock %}
 
 {% block version %}
-0.0.6
+0.0.7
 {% endblock %}
 
 {% block fetch %}
 https://downloads.sourceforge.net/project/libwpd/librevenge/librevenge-{{self.version().strip()}}/librevenge-{{self.version().strip()}}.tar.xz
-19eacf5ce55d7fe6a990a45142589cdf7da0c7b68701797f133482cb44f189fa
+8ffaf60e29ba53a2becb662502987044d718cd5a79ee0dee173a8839b0f31360
 {% endblock %}
 
 {% block lib_deps %}
