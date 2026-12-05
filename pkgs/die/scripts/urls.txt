@@ -1389,6 +1389,7 @@ https://git.openldap.org/openldap/openldap/-/archive/LMDB_0.9.33/openldap-LMDB_0
 https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.1/openldap-LMDB_1.0.1.tar.bz2
 https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.2/openldap-LMDB_1.0.2.tar.bz2
 https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.3/openldap-LMDB_1.0.3.tar.bz2
+https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.4/openldap-LMDB_1.0.4.tar.bz2
 https://git.pwmt.org/pwmt/girara/-/archive/0.4.0/girara-0.4.0.tar.bz2
 https://git.pwmt.org/pwmt/girara/-/archive/0.4.1/girara-0.4.1.tar.bz2
 https://git.pwmt.org/pwmt/girara/-/archive/0.4.2/girara-0.4.2.tar.bz2
@@ -5591,6 +5592,7 @@ https://github.com/pg83/s3/archive/refs/tags/32.tar.gz
 https://github.com/pg83/s3/archive/refs/tags/34.tar.gz
 https://github.com/pg83/s3/archive/refs/tags/35.tar.gz
 https://github.com/pg83/samogon/archive/refs/tags/7.tar.gz
+https://github.com/pg83/samogon/archive/refs/tags/8.tar.gz
 https://github.com/pg83/sbase/archive/refs/tags/v1.tar.gz
 https://github.com/pg83/shitty/archive/refs/tags/18.tar.gz
 https://github.com/pg83/shutil/archive/refs/tags/v1.tar.gz
