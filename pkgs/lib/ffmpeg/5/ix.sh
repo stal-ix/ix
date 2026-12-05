@@ -7,10 +7,10 @@ ffmpeg
 {% endblock %}
 
 {% block version %}
-5.1.10
+5.1.11
 {% endblock %}
 
 {% block fetch %}
 https://ffmpeg.org/releases/ffmpeg-{{self.version().strip()}}.tar.xz
-392306d6fc45dab0e9e0ea55381e071842e83a2fb31d320aeda40477a7766293
+e64f1d22416723f672da97db6f962d04e778f1826e46992d7ae10314d09ec999
 {% endblock %}
