@@ -5,12 +5,12 @@ vte
 {% endblock %}
 
 {% block version %}
-0.84.2
+0.84.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/GNOME/vte/archive/refs/tags/{{self.version().strip()}}.tar.gz
-d4fc847ef0c322de3ed5d12f4e5071a8443cb4ec7a1db90cd5e646b875cd2fea
+4f6ead5a2ec41ac2cbd2a46d4b4e6765e180a310748a6bcc81b00be101e17aed
 {% endblock %}
 
 {% block lib_deps %}
