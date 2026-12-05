@@ -5,12 +5,12 @@ redis
 {% endblock %}
 
 {% block version %}
-8.12.0
+8.12.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/redis/redis/archive/refs/tags/{{self.version().strip()}}.tar.gz
-07e2477372566acf587e32c1abc8af088ad901fb2c725388ec9a5bef29c47319
+dd744f4526db575422fe2c36f8444c4c23c5d20ed7ba472be08f2d66d98ada42
 {% endblock %}
 
 {% block bld_libs %}
