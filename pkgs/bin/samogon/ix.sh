@@ -5,11 +5,11 @@ bin/go/lang/25
 {% endblock %}
 
 {% block go_url %}
-https://github.com/pg83/samogon/archive/refs/tags/7.tar.gz
+https://github.com/pg83/samogon/archive/refs/tags/8.tar.gz
 {% endblock %}
 
 {% block go_sha %}
-6c4cabe69f2a65639443d1f501abca2a71c8685caa62562a2b5425b3302583e2
+abe3c5e4ad68ee6234fe0f662bbbf29367b478c9e783d18031b0d1d272fc8ed7
 {% endblock %}
 
 {% block go_bins %}
