@@ -5826,6 +5826,7 @@ https://github.com/qpdf/qpdf/archive/refs/tags/v12.1.0.tar.gz
 https://github.com/qpdf/qpdf/archive/refs/tags/v12.2.0.tar.gz
 https://github.com/qpdf/qpdf/archive/refs/tags/v12.4.1.tar.gz
 https://github.com/qpdf/qpdf/archive/refs/tags/v12.4.2.tar.gz
+https://github.com/qpdf/qpdf/archive/refs/tags/v12.4.3.tar.gz
 https://github.com/qt/qt5compat/archive/refs/tags/v6.12.0.tar.gz
 https://github.com/qt/qt5compat/archive/refs/tags/v6.12.1.tar.gz
 https://github.com/qt/qt5compat/archive/refs/tags/v6.5.2.tar.gz
