@@ -5,12 +5,12 @@ tor
 {% endblock %}
 
 {% block version %}
-0.4.9.16
+0.4.9.18
 {% endblock %}
 
 {% block fetch %}
 https://deb.debian.org/debian/pool/main/t/tor/tor_{{self.version().strip()}}.orig.tar.gz
-6180e193152f4525bdca5475168419b2a2035b963c3c60162a187f86e6160e48
+d40321e3b9fadd8783e2c9d1606586592f2c65184b1c6e81d1fbe3fd586cdc59
 {% endblock %}
 
 {% block bld_libs %}
