@@ -13,6 +13,8 @@ https://deb.debian.org/debian/pool/main/t/tor/tor_{{self.version().strip()}}.ori
 d40321e3b9fadd8783e2c9d1606586592f2c65184b1c6e81d1fbe3fd586cdc59
 {% endblock %}
 
+{% block conf_ver %}2/71{% endblock %}
+
 {% block bld_libs %}
 lib/c
 lib/z
