@@ -5,7 +5,7 @@ hugo
 {% endblock %}
 
 {% block version %}
-0.171.0
+0.171.1
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/gohugoio/hugo/archive/refs/tags/v{{self.version().strip()}}.t
 {% endblock %}
 
 {% block go_sha %}
-3fcf101114f7a913a215ad123910e94b84d8b0af2fc3b7b99539b9244be5707f
+37ebfcd36098e86e1124c8fe9a793f7f954789a03518d9403d31c0f8a888007c
 {% endblock %}
 
 {% block go_refine %}
