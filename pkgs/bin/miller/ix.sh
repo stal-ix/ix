@@ -5,7 +5,7 @@ miller
 {% endblock %}
 
 {% block version %}
-6.23.1
+6.24.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/johnkerl/miller/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-1a283a4a27ffd54be02dca5d8a7433042754b7fbc51ad0a906e5c24e885fe54c
+c2219787a9fdd87ab120e9f4ddb0e1fb9ca59a0cd5785537de7839de7d5bda6e
 {% endblock %}
 
 {% block unpack %}
