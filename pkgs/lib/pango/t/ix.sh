@@ -5,12 +5,12 @@ pango
 {% endblock %}
 
 {% block version %}
-1.58.3
+1.59.0
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.gnome.org/GNOME/pango/-/archive/{{self.version().strip()}}/pango-{{self.version().strip()}}.tar.bz2
-ca1da75b4bc6f94c7630776ee531b25cc5bec35e0a56137f6d385abfa5b1325e
+713e3a588c2e903e9442bb88e87968c53bdca798d4aa26ee0518bcbc3fbc20d8
 {% endblock %}
 
 {% block lib_deps %}
