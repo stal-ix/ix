@@ -5,12 +5,12 @@ z3
 {% endblock %}
 
 {% block version %}
-5.4.2
+5.5.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/Z3Prover/z3/archive/refs/tags/z3-{{self.version().strip()}}.tar.gz
-3b9192890bf758a46744061bb05222112b21d61c97c7966f31451d6c4c4c7c71
+9de78863789c12a2ff50e6498634aee51590b022593cddbf03c5b645c53c9ff2
 {% endblock %}
 
 {% block bld_libs %}
