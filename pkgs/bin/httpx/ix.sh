@@ -5,7 +5,7 @@ httpx
 {% endblock %}
 
 {% block version %}
-1.13.0
+1.13.1
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/projectdiscovery/httpx/archive/refs/tags/v{{self.version().st
 {% endblock %}
 
 {% block go_sha %}
-68f9c92edefac305881e4d8f21a901bede955681650be0ffffe20b96ac216cca
+5a0ef72ba4ec81423455794caeab35d1418a71a6d9fd8870b685eb0fbe744a20
 {% endblock %}
 
 {% block unpack %}
