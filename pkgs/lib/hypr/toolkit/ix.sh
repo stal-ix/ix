@@ -5,12 +5,12 @@ hyprtoolkit
 {% endblock %}
 
 {% block version %}
-0.7.0
+0.8.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/hyprwm/hyprtoolkit/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-7dc82a531537fd068f51110fa49c4cab01f3419d9e2cb8c2c2f2e8c49e26bcde
+9dc546ec22210bd0a3a3b4b0dff9418fd322ab63b9a8f6205e81fef302e1b8f3
 {% endblock %}
 
 {% block lib_deps %}
