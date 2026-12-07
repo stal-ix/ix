@@ -17,6 +17,7 @@ https://github.com/hyprwm/hyprgraphics/archive/refs/tags/v{{self.version().strip
 lib/c
 lib/c++
 lib/jxl
+lib/gif
 lib/jpeg
 lib/webp
 lib/spng
