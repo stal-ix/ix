@@ -1083,4 +1083,5 @@ bin/java/17
 bin/java/21
 bin/java/25
 lib/str(kind=lib)
+bin/anti/gravity/cli/wrap
 {% endblock %}
