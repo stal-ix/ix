@@ -5,12 +5,12 @@ graphviz
 {% endblock %}
 
 {% block version %}
-16.1.2
+16.1.3
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.com/graphviz/graphviz/-/archive/{{self.version().strip()}}/graphviz-{{self.version().strip()}}.tar.bz2
-3b4788642c123657fd1b3e177dc31e4948f6c334dfdaee3ade73927554d7746c
+bf89c809b144a35ef4241ed4ed9e97104d3e116fedc92c0e52319b2abfde1a24
 {% endblock %}
 
 {% block make_no_thrs %}

@@ -5,7 +5,7 @@ resvg
 {% endblock %}
 
 {% block version %}
-0.50.0
+0.51.0
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/RazrFalcon/resvg/archive/refs/tags/v{{self.version().strip()}
 {% endblock %}
 
 {% block cargo_sha %}
-2cf551fcd882b046cffee9164ad2a4ee2e6f11f079be9eb2abeccf7baef8d984
+c6fd13cba1b96003a47db7adc25c8782e9fc1774dc2c3e8090199fb5c485547c
 {% endblock %}
 
 {% block unpack %}

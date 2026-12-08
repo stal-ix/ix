@@ -5,7 +5,7 @@ syncthing
 {% endblock %}
 
 {% block version %}
-2.1.7
+2.2.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/syncthing/syncthing/releases/download/v{{self.version().strip
 {% endblock %}
 
 {% block go_sha %}
-a3484b83af9450a75988b51ad4a88ff9b664a0cf7db297e25067fc68fa45bf55
+c4668eb3db093ced2f705b135df6c2a02985a9930821012cef6b4dc11d53da91
 {% endblock %}
 
 {% block unpack %}

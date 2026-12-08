@@ -5,12 +5,12 @@ libgcrypt
 {% endblock %}
 
 {% block version %}
-1.12.4
+1.12.5
 {% endblock %}
 
 {% block fetch %}
 https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-{{self.version().strip()}}.tar.bz2
-d77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e
+e44f3071bd66b6b06b7982af42bef28001984f7ea240f9fa74b575202686cbdd
 {% endblock %}
 
 {% block lib_deps %}

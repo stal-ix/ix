@@ -47,6 +47,10 @@ shut_up
 {% endblock %}
 
 {% block patch %}
+# Backport upstream fix for the Hyprgraphics::CImage name clash.
+patch -p1 <<'EOF'
+{% include 'hyprgraphics-0.8.patch' %}
+EOF
 sed -e 's|190100|10005000|' \
     -i src/renderer/widgets/IWidget.cpp
 sed -i 's/return m_pSeat;/return !!m_pSeat;/' src/core/Seat.cpp

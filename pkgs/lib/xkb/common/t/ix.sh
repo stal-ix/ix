@@ -5,12 +5,12 @@ libxkbcommon
 {% endblock %}
 
 {% block version %}
-1.13.2
+1.13.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-{{self.version().strip()}}.tar.gz
-acc4d5f7c3cbba5f9f8d08d8bdbeede84ecede46792f47929aa9321873385528
+b50339154ec5351fe985cfa874cd3367e1e656b2688a1f23f3ed856fbb94d6f2
 {% endblock %}
 
 {% block bld_tool %}

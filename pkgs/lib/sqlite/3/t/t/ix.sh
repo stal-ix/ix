@@ -5,7 +5,7 @@ sqlite
 {% endblock %}
 
 {% block version %}
-3.54.1
+3.55.0
 {% endblock %}
 
 {% block sqlite_ver %}
@@ -14,7 +14,7 @@ sqlite
 
 {% block fetch %}
 https://www.sqlite.org/2026/sqlite-autoconf-{{self.sqlite_ver().strip()}}.tar.gz
-926ef8d3eab93fbf6e06011901273eec076b25594a4e1cdadd50c987f4f6d64e
+1d9c4569215c99f8e8e1c4a8aa405a89105de45bb1ce010a6bfba9dfa74049e8
 {% endblock %}
 
 {% block lib_deps %}

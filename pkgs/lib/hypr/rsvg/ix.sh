@@ -32,6 +32,7 @@ struct RsvgRectangle {
     double dy;
 };
 
+#define rsvg_handle_set_stylesheet(a, b, c, d) false
 #define rsvg_handle_render_document(a, b, c, d) false
 EOF
 {% endblock %}

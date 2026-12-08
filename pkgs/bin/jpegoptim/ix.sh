@@ -5,12 +5,12 @@ jpegoptim
 {% endblock %}
 
 {% block version %}
-1.5.6
+1.5.7
 {% endblock %}
 
 {% block fetch %}
 https://github.com/tjko/jpegoptim/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-661a808dfffa933d78c6beb47a2937d572b9f03e94cbaaab3d4c0d72f410e9be
+2a445c03ec6cd9d0b2474ae2db039ff0a54554ebcf44e69e41d86c3e821dae92
 {% endblock %}
 
 {% block bld_libs %}

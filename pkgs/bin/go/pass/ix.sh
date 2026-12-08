@@ -5,7 +5,7 @@ gopass
 {% endblock %}
 
 {% block version %}
-1.17.5
+1.17.7
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/gopasspw/gopass/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-ee10c90e7729a3a0b7fcb7179c6d233fdbbc13c758455cdd89625b680325d37f
+1e10e2a8053e58f9a7f1f5c01dd65841a266c5c6da4d4be06280d6b9b2a5bfa9
 {% endblock %}
 
 {% block go_bins %}

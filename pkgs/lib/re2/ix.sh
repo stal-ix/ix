@@ -5,12 +5,12 @@ re2
 {% endblock %}
 
 {% block version %}
-2025-11-05
+2026-12-08
 {% endblock %}
 
 {% block fetch %}
 https://github.com/google/re2/archive/refs/tags/{{self.version().strip().replace('.', '-')}}.tar.gz
-87f6029d2f6de8aa023654240a03ada90e876ce9a4676e258dd01ea4c26ffd67
+d1f900f69d85bf46f5c3245b447d19f1830cc0d965bc8a5554545489d5244e0e
 {% endblock %}
 
 {% block lib_deps %}
