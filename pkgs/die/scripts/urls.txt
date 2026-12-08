@@ -3687,6 +3687,7 @@ https://github.com/gohugoio/hugo/archive/refs/tags/v0.170.0.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.170.1.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.0.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.1.tar.gz
+https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.2.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r27.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r31.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r32.tar.gz
