@@ -5,7 +5,7 @@ gdu
 {% endblock %}
 
 {% block version %}
-5.39.0
+6.0.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/dundee/gdu/archive/refs/tags/v{{self.version().strip()}}.tar.
 {% endblock %}
 
 {% block go_sha %}
-b76f0fc6bcc4e5c4d3ffa2e2c81accf907781ec946d31e1743fe41697a3bb7e4
+cb650a586c4dc86c9b1d714b481cf1d48c8166ba17f3d6d47f78e1385938b3db
 {% endblock %}
 
 {% block unpack %}
