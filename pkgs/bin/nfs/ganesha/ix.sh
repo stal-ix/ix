@@ -5,7 +5,7 @@ nfs-ganesha
 {% endblock %}
 
 {% block version %}
-15.13
+15.14
 {% endblock %}
 
 {% block git_repo %}
@@ -17,7 +17,7 @@ V{{self.version().strip()}}
 {% endblock %}
 
 {% block git_sha %}
-70bb4814b9d264155c39021a4417f10c85c4dd227ca970223e8f4a3f72592a40
+a1137f962ac8ef45e2f74d78750e7ed9f3dbada9c0b02cf977bca216b8475268
 {% endblock %}
 
 {% block bld_libs %}
