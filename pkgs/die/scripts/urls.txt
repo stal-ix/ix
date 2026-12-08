@@ -3792,6 +3792,7 @@ https://github.com/google/re2/archive/refs/tags/2025-07-22.tar.gz
 https://github.com/google/re2/archive/refs/tags/2025-08-05.tar.gz
 https://github.com/google/re2/archive/refs/tags/2025-08-12.tar.gz
 https://github.com/google/re2/archive/refs/tags/2025-11-05.tar.gz
+https://github.com/google/re2/archive/refs/tags/2026-12-08.tar.gz
 https://github.com/google/shaderc/archive/refs/tags/v2023.6.tar.gz
 https://github.com/google/shaderc/archive/refs/tags/v2023.7.tar.gz
 https://github.com/google/shaderc/archive/refs/tags/v2023.8.tar.gz
