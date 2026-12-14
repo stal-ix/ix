@@ -2354,6 +2354,7 @@ https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.4.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.6.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.7.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.8.tar.gz
+https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.9.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.9.6.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.9.7.tar.gz
 https://github.com/Samsung/rlottie/archive/refs/tags/v0.2.tar.gz
