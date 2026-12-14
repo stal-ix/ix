@@ -5,12 +5,12 @@ valgrind
 {% endblock %}
 
 {% block version %}
-3.28.0
+3.28.1
 {% endblock %}
 
 {% block fetch %}
 https://sourceware.org/pub/valgrind/valgrind-{{self.version().strip()}}.tar.bz2
-9f7a18d128f05d3a80fea53e6953f34aad7200a425ceaee46099a8a798a7dd9c
+7e3b7a78a2a98bb66152568307c6ada34fa792f5a284d4b684b8dabae508edcb
 {% endblock %}
 
 {% block bld_libs %}
