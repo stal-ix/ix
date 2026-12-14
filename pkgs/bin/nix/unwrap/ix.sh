@@ -5,12 +5,12 @@ nix
 {% endblock %}
 
 {% block version %}
-2.36.0
+2.36.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/NixOS/nix/archive/refs/tags/{{self.version().strip()}}.tar.gz
-9e1efb11f65046ea2b02d2a57c07369e354ac619938d638051fff083fcdc5be3
+e760d76c5a4ee3435b307d2d0ed7a98998ee686a68eab4a5001be644445f8994
 {% endblock %}
 
 {% block bld_libs %}
