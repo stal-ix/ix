@@ -2540,6 +2540,7 @@ https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.3.0.tar.gz
 https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.3.1.tar.gz
 https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.3.2.tar.gz
 https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.4.0.tar.gz
+https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.5.2.tar.gz
 https://github.com/adsr/mle/archive/refs/tags/v1.7.2.tar.gz
 https://github.com/adsr/mle/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/afify/sfm/archive/refs/tags/v0.4.tar.gz
