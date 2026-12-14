@@ -1538,6 +1538,7 @@ https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.76.2.tar.gz
 https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.77.0.tar.gz
 https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.84.1.tar.gz
 https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.86.0.tar.gz
+https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.87.1.tar.gz
 https://github.com/Aetf/kmscon/archive/refs/tags/v9.0.0.tar.gz
 https://github.com/Aetf/kmscon/archive/refs/tags/v9.1.0.tar.gz
 https://github.com/Aetf/libtsm/archive/refs/tags/v4.0.2.tar.gz
