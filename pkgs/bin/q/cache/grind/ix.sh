@@ -5,12 +5,12 @@ kcachegrind
 {% endblock %}
 
 {% block version %}
-26.08.3
+26.12.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KDE/kcachegrind/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-3ebfcb34072710ed921b908d4b22d4dea72a198846dafdb689bdd0bacdb9cf7f
+f2b58523273fafe3cae8d93477adaee37b4cc9204251ce6eeafc5b2fcd61dbc5
 {% endblock %}
 
 {% block bld_libs %}
