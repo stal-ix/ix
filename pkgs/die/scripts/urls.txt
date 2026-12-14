@@ -6107,6 +6107,7 @@ https://github.com/rrthomas/enchant/releases/download/v2.8.14/enchant-2.8.14.tar
 https://github.com/rrthomas/enchant/releases/download/v2.8.15/enchant-2.8.15.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.19/enchant-2.8.19.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.21/enchant-2.8.21.tar.gz
+https://github.com/rrthomas/enchant/releases/download/v2.8.22/enchant-2.8.22.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.3/enchant-2.8.3.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.4/enchant-2.8.4.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.5/enchant-2.8.5.tar.gz
