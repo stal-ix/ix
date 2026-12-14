@@ -42,6 +42,8 @@ _NL_ADDRESS_COUNTRY_NAME=0
 {% endblock %}
 
 {% block patch %}
+sed -i 's/^wx_check_c_source_compiles_if_not_linux(/wx_check_c_source_compiles(/' build/cmake/setup.cmake
+
 cat - src/gtk/menu.cpp << EOF > _
 #include "wx/scopedptr.h"
 EOF
