@@ -1,9 +1,9 @@
 {% block kernel_version %}
-7.3.8
+7.3.9
 {% endblock %}
 
 {% block kernel_sha %}
-92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec
+0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae
 {% endblock %}
 
 {% block kernel_url %}
