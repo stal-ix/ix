@@ -5,12 +5,12 @@ b2
 {% endblock %}
 
 {% block version %}
-5.5.3
+5.6.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/bfgroup/b2/archive/refs/tags/{{self.version().strip()}}.tar.gz
-1a847a77466ff00961ffdecfb62e0b00738724970dec7f5bfc6f7e9d351dfb2a
+ca3090b60cd3a87da4eb899cbea72386888319c649e0846221f4e063056448a0
 {% endblock %}
 
 {% block bld_libs %}
