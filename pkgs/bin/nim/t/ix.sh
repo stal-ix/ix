@@ -5,12 +5,12 @@ nim
 {% endblock %}
 
 {% block version %}
-2.4.2
+2.4.4
 {% endblock %}
 
 {% block fetch %}
 https://nim-lang.org/download/nim-{{self.version().strip()}}.tar.xz
-b28bf4da1fce46dba9d16685c981b3d5e98de8db1b60d66f279b0bd2af2d8211
+cbca6a1e440c2b76bd79ba0de4930c7095431609f916c99835a96eb9d67418f0
 {% endblock %}
 
 {% block bld_libs %}
