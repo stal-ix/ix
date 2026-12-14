@@ -5,7 +5,7 @@ fluidsynth
 {% endblock %}
 
 {% block version %}
-2.6.3
+2.6.4
 {% endblock %}
 
 {% block git_repo %}
@@ -17,7 +17,7 @@ v{{self.version().strip()}}
 {% endblock %}
 
 {% block git_sha %}
-b846b5f6085d6acf36e1da1fe16ab2e035d821992d3b60466b30fbcdcc048080
+673b18729f533c82ce81f046e90a280aacc9b4a07eb59be605f5b30b57296688
 {% endblock %}
 
 {% block lib_deps %}
