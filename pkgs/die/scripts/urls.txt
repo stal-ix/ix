@@ -5029,6 +5029,7 @@ https://github.com/magicant/yash/releases/download/2.58/yash-2.58.tar.xz
 https://github.com/magicant/yash/releases/download/2.59/yash-2.59.tar.xz
 https://github.com/magicant/yash/releases/download/2.60/yash-2.60.tar.xz
 https://github.com/magicant/yash/releases/download/2.61/yash-2.61.tar.xz
+https://github.com/magicant/yash/releases/download/2.62/yash-2.62.tar.xz
 https://github.com/managarm/mlibc/archive/refs/tags/3.0.0-rc2.tar.gz
 https://github.com/maratik123/runsvdir/archive/0cbddbc386a66f9bbec1be0e1277d6ad85224eb2.zip
 https://github.com/martanne/vis/archive/refs/tags/v0.8.tar.gz
