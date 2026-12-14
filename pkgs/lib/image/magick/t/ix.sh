@@ -5,12 +5,12 @@ ImageMagick
 {% endblock %}
 
 {% block version %}
-7.1.2.37
+7.1.2.38
 {% endblock %}
 
 {% block fetch %}
 https://download.imagemagick.org/archive/releases/ImageMagick-{{self.version().strip() | field(0)}}.{{self.version().strip() | field(1)}}.{{self.version().strip() | field(2)}}-{{self.version().strip() | field(3)}}.tar.xz
-cca061f7a353652c837f5d47c7aef95b33b41aa3583073a04e24620bba9cfe7f
+f8d11cc29f1e5d78c4912e4cf74f442f65a8dae3b8b730fec9a26e567d8c683b
 {% endblock %}
 
 {% block lib_deps %}
