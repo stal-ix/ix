@@ -5,12 +5,12 @@ syslog-ng
 {% endblock %}
 
 {% block version %}
-4.13.0
+4.13.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-{{self.version().strip()}}/syslog-ng-{{self.version().strip()}}.tar.gz
-e82daa3139d1cd790f2d8f2699c70b56a521d8e5218f7e52633dfad1b1f63297
+aba5e2d59185974c6fcfa3ea0b9841d51e11d5ed5563809aa2049cb3993db13b
 {% endblock %}
 
 {% block bld_libs %}
