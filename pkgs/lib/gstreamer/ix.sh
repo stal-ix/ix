@@ -5,12 +5,12 @@ gstreamer
 {% endblock %}
 
 {% block version %}
-1.28.9
+1.28.10
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/{{self.version().strip()}}/gstreamer-{{self.version().strip()}}.tar.gz
-0fdecabb02f170b78251f7b9f1b5092073f52e70ba06c92df53fe36745041db6
+86303cf683ca70189b8dc5e10dbb22e4faa281e8ec14155a476228cd820f6d54
 {% endblock %}
 
 {% block lib_deps %}
