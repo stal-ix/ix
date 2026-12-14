@@ -5,12 +5,12 @@ x265
 {% endblock %}
 
 {% block version %}
-4.3
+4.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/Multicorewareinc/x265/archive/refs/tags/{{self.version().strip()}}.tar.gz
-fb157f809b74dabbef5002af99489fcaebb4d0073724beffdaaf2be15cbaf7ac
+735c08d435ae94755d1d78da54ba3b42224c33d309b82083f2c634afd36dc10d
 {% endblock %}
 
 {% block unpack %}
