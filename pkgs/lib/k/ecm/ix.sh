@@ -5,12 +5,12 @@ extra-cmake-modules
 {% endblock %}
 
 {% block version %}
-6.32.0
+6.33.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KDE/extra-cmake-modules/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-47abc4ab7274a5ca3449a07ea45e2b6f39614ed2b6303a4ec7f40aed65cf060b
+85726eaf9c3a73d2666b34d8bea24a9b9154e1985d6742ca579cbef1bc5a3675
 {% endblock %}
 
 {% block postinstall %}
