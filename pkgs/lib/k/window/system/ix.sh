@@ -5,12 +5,12 @@ kwindowsystem
 {% endblock %}
 
 {% block version %}
-6.32.0
+6.33.0
 {% endblock %}
 
 {% block fetch %}
 https://invent.kde.org/frameworks/kwindowsystem/-/archive/v{{self.version().strip()}}/kwindowsystem-v{{self.version().strip()}}.tar.bz2
-3b3d92ba27f7716e6668f271b5f14344580795fad0483cadbbe71709bc71ee02
+92e1fea9c0cceff3bfa74a0ff15991fdfe791e52ac0e2ae9008423df9001a07f
 {% endblock %}
 
 {% block lib_deps %}
