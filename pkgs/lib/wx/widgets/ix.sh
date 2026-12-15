@@ -9,12 +9,12 @@ wxWidgets
 {% endblock %}
 
 {% block version %}
-3.2.12
+3.4.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/wxWidgets/wxWidgets/releases/download/v{{self.version().strip()}}/wxWidgets-{{self.version().strip()}}.tar.bz2
-a62719bb5e1dcc41c1a6fc1eecd499c7ee8521f70402c7b1bb3342a1e16344e0
+e23668b201f7be4379db70006e307414657a1739300c3720f5915947533031f9
 {% endblock %}
 
 {% block lib_deps %}
@@ -42,6 +42,8 @@ _NL_ADDRESS_COUNTRY_NAME=0
 {% endblock %}
 
 {% block patch %}
+sed -i 's/^wx_check_c_source_compiles_if_not_linux(/wx_check_c_source_compiles(/' build/cmake/setup.cmake
+
 cat - src/gtk/menu.cpp << EOF > _
 #include "wx/scopedptr.h"
 EOF

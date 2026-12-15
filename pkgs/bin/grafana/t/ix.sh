@@ -5,7 +5,7 @@ grafana
 {% endblock %}
 
 {% block version %}
-13.3.2
+13.4.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/grafana/grafana/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-b2030a52efeb71d3dce2a85203975d554ea97f32681fc8cfe74ee210e0c9cc96
+246038586c786ca7477f545ec1150536b6e1502450120917921d823e8c4ca97a
 {% endblock %}
 
 {% block go_tool %}

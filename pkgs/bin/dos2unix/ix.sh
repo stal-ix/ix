@@ -5,12 +5,12 @@ dos2unix
 {% endblock %}
 
 {% block version %}
-7.5.7
+7.5.8
 {% endblock %}
 
 {% block fetch %}
 https://downloads.sourceforge.net/dos2unix/dos2unix-{{self.version().strip()}}.tar.gz
-669ee27120ae71589f638fe3a167d6ea54f8633f5ab1b282551bd7a7c9510dfa
+2f45beb650f3e84c3b8ae7f284d250c270166d0e1bba5a023e1cc64e1f6c4232
 {% endblock %}
 
 {% block bld_libs %}

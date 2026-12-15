@@ -5,7 +5,7 @@ prometheus
 {% endblock %}
 
 {% block version %}
-3.16.0
+3.17.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/prometheus/prometheus/archive/refs/tags/v{{self.version().str
 {% endblock %}
 
 {% block go_sha %}
-08d53ff236d5a266a9bab4538c95cc9c67024f3998ad5f77253fb09bb828e76a
+39cdf341486ef429761043de80950a835acb82098d219c85c0a859709a6eb9f9
 {% endblock %}
 
 {% block go_tool %}

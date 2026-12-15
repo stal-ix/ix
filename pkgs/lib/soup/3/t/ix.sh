@@ -5,12 +5,12 @@ libsoup
 {% endblock %}
 
 {% block version %}
-3.8.1
+3.8.2
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.gnome.org/GNOME/libsoup/-/archive/{{self.version().strip()}}/libsoup-{{self.version().strip()}}.tar.bz2
-e104a3d68c9336b5ca7cd99c67c13b492a1fac95009b6fbce668722f12b0138d
+53e2abe5e78f16dd7c898715fc1e3d8161af170022ff8060dc90dccb7135c83a
 {% endblock %}
 
 {% block lib_deps %}

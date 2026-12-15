@@ -1,12 +1,12 @@
 {% extends '//bin/go/lang/22/ix.sh' %}
 
 {% block version %}
-1.26.11
+1.26.12
 {% endblock %}
 
 {% block fetch %}
 https://github.com/golang/go/archive/refs/tags/go{{self.version().strip()}}.tar.gz
-12795b0ee12dbeea614c44a062bba27d26b751ca3defdaa20b31a02ec5c6e07e
+37609962271388f6d9b367a1d9d49782b0baec9e033e4850c285507e8ad1870d
 {% endblock %}
 
 {% block go_bootstrap %}

@@ -5,12 +5,12 @@ cmocka
 {% endblock %}
 
 {% block version %}
-2.0.4
+2.0.5
 {% endblock %}
 
 {% block fetch %}
 https://cmocka.org/files/{{self.version().strip() | field(0)}}.{{self.version().strip() | field(1)}}/cmocka-{{self.version().strip()}}.tar.xz
-3791c0dbdb3f685a6f199c1f80b75a02b3eb5f43c807163eb7e684f2342a6565
+84303d93cff31654a52deb500b2593dac188abd4420bafa9cf7ed346670368c1
 {% endblock %}
 
 {% block lib_deps %}

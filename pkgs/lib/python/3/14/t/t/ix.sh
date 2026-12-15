@@ -5,7 +5,7 @@ python
 {% endblock %}
 
 {% block version %}
-3.14.10
+3.14.11
 {% endblock %}
 
 {% block conf_ver %}
@@ -14,7 +14,7 @@ python
 
 {% block fetch %}
 https://www.python.org/ftp/python/{{self.version().strip()}}/Python-{{self.version().strip()}}.tar.xz
-de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032
+700b6544c39dab58dcde2d9358e77a3408995aa1bf9fa6eb51105432fe4e6335
 {% endblock %}
 
 {% block cpp_defines %}

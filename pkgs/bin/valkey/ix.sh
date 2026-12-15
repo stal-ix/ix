@@ -5,10 +5,10 @@ valkey
 {% endblock %}
 
 {% block version %}
-9.2.1
+9.2.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/valkey-io/valkey/archive/refs/tags/{{self.version().strip()}}.tar.gz
-fec5d34ac6f5c7f35cddcaae368734d8a789f1af2f7c29853e790f093d848d71
+3f9c5968701a17f16497f77396e2d1ea658c65533a455a0584d7d93fb6c072c8
 {% endblock %}

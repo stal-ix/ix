@@ -5,12 +5,12 @@ dbus
 {% endblock %}
 
 {% block version %}
-1.16.4
+1.16.6
 {% endblock %}
 
 {% block fetch %}
 https://dbus.freedesktop.org/releases/dbus/dbus-{{self.version().strip()}}.tar.xz
-d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac
+b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a
 {% endblock %}
 
 {% block lib_deps %}

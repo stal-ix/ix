@@ -5,7 +5,7 @@ halloy
 {% endblock %}
 
 {% block version %}
-2026.10
+2026.10.1
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/squidowl/halloy/archive/refs/tags/{{self.version().strip()}}.
 {% endblock %}
 
 {% block cargo_sha %}
-c0e6ef9b4723a7bc51a4ea51af05c8217df86875cf5e43427f2e815815784a69
+a2426ecbac38eb5aa359ab2aef9737b85a677f977f76e41e08cd10b8880db00a
 {% endblock %}
 
 {% block bld_libs %}

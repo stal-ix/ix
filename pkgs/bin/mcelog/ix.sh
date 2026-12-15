@@ -5,12 +5,12 @@ mcelog
 {% endblock %}
 
 {% block version %}
-213
+214
 {% endblock %}
 
 {% block fetch %}
 https://github.com/andikleen/mcelog/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-d93a14eb2abb26c740ec630c00e0e774fad67df4a07229399c6f977afd1ccd6a
+a2fa4b75e4634e87dcc3e532f32b40450d22d7010614dda1f7fccde764cf0ea0
 {% endblock %}
 
 {% block bld_libs %}

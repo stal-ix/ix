@@ -5,12 +5,12 @@ transmission
 {% endblock %}
 
 {% block version %}
-4.1.4
+4.1.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/transmission/transmission/releases/download/{{self.version().strip()}}/transmission-{{self.version().strip()}}.tar.xz
-86e7aa020cdf64826447034bc85f4d3b7c848d8c0891d9dc9b9fddfb2c805d22
+187b86e72850fad36d0cc29ec8a7e7983668c497c674c09247be881efe386105
 {% endblock %}
 
 {% block bld_libs %}

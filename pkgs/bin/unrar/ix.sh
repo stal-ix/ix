@@ -5,12 +5,12 @@ unrar
 {% endblock %}
 
 {% block version %}
-7.3.2
+7.3.3
 {% endblock %}
 
 {% block fetch %}
 https://www.rarlab.com/rar/unrarsrc-{{self.version().strip()}}.tar.gz
-f61a1160d6e2ebbda2ad353c8e82f62ab4312f97fde23c6c2c982d25e0014f99
+d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970
 {% endblock %}
 
 {% block bld_libs %}

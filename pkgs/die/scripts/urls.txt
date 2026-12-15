@@ -387,6 +387,7 @@ https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.5.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.6.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz
+https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.tar.xz
 https://cdn.openbsd.org/pub/OpenBSD/OpenNTPD/openntpd-6.8p1.tar.gz
 https://cdn.openbsd.org/pub/OpenBSD/OpenNTPD/openntpd-7.9p1.tar.gz
@@ -395,6 +396,7 @@ https://cmocka.org/files/1.1/cmocka-1.1.8.tar.xz
 https://cmocka.org/files/2.0/cmocka-2.0.2.tar.xz
 https://cmocka.org/files/2.0/cmocka-2.0.3.tar.xz
 https://cmocka.org/files/2.0/cmocka-2.0.4.tar.xz
+https://cmocka.org/files/2.0/cmocka-2.0.5.tar.xz
 https://code.videolan.org/videolan/libbluray/-/archive/1.4.0/libbluray-1.4.0.tar.bz2
 https://code.videolan.org/videolan/libbluray/-/archive/1.5.1/libbluray-1.5.1.tar.bz2
 https://code.videolan.org/videolan/libplacebo/-/archive/v7.349.0/libplacebo-v7.349.0.tar.bz2
@@ -475,6 +477,7 @@ https://codeberg.org/forgejo/forgejo/archive/v16.0.6.tar.gz
 https://codeberg.org/forgejo/forgejo/archive/v17.0.0.tar.gz
 https://codeberg.org/forgejo/forgejo/archive/v17.0.1.tar.gz
 https://codeberg.org/forgejo/forgejo/archive/v17.0.2.tar.gz
+https://codeberg.org/forgejo/forgejo/archive/v17.0.3.tar.gz
 https://codeberg.org/forgejo/forgejo/archive/v9.0.1.tar.gz
 https://codeberg.org/grisha/gumbo-parser/archive/0.12.0.tar.gz
 https://codeberg.org/grisha/gumbo-parser/archive/0.12.1.tar.gz
@@ -535,12 +538,14 @@ https://dbus.freedesktop.org/releases/dbus/dbus-1.14.10.tar.xz
 https://dbus.freedesktop.org/releases/dbus/dbus-1.16.0.tar.xz
 https://dbus.freedesktop.org/releases/dbus/dbus-1.16.2.tar.xz
 https://dbus.freedesktop.org/releases/dbus/dbus-1.16.4.tar.xz
+https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz
 https://deb.debian.org/debian/pool/main/t/tor/tor_0.4.9.12.orig.tar.gz
 https://deb.debian.org/debian/pool/main/t/tor/tor_0.4.9.13.orig.tar.gz
 https://deb.debian.org/debian/pool/main/t/tor/tor_0.4.9.14.orig.tar.gz
 https://deb.debian.org/debian/pool/main/t/tor/tor_0.4.9.15.orig.tar.gz
 https://deb.debian.org/debian/pool/main/t/tor/tor_0.4.9.16.orig.tar.gz
 https://deb.debian.org/debian/pool/main/t/tor/tor_0.4.9.18.orig.tar.gz
+https://dev-www.libreoffice.org/src/libcdr/libcdr-0.1.11.tar.xz
 https://dev-www.libreoffice.org/src/libcdr/libcdr-0.1.7.tar.xz
 https://dev-www.libreoffice.org/src/libcdr/libcdr-0.1.8.tar.xz
 https://dev-www.libreoffice.org/src/libcdr/libcdr-0.1.9.tar.xz
@@ -684,6 +689,7 @@ https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-34.tar.xz
 https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-35.tar.xz
 https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-36.tar.xz
 https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-37.tar.xz
+https://download.imagemagick.org/archive/releases/ImageMagick-7.1.2-38.tar.xz
 https://download.java.net/openjdk/jdk17/ri/openjdk-17+35_linux-x64_bin.tar.gz
 https://download.kde.org/stable/frameworks/5.112/extra-cmake-modules-5.112.0.tar.xz
 https://download.kde.org/stable/frameworks/5.99/extra-cmake-modules-5.99.0.tar.xz
@@ -748,6 +754,7 @@ https://downloads.scummvm.org/frs/scummvm/2.8.0/scummvm-2.8.0.tar.xz
 https://downloads.scummvm.org/frs/scummvm/2.8.1/scummvm-2.8.1.tar.xz
 https://downloads.scummvm.org/frs/scummvm/2.9.0/scummvm-2.9.0.tar.xz
 https://downloads.sourceforge.net/dos2unix/dos2unix-7.5.7.tar.gz
+https://downloads.sourceforge.net/dos2unix/dos2unix-7.5.8.tar.gz
 https://downloads.sourceforge.net/giflib/giflib-5.2.2.tar.gz
 https://downloads.sourceforge.net/giflib/giflib-6.1.3.tar.gz
 https://downloads.sourceforge.net/gptfdisk/gptfdisk-1.0.10.tar.gz
@@ -807,6 +814,7 @@ https://downloads.sourceforge.net/project/jamvm/jamvm/JamVM%201.5.1/jamvm-1.5.1.
 https://downloads.sourceforge.net/project/jamvm/jamvm/JamVM%202.0.0/jamvm-2.0.0.tar.gz
 https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
 https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz
+https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz
 https://downloads.sourceforge.net/project/libb64/libb64/libb64/libb64-1.2.src.zip
 https://downloads.sourceforge.net/project/libpng-apng/libpng16/1.6.43/libpng-1.6.43-apng.patch.gz
 https://downloads.sourceforge.net/project/libpng-apng/libpng16/1.6.48/libpng-1.6.48-apng.patch.gz
@@ -1532,6 +1540,7 @@ https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.76.2.tar.gz
 https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.77.0.tar.gz
 https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.84.1.tar.gz
 https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.86.0.tar.gz
+https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v0.87.1.tar.gz
 https://github.com/Aetf/kmscon/archive/refs/tags/v9.0.0.tar.gz
 https://github.com/Aetf/kmscon/archive/refs/tags/v9.1.0.tar.gz
 https://github.com/Aetf/libtsm/archive/refs/tags/v4.0.2.tar.gz
@@ -1610,6 +1619,7 @@ https://github.com/Esri/lerc/archive/refs/tags/js_v4.0.4.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.0.0.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.2.0.tar.gz
 https://github.com/Esri/lerc/archive/refs/tags/v4.3.0.tar.gz
+https://github.com/Esri/lerc/archive/refs/tags/v4.3.1.tar.gz
 https://github.com/Exiv2/exiv2/archive/refs/tags/v0.27.6.tar.gz
 https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.0.tar.gz
 https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.2.tar.gz
@@ -1911,11 +1921,13 @@ https://github.com/KDE/extra-cmake-modules/archive/refs/tags/v6.29.0.tar.gz
 https://github.com/KDE/extra-cmake-modules/archive/refs/tags/v6.30.0.tar.gz
 https://github.com/KDE/extra-cmake-modules/archive/refs/tags/v6.31.0.tar.gz
 https://github.com/KDE/extra-cmake-modules/archive/refs/tags/v6.32.0.tar.gz
+https://github.com/KDE/extra-cmake-modules/archive/refs/tags/v6.33.0.tar.gz
 https://github.com/KDE/kcachegrind/archive/refs/tags/v24.04.80.tar.gz
 https://github.com/KDE/kcachegrind/archive/refs/tags/v26.08.0.tar.gz
 https://github.com/KDE/kcachegrind/archive/refs/tags/v26.08.1.tar.gz
 https://github.com/KDE/kcachegrind/archive/refs/tags/v26.08.2.tar.gz
 https://github.com/KDE/kcachegrind/archive/refs/tags/v26.08.3.tar.gz
+https://github.com/KDE/kcachegrind/archive/refs/tags/v26.12.0.tar.gz
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v5.247.0.tar.gz
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.14.0.tar.gz
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.16.0.tar.gz
@@ -1926,6 +1938,7 @@ https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.29.0.tar.gz
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.30.0.tar.gz
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.31.0.tar.gz
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.32.0.tar.gz
+https://github.com/KDE/kcoreaddons/archive/refs/tags/v6.33.0.tar.gz
 https://github.com/KDE/kimageformats/archive/refs/tags/v5.112.0.tar.gz
 https://github.com/KDE/kimageformats/archive/refs/tags/v5.98.0.tar.gz
 https://github.com/KDE/kimageformats/archive/refs/tags/v6.13.0.tar.gz
@@ -1936,6 +1949,7 @@ https://github.com/KDE/kimageformats/archive/refs/tags/v6.17.0.tar.gz
 https://github.com/KDE/kimageformats/archive/refs/tags/v6.19.0.tar.gz
 https://github.com/KDE/kimageformats/archive/refs/tags/v6.31.0.tar.gz
 https://github.com/KDE/kimageformats/archive/refs/tags/v6.32.0.tar.gz
+https://github.com/KDE/kimageformats/archive/refs/tags/v6.33.0.tar.gz
 https://github.com/KarsMulder/evsieve/archive/refs/tags/v1.4.0.tar.gz
 https://github.com/KhronosGroup/SPIRV-Cross/archive/6c09849fe88c48eaed08413aa022aaa136a3a057.tar.gz
 https://github.com/KhronosGroup/SPIRV-Cross/archive/refs/tags/sdk-1.3.261.1.tar.gz
@@ -2119,6 +2133,7 @@ https://github.com/MisterTea/EternalTerminal/archive/refs/tags/et-v7.0.0.tar.gz
 https://github.com/MisterTea/EternalTerminal/archive/refs/tags/et-v7.1.0.tar.gz
 https://github.com/MisterTea/EternalTerminal/archive/refs/tags/et-v7.1.1.tar.gz
 https://github.com/Multicorewareinc/x265/archive/refs/tags/4.3.tar.gz
+https://github.com/Multicorewareinc/x265/archive/refs/tags/4.4.tar.gz
 https://github.com/NLnetLabs/ldns/archive/refs/tags/1.8.3.tar.gz
 https://github.com/NLnetLabs/ldns/archive/refs/tags/1.8.4.tar.gz
 https://github.com/NLnetLabs/ldns/archive/refs/tags/1.9.0.tar.gz
@@ -2139,6 +2154,7 @@ https://github.com/NLnetLabs/unbound/archive/refs/tags/release-1.24.1.tar.gz
 https://github.com/NLnetLabs/unbound/archive/refs/tags/release-1.26.0.tar.gz
 https://github.com/NLnetLabs/unbound/archive/refs/tags/release-1.26.1.tar.gz
 https://github.com/NLnetLabs/unbound/archive/refs/tags/release-1.26.2.tar.gz
+https://github.com/NLnetLabs/unbound/archive/refs/tags/release-1.26.3.tar.gz
 https://github.com/NOBLES5E/cproxy/archive/refs/tags/v4.1.6.post1.tar.gz
 https://github.com/NOBLES5E/cproxy/archive/refs/tags/v4.2.2.tar.gz
 https://github.com/NVIDIA/libglvnd/archive/refs/tags/v1.7.0.tar.gz
@@ -2232,6 +2248,7 @@ https://github.com/NixOS/nix/archive/refs/tags/2.35.4.tar.gz
 https://github.com/NixOS/nix/archive/refs/tags/2.35.5.tar.gz
 https://github.com/NixOS/nix/archive/refs/tags/2.35.6.tar.gz
 https://github.com/NixOS/nix/archive/refs/tags/2.36.0.tar.gz
+https://github.com/NixOS/nix/archive/refs/tags/2.36.1.tar.gz
 https://github.com/NixOS/patchelf/archive/refs/tags/0.18.0.tar.gz
 https://github.com/NixOS/patchelf/archive/refs/tags/0.19.1.tar.gz
 https://github.com/NixOS/patchelf/archive/refs/tags/0.19.2.tar.gz
@@ -2342,6 +2359,7 @@ https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.4.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.6.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.7.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.8.tar.gz
+https://github.com/SagerNet/sing-box/archive/refs/tags/v1.14.9.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.9.6.tar.gz
 https://github.com/SagerNet/sing-box/archive/refs/tags/v1.9.7.tar.gz
 https://github.com/Samsung/rlottie/archive/refs/tags/v0.2.tar.gz
@@ -2527,6 +2545,7 @@ https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.3.0.tar.gz
 https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.3.1.tar.gz
 https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.3.2.tar.gz
 https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.4.0.tar.gz
+https://github.com/adrianlopezroche/fdupes/archive/refs/tags/v2.5.2.tar.gz
 https://github.com/adsr/mle/archive/refs/tags/v1.7.2.tar.gz
 https://github.com/adsr/mle/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/afify/sfm/archive/refs/tags/v0.4.tar.gz
@@ -2560,6 +2579,7 @@ https://github.com/alecthomas/chroma/archive/refs/tags/v2.8.0.tar.gz
 https://github.com/alecthomas/chroma/archive/refs/tags/v2.9.1.tar.gz
 https://github.com/alecthomas/chroma/archive/refs/tags/v3.0.0.tar.gz
 https://github.com/alecthomas/chroma/archive/refs/tags/v3.1.0.tar.gz
+https://github.com/alecthomas/chroma/archive/refs/tags/v3.1.1.tar.gz
 https://github.com/altlinux/libutempter/archive/refs/tags/1.2.3-alt1.tar.gz
 https://github.com/ammen99/wf-recorder/archive/refs/tags/v0.4.1.tar.gz
 https://github.com/analogdevicesinc/libiio/archive/refs/tags/v0.26.tar.gz
@@ -2574,6 +2594,7 @@ https://github.com/andikleen/mcelog/archive/refs/tags/v207.tar.gz
 https://github.com/andikleen/mcelog/archive/refs/tags/v208.tar.gz
 https://github.com/andikleen/mcelog/archive/refs/tags/v212.tar.gz
 https://github.com/andikleen/mcelog/archive/refs/tags/v213.tar.gz
+https://github.com/andikleen/mcelog/archive/refs/tags/v214.tar.gz
 https://github.com/anholt/libepoxy/archive/refs/tags/1.5.10.tar.gz
 https://github.com/anrieff/libcpuid/archive/refs/tags/v0.6.3.tar.gz
 https://github.com/anrieff/libcpuid/archive/refs/tags/v0.6.4.tar.gz
@@ -2650,6 +2671,7 @@ https://github.com/apple/swift-corelibs-libdispatch/archive/refs/tags/swift-6.2.
 https://github.com/apple/swift-corelibs-libdispatch/archive/refs/tags/swift-6.3.2-RELEASE.tar.gz
 https://github.com/apple/swift-corelibs-libdispatch/archive/refs/tags/swift-6.3.3-RELEASE.tar.gz
 https://github.com/apple/swift-corelibs-libdispatch/archive/refs/tags/swift-6.4.0-RELEASE.tar.gz
+https://github.com/apple/swift-corelibs-libdispatch/archive/refs/tags/swift-6.4.3-RELEASE.tar.gz
 https://github.com/appneta/tcpreplay/releases/download/v4.4.4/tcpreplay-4.4.4.tar.xz
 https://github.com/appneta/tcpreplay/releases/download/v4.5.1/tcpreplay-4.5.1.tar.xz
 https://github.com/appneta/tcpreplay/releases/download/v4.5.2/tcpreplay-4.5.2.tar.xz
@@ -2733,6 +2755,7 @@ https://github.com/astral-sh/ruff/archive/refs/tags/0.17.3.tar.gz
 https://github.com/astral-sh/ruff/archive/refs/tags/0.17.4.tar.gz
 https://github.com/astral-sh/ruff/archive/refs/tags/0.17.5.tar.gz
 https://github.com/astral-sh/ruff/archive/refs/tags/0.17.6.tar.gz
+https://github.com/astral-sh/ruff/archive/refs/tags/0.17.7.tar.gz
 https://github.com/astral-sh/ruff/archive/refs/tags/0.9.6.tar.gz
 https://github.com/atanunq/viu/archive/refs/tags/v1.6.1.tar.gz
 https://github.com/avahi/avahi/releases/download/v0.8/avahi-0.8.tar.gz
@@ -2759,6 +2782,7 @@ https://github.com/benhoyt/goawk/archive/refs/tags/v1.30.0.tar.gz
 https://github.com/benhoyt/goawk/archive/refs/tags/v1.30.1.tar.gz
 https://github.com/benhoyt/goawk/archive/refs/tags/v1.31.0.tar.gz
 https://github.com/benhoyt/goawk/archive/refs/tags/v1.32.0.tar.gz
+https://github.com/benhoyt/goawk/archive/refs/tags/v1.33.0.tar.gz
 https://github.com/benhoyt/inih/archive/refs/tags/r57.tar.gz
 https://github.com/benhoyt/inih/archive/refs/tags/r58.tar.gz
 https://github.com/benhoyt/inih/archive/refs/tags/r59.tar.gz
@@ -2793,6 +2817,7 @@ https://github.com/bfgroup/b2/archive/refs/tags/5.3.2.tar.gz
 https://github.com/bfgroup/b2/archive/refs/tags/5.3.3.tar.gz
 https://github.com/bfgroup/b2/archive/refs/tags/5.4.2.tar.gz
 https://github.com/bfgroup/b2/archive/refs/tags/5.5.3.tar.gz
+https://github.com/bfgroup/b2/archive/refs/tags/5.6.2.tar.gz
 https://github.com/biojppm/rapidyaml/releases/download/v0.4.1/rapidyaml-0.4.1-src.tgz
 https://github.com/boostorg/boost/releases/download/boost-1.85.0/boost-1.85.0-b2-nodocs.tar.xz
 https://github.com/boostorg/boost/releases/download/boost-1.87.0/boost-1.87.0-b2-nodocs.tar.xz
@@ -2869,6 +2894,7 @@ https://github.com/capnproto/capnproto/archive/refs/tags/v1.1.0.tar.gz
 https://github.com/capnproto/capnproto/archive/refs/tags/v1.2.0.tar.gz
 https://github.com/capnproto/capnproto/archive/refs/tags/v1.3.0.tar.gz
 https://github.com/capnproto/capnproto/archive/refs/tags/v1.5.0.tar.gz
+https://github.com/capnproto/capnproto/archive/refs/tags/v1.6.1.tar.gz
 https://github.com/capstone-engine/capstone/archive/refs/tags/5.0-rc2.tar.gz
 https://github.com/capstone-engine/capstone/archive/refs/tags/5.0.1.tar.gz
 https://github.com/capstone-engine/capstone/archive/refs/tags/5.0.3.tar.gz
@@ -2978,6 +3004,7 @@ https://github.com/cli/cli/archive/refs/tags/v2.104.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.105.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.106.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.106.1.tar.gz
+https://github.com/cli/cli/archive/refs/tags/v2.107.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.14.4.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.72.0.tar.gz
 https://github.com/cli/cli/archive/refs/tags/v2.73.0.tar.gz
@@ -3067,6 +3094,7 @@ https://github.com/curl/curl/archive/refs/tags/curl-8_15_0.tar.gz
 https://github.com/curl/curl/archive/refs/tags/curl-8_21_0.tar.gz
 https://github.com/curl/curl/archive/refs/tags/curl-8_22_0.tar.gz
 https://github.com/curl/curl/archive/refs/tags/curl-8_23_0.tar.gz
+https://github.com/curl/curl/archive/refs/tags/curl-8_24_0.tar.gz
 https://github.com/curl/curl/archive/refs/tags/curl-8_2_1.tar.gz
 https://github.com/curl/curl/archive/refs/tags/curl-8_3_0.tar.gz
 https://github.com/curl/curl/archive/refs/tags/curl-8_4_0.tar.gz
@@ -3690,6 +3718,9 @@ https://github.com/gohugoio/hugo/archive/refs/tags/v0.170.1.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.0.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.1.tar.gz
 https://github.com/gohugoio/hugo/archive/refs/tags/v0.171.2.tar.gz
+https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.0.tar.gz
+https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.2.tar.gz
+https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.3.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r27.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r31.tar.gz
 https://github.com/gokcehan/lf/archive/refs/tags/r32.tar.gz
@@ -3746,6 +3777,7 @@ https://github.com/golang/go/archive/refs/tags/go1.26.7.tar.gz
 https://github.com/golang/go/archive/refs/tags/go1.27.2.tar.gz
 https://github.com/golang/go/archive/refs/tags/go1.27.3.tar.gz
 https://github.com/golang/go/archive/refs/tags/go1.27.4.tar.gz
+https://github.com/golang/go/archive/refs/tags/go1.27.5.tar.gz
 https://github.com/google/brotli/archive/refs/tags/v1.1.0.tar.gz
 https://github.com/google/brotli/archive/refs/tags/v1.2.0.tar.gz
 https://github.com/google/brotli/archive/refs/tags/v1.2.1.tar.gz
@@ -3827,6 +3859,7 @@ https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.4.tar.gz
 https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.5.tar.gz
 https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.6.tar.gz
 https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.7.tar.gz
+https://github.com/gopasspw/gopass/archive/refs/tags/v1.17.8.tar.gz
 https://github.com/gpakosz/whereami/archive/ba364cd54fd431c76c045393b6522b4bff547f50.tar.gz
 https://github.com/gperftools/gperftools/archive/refs/tags/gperftools-2.10.tar.gz
 https://github.com/gperftools/gperftools/archive/refs/tags/gperftools-2.11.tar.gz
@@ -3849,6 +3882,7 @@ https://github.com/grafana/grafana/archive/refs/tags/v13.2.4.tar.gz
 https://github.com/grafana/grafana/archive/refs/tags/v13.3.0.tar.gz
 https://github.com/grafana/grafana/archive/refs/tags/v13.3.1.tar.gz
 https://github.com/grafana/grafana/archive/refs/tags/v13.3.2.tar.gz
+https://github.com/grafana/grafana/archive/refs/tags/v13.4.0.tar.gz
 https://github.com/grafana/loki/archive/refs/tags/v3.3.2.tar.gz
 https://github.com/grafana/loki/archive/refs/tags/v3.7.10.tar.gz
 https://github.com/grafana/loki/archive/refs/tags/v3.7.11.tar.gz
@@ -4069,6 +4103,7 @@ https://github.com/hyprwm/hyprlock/archive/refs/tags/v0.9.1.tar.gz
 https://github.com/hyprwm/hyprlock/archive/refs/tags/v0.9.2.tar.gz
 https://github.com/hyprwm/hyprlock/archive/refs/tags/v0.9.6.tar.gz
 https://github.com/hyprwm/hyprlock/archive/refs/tags/v0.9.7.tar.gz
+https://github.com/hyprwm/hyprlock/archive/refs/tags/v0.9.8.tar.gz
 https://github.com/hyprwm/hyprpaper/archive/refs/tags/v0.2.0.tar.gz
 https://github.com/hyprwm/hyprpaper/archive/refs/tags/v0.7.0.tar.gz
 https://github.com/hyprwm/hyprpaper/archive/refs/tags/v0.7.4.tar.gz
@@ -4233,6 +4268,7 @@ https://github.com/isc-projects/bind9/archive/refs/tags/v9.20.9.tar.gz
 https://github.com/ispc/ispc/archive/refs/tags/v1.18.1.tar.gz
 https://github.com/itchyny/gojq/archive/refs/tags/v0.12.19.tar.gz
 https://github.com/itchyny/gojq/archive/refs/tags/v0.12.20.tar.gz
+https://github.com/itchyny/gojq/archive/refs/tags/v0.12.21.tar.gz
 https://github.com/itchyny/gojq/archive/refs/tags/v0.12.9.tar.gz
 https://github.com/ivmai/bdwgc/archive/refs/tags/v8.2.10.tar.gz
 https://github.com/ivmai/bdwgc/archive/refs/tags/v8.2.12.tar.gz
@@ -4325,6 +4361,7 @@ https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.66.1.tar.gz
 https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.66.2.tar.gz
 https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.66.3.tar.gz
 https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.67.0.tar.gz
+https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.68.0.tar.gz
 https://github.com/jhawthorn/fzy/archive/refs/tags/1.0.tar.gz
 https://github.com/jhawthorn/fzy/archive/refs/tags/1.1.tar.gz
 https://github.com/jiixyj/epoll-shim/archive/refs/tags/v0.0.20240608.tar.gz
@@ -4341,6 +4378,7 @@ https://github.com/jjsullivan5196/wvkbd/archive/refs/tags/v0.16.tar.gz
 https://github.com/jjsullivan5196/wvkbd/archive/refs/tags/v0.17.tar.gz
 https://github.com/jjsullivan5196/wvkbd/archive/refs/tags/v0.18.tar.gz
 https://github.com/jjsullivan5196/wvkbd/archive/refs/tags/v0.20.tar.gz
+https://github.com/jjsullivan5196/wvkbd/archive/refs/tags/v0.21.1.tar.gz
 https://github.com/jjsullivan5196/wvkbd/archive/refs/tags/v0.21.tar.gz
 https://github.com/johang/btfs/archive/refs/tags/v2.24.tar.gz
 https://github.com/johang/btfs/archive/refs/tags/v3.1.tar.gz
@@ -4439,6 +4477,7 @@ https://github.com/junegunn/fzf/archive/refs/tags/v0.74.3.tar.gz
 https://github.com/junegunn/fzf/archive/refs/tags/v0.74.4.tar.gz
 https://github.com/junegunn/fzf/archive/refs/tags/v0.74.5.tar.gz
 https://github.com/junegunn/fzf/archive/refs/tags/v0.75.0.tar.gz
+https://github.com/junegunn/fzf/archive/refs/tags/v0.76.0.tar.gz
 https://github.com/kaniini/libucontext/archive/refs/tags/libucontext-1.2.tar.gz
 https://github.com/kaniini/libucontext/archive/refs/tags/libucontext-1.3.1.tar.gz
 https://github.com/kaniini/libucontext/archive/refs/tags/libucontext-1.3.2.tar.gz
@@ -4999,6 +5038,7 @@ https://github.com/magicant/yash/releases/download/2.58/yash-2.58.tar.xz
 https://github.com/magicant/yash/releases/download/2.59/yash-2.59.tar.xz
 https://github.com/magicant/yash/releases/download/2.60/yash-2.60.tar.xz
 https://github.com/magicant/yash/releases/download/2.61/yash-2.61.tar.xz
+https://github.com/magicant/yash/releases/download/2.62/yash-2.62.tar.xz
 https://github.com/managarm/mlibc/archive/refs/tags/3.0.0-rc2.tar.gz
 https://github.com/maratik123/runsvdir/archive/0cbddbc386a66f9bbec1be0e1277d6ad85224eb2.zip
 https://github.com/martanne/vis/archive/refs/tags/v0.8.tar.gz
@@ -5121,6 +5161,7 @@ https://github.com/microsoft/msquic/archive/refs/tags/v2.6.1.tar.gz
 https://github.com/microsoft/msquic/archive/refs/tags/v2.6.2.tar.gz
 https://github.com/microsoft/msquic/archive/refs/tags/v2.6.3.tar.gz
 https://github.com/microsoft/msquic/archive/refs/tags/v2.6.4.tar.gz
+https://github.com/microsoft/msquic/archive/refs/tags/v2.6.5.tar.gz
 https://github.com/microsoft/snmalloc/archive/refs/tags/0.6.0.tar.gz
 https://github.com/microsoft/snmalloc/archive/refs/tags/0.7.1.tar.gz
 https://github.com/microsoft/vcpkg-tool/archive/refs/tags/2022-11-10.tar.gz
@@ -5134,6 +5175,7 @@ https://github.com/mikefarah/yq/archive/refs/tags/v4.53.6.tar.gz
 https://github.com/mikefarah/yq/archive/refs/tags/v4.54.1.tar.gz
 https://github.com/mikefarah/yq/archive/refs/tags/v4.54.2.tar.gz
 https://github.com/mikefarah/yq/archive/refs/tags/v4.54.3.tar.gz
+https://github.com/mikefarah/yq/archive/refs/tags/v4.55.1.tar.gz
 https://github.com/mikefarah/yq/archive/refs/tags/v4.9.8.tar.gz
 https://github.com/minio/console/archive/refs/tags/v1.3.0.tar.gz
 https://github.com/minio/mc/archive/refs/tags/RELEASE.2024-03-30T15-29-52Z.tar.gz
@@ -5155,6 +5197,7 @@ https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2025.87.tar.gz
 https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2025.88.tar.gz
 https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2025.89.tar.gz
 https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2026.94.tar.gz
+https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2026.95.tar.gz
 https://github.com/mlichvar/chrony/archive/refs/tags/4.6.1.tar.gz
 https://github.com/mlichvar/chrony/archive/refs/tags/4.7.tar.gz
 https://github.com/mlichvar/chrony/archive/refs/tags/4.8.tar.gz
@@ -5255,6 +5298,7 @@ https://github.com/neovim/neovim/archive/refs/tags/v0.11.5.tar.gz
 https://github.com/neovim/neovim/archive/refs/tags/v0.12.5.tar.gz
 https://github.com/neovim/neovim/archive/refs/tags/v0.12.6.tar.gz
 https://github.com/neovim/neovim/archive/refs/tags/v0.12.7.tar.gz
+https://github.com/neovim/neovim/archive/refs/tags/v0.13.0.tar.gz
 https://github.com/neovim/neovim/archive/refs/tags/v0.9.2.tar.gz
 https://github.com/neovim/neovim/archive/refs/tags/v0.9.4.tar.gz
 https://github.com/neovim/neovim/archive/refs/tags/v0.9.5.tar.gz
@@ -5466,6 +5510,14 @@ https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-code-mode-
 https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-x86_64-unknown-linux-musl.tar.gz
 https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz
 https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.176.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.176.0/codex-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.177.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.177.0/codex-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz
+https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-unknown-linux-musl.tar.gz
 https://github.com/opencv/opencv/archive/refs/tags/4.10.0.tar.gz
 https://github.com/opencv/opencv/archive/refs/tags/4.11.0.tar.gz
 https://github.com/opencv/opencv/archive/refs/tags/4.12.0.tar.gz
@@ -5736,6 +5788,7 @@ https://github.com/prometheus/prometheus/archive/refs/tags/v3.14.0.tar.gz
 https://github.com/prometheus/prometheus/archive/refs/tags/v3.15.0.tar.gz
 https://github.com/prometheus/prometheus/archive/refs/tags/v3.15.1.tar.gz
 https://github.com/prometheus/prometheus/archive/refs/tags/v3.16.0.tar.gz
+https://github.com/prometheus/prometheus/archive/refs/tags/v3.17.0.tar.gz
 https://github.com/prometheus/prometheus/archive/refs/tags/v3.2.0.tar.gz
 https://github.com/prometheus/prometheus/archive/refs/tags/v3.2.1.tar.gz
 https://github.com/prometheus/prometheus/archive/refs/tags/v3.3.1.tar.gz
@@ -5974,6 +6027,7 @@ https://github.com/rclone/rclone/archive/refs/tags/v1.75.0.tar.gz
 https://github.com/rclone/rclone/archive/refs/tags/v1.75.1.tar.gz
 https://github.com/rclone/rclone/archive/refs/tags/v1.75.2.tar.gz
 https://github.com/rclone/rclone/archive/refs/tags/v1.76.0.tar.gz
+https://github.com/rclone/rclone/archive/refs/tags/v1.76.1.tar.gz
 https://github.com/redis/hiredis/archive/refs/tags/v1.2.0.tar.gz
 https://github.com/redis/hiredis/archive/refs/tags/v1.3.0.tar.gz
 https://github.com/redis/hiredis/archive/refs/tags/v1.4.1.tar.gz
@@ -6079,6 +6133,7 @@ https://github.com/rrthomas/enchant/releases/download/v2.8.14/enchant-2.8.14.tar
 https://github.com/rrthomas/enchant/releases/download/v2.8.15/enchant-2.8.15.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.19/enchant-2.8.19.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.21/enchant-2.8.21.tar.gz
+https://github.com/rrthomas/enchant/releases/download/v2.8.22/enchant-2.8.22.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.3/enchant-2.8.3.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.4/enchant-2.8.4.tar.gz
 https://github.com/rrthomas/enchant/releases/download/v2.8.5/enchant-2.8.5.tar.gz
@@ -6151,6 +6206,7 @@ https://github.com/rzvncj/xCHM/archive/refs/tags/1.40.tar.gz
 https://github.com/s3fs-fuse/s3fs-fuse/archive/refs/tags/v1.94.tar.gz
 https://github.com/s3fs-fuse/s3fs-fuse/archive/refs/tags/v1.95.tar.gz
 https://github.com/s3fs-fuse/s3fs-fuse/archive/refs/tags/v1.97.tar.gz
+https://github.com/s3fs-fuse/s3fs-fuse/archive/refs/tags/v1.98.tar.gz
 https://github.com/sabotage-linux/netbsd-curses/archive/refs/tags/v0.3.2.tar.gz
 https://github.com/sammycage/lunasvg/archive/refs/tags/v2.3.8.tar.gz
 https://github.com/sammycage/lunasvg/archive/refs/tags/v2.3.9.tar.gz
@@ -6201,6 +6257,7 @@ https://github.com/schollz/croc/archive/refs/tags/v11.6.7.tar.gz
 https://github.com/schollz/croc/archive/refs/tags/v11.6.8.tar.gz
 https://github.com/schollz/croc/archive/refs/tags/v11.6.9.tar.gz
 https://github.com/schollz/croc/archive/refs/tags/v11.7.2.tar.gz
+https://github.com/schollz/croc/archive/refs/tags/v11.7.3.tar.gz
 https://github.com/schollz/croc/archive/refs/tags/v9.6.9.tar.gz
 https://github.com/sctplab/usrsctp/archive/refs/tags/0.9.5.0.tar.gz
 https://github.com/sddm/sddm/archive/refs/tags/v0.20.0.tar.gz
@@ -6348,6 +6405,7 @@ https://github.com/squidowl/halloy/archive/refs/tags/2025.1.tar.gz
 https://github.com/squidowl/halloy/archive/refs/tags/2025.2.tar.gz
 https://github.com/squidowl/halloy/archive/refs/tags/2025.5.tar.gz
 https://github.com/squidowl/halloy/archive/refs/tags/2025.6.tar.gz
+https://github.com/squidowl/halloy/archive/refs/tags/2026.10.1.tar.gz
 https://github.com/squidowl/halloy/archive/refs/tags/2026.10.tar.gz
 https://github.com/squidowl/halloy/archive/refs/tags/2026.8.tar.gz
 https://github.com/squidowl/halloy/archive/refs/tags/2026.9.tar.gz
@@ -6493,6 +6551,7 @@ https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.10.1/syslog
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.10.2/syslog-ng-4.10.2.tar.gz
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.12.0/syslog-ng-4.12.0.tar.gz
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.13.0/syslog-ng-4.13.0.tar.gz
+https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.13.1/syslog-ng-4.13.1.tar.gz
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.3.1/syslog-ng-4.3.1.tar.gz
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.4.0/syslog-ng-4.4.0.tar.gz
 https://github.com/syslog-ng/syslog-ng/releases/download/syslog-ng-4.6.0/syslog-ng-4.6.0.tar.gz
@@ -6598,6 +6657,7 @@ https://github.com/tenox7/ttyplot/archive/refs/tags/1.7.2.tar.gz
 https://github.com/tenox7/ttyplot/archive/refs/tags/1.7.3.tar.gz
 https://github.com/tenox7/ttyplot/archive/refs/tags/1.7.4.tar.gz
 https://github.com/tenox7/ttyplot/archive/refs/tags/1.7.6.tar.gz
+https://github.com/tenox7/ttyplot/archive/refs/tags/1.9.1.tar.gz
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.2.0.tar.gz
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.0.tar.gz
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.1.tar.gz
@@ -6640,6 +6700,7 @@ https://github.com/tldr-pages/tldr-c-client/archive/refs/tags/v1.6.1.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.5a.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.7c.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.8.tar.gz
+https://github.com/tmux/tmux/archive/refs/tags/3.8a.tar.gz
 https://github.com/tmux/tmux/releases/download/3.3a/tmux-3.3a.tar.gz
 https://github.com/tmux/tmux/releases/download/3.4/tmux-3.4.tar.gz
 https://github.com/tmux/tmux/releases/download/3.5/tmux-3.5.tar.gz
@@ -6656,6 +6717,7 @@ https://github.com/transmission/transmission/archive/refs/tags/4.0.6.tar.gz
 https://github.com/transmission/transmission/releases/download/3.00/transmission-3.00.tar.xz
 https://github.com/transmission/transmission/releases/download/4.1.3/transmission-4.1.3.tar.xz
 https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz
+https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz
 https://github.com/tree-sitter/tree-sitter-python/archive/refs/tags/v0.21.0.tar.gz
 https://github.com/tree-sitter/tree-sitter-python/archive/refs/tags/v0.23.6.tar.gz
 https://github.com/tree-sitter/tree-sitter-python/archive/refs/tags/v0.25.0.tar.gz
@@ -6677,6 +6739,7 @@ https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.26.0.tar.gz
 https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.0.tar.gz
 https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.1.tar.gz
 https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.2.tar.gz
+https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.3.tar.gz
 https://github.com/troglobit/editline/archive/refs/tags/1.17.1.tar.gz
 https://github.com/troglobit/editline/archive/refs/tags/2.1.0.tar.gz
 https://github.com/troglobit/sysklogd/archive/refs/tags/v2.5.1.tar.gz
@@ -6744,6 +6807,7 @@ https://github.com/umputun/reproxy/archive/refs/tags/v1.2.3.tar.gz
 https://github.com/umputun/reproxy/archive/refs/tags/v1.7.1.tar.gz
 https://github.com/umputun/reproxy/archive/refs/tags/v1.7.2.tar.gz
 https://github.com/umputun/reproxy/archive/refs/tags/v1.7.5.tar.gz
+https://github.com/umputun/reproxy/archive/refs/tags/v1.7.6.tar.gz
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.80.0.tar.gz
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.80.1.tar.gz
 https://github.com/uncrustify/uncrustify/archive/refs/tags/uncrustify-0.81.0.tar.gz
@@ -6814,6 +6878,7 @@ https://github.com/valkey-io/valkey/archive/refs/tags/9.1.3.tar.gz
 https://github.com/valkey-io/valkey/archive/refs/tags/9.1.4.tar.gz
 https://github.com/valkey-io/valkey/archive/refs/tags/9.2.0.tar.gz
 https://github.com/valkey-io/valkey/archive/refs/tags/9.2.1.tar.gz
+https://github.com/valkey-io/valkey/archive/refs/tags/9.2.2.tar.gz
 https://github.com/varlink/libvarlink/archive/refs/tags/23.tar.gz
 https://github.com/varlink/libvarlink/archive/refs/tags/24.tar.gz
 https://github.com/varlink/libvarlink/archive/refs/tags/v24.0.1.tar.gz
@@ -6938,6 +7003,10 @@ https://github.com/vim/vim/archive/refs/tags/v9.2.1470.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1477.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1479.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1491.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1499.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1509.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1514.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1519.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/1.3.1.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/2.0.0.tar.gz
 https://github.com/vmt/udis86/archive/refs/tags/v1.7.2.tar.gz
@@ -6984,6 +7053,7 @@ https://github.com/weechat/weechat/archive/refs/tags/v4.10.2.tar.gz
 https://github.com/weechat/weechat/archive/refs/tags/v4.10.3.tar.gz
 https://github.com/weechat/weechat/archive/refs/tags/v4.10.4.tar.gz
 https://github.com/weechat/weechat/archive/refs/tags/v4.10.5.tar.gz
+https://github.com/weechat/weechat/archive/refs/tags/v4.10.6.tar.gz
 https://github.com/weechat/weechat/archive/refs/tags/v4.2.0.tar.gz
 https://github.com/weechat/weechat/archive/refs/tags/v4.2.1.tar.gz
 https://github.com/weechat/weechat/archive/refs/tags/v4.2.2.tar.gz
@@ -7082,6 +7152,7 @@ https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.4/wxWidgets-3.2.4.
 https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.5/wxWidgets-3.2.5.tar.bz2
 https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.8.1/wxWidgets-3.2.8.1.tar.bz2
 https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.8/wxWidgets-3.2.8.tar.bz2
+https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxWidgets-3.4.0.tar.bz2
 https://github.com/ximion/appstream/archive/refs/tags/v0.16.3.tar.gz
 https://github.com/ximion/appstream/archive/refs/tags/v1.0.5.tar.gz
 https://github.com/ximion/appstream/archive/refs/tags/v1.1.0.tar.gz
@@ -7298,6 +7369,7 @@ https://gitlab.com/mbunkus/mkvtoolnix/-/archive/release-89.0/mkvtoolnix-release-
 https://gitlab.com/procps-ng/procps/-/archive/v4.0.4/procps-v4.0.4.tar.bz2
 https://gitlab.com/procps-ng/procps/-/archive/v4.0.5/procps-v4.0.5.tar.bz2
 https://gitlab.com/procps-ng/procps/-/archive/v4.0.7/procps-v4.0.7.tar.bz2
+https://gitlab.com/procps-ng/procps/-/archive/v4.0.8/procps-v4.0.8.tar.bz2
 https://gitlab.com/psmisc/psmisc/-/archive/v23.6/psmisc-v23.6.tar.bz2
 https://gitlab.com/psmisc/psmisc/-/archive/v23.7/psmisc-v23.7.tar.bz2
 https://gitlab.com/qemu-project/keycodemapdb/-/archive/22b8996dba9041874845c7446ce89ec4ae2b713d/keycodemapdb-22b8996dba9041874845c7446ce89ec4ae2b713d.tar.bz2
@@ -7372,6 +7444,7 @@ https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.26.5/gstreamer-1.
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.26.6/gstreamer-1.26.6.tar.gz
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.26.7/gstreamer-1.26.7.tar.gz
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.26.8/gstreamer-1.26.8.tar.gz
+https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.10/gstreamer-1.28.10.tar.gz
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.6/gstreamer-1.28.6.tar.gz
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.7/gstreamer-1.28.7.tar.gz
 https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.8/gstreamer-1.28.8.tar.gz
@@ -7438,6 +7511,7 @@ https://gitlab.freedesktop.org/upower/upower/-/archive/v1.90.9/upower-v1.90.9.ta
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.3/upower-v1.91.3.tar.bz2
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.4/upower-v1.91.4.tar.bz2
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.5/upower-v1.91.5.tar.bz2
+https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.6/upower-v1.91.6.tar.bz2
 https://gitlab.freedesktop.org/vyivel/libsfdo/-/archive/v0.1.3/libsfdo-v0.1.3.tar.bz2
 https://gitlab.freedesktop.org/vyivel/libsfdo/-/archive/v0.1.4/libsfdo-v0.1.4.tar.bz2
 https://gitlab.freedesktop.org/wayland/wayland-protocols/-/archive/1.32/wayland-protocols-1.32.tar.bz2
@@ -7478,6 +7552,7 @@ https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/0.18.1/wlroots-0.18.1.t
 https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/0.18.2/wlroots-0.18.2.tar.bz2
 https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/0.19.0/wlroots-0.19.0.tar.bz2
 https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/0.20.2/wlroots-0.20.2.tar.bz2
+https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/0.20.3/wlroots-0.20.3.tar.bz2
 https://gitlab.freedesktop.org/xdg/desktop-file-utils/-/archive/0.27/desktop-file-utils-0.27.tar.bz2
 https://gitlab.freedesktop.org/xdg/desktop-file-utils/-/archive/0.28/desktop-file-utils-0.28.tar.bz2
 https://gitlab.freedesktop.org/xdg/desktop-file-utils/-/archive/0.29/desktop-file-utils-0.29.tar.bz2
@@ -7621,6 +7696,7 @@ https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/5.16.0/gtksourceview-5.16
 https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/5.18.0/gtksourceview-5.18.0.tar.bz2
 https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/5.20.0/gtksourceview-5.20.0.tar.bz2
 https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/5.22.0/gtksourceview-5.22.0.tar.bz2
+https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/5.22.1/gtksourceview-5.22.1.tar.bz2
 https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/5.8.0/gtksourceview-5.8.0.tar.bz2
 https://gitlab.gnome.org/GNOME/gvdb/-/archive/2b42fc75f09dbe1cd1057580b5782b08f2dcb400/gvdb-2b42fc75f09dbe1cd1057580b5782b08f2dcb400.tar.bz2
 https://gitlab.gnome.org/GNOME/json-glib/-/archive/1.6.6/json-glib-1.6.6.tar.bz2
@@ -7675,6 +7751,7 @@ https://gitlab.gnome.org/GNOME/libsoup/-/archive/3.6.5/libsoup-3.6.5.tar.bz2
 https://gitlab.gnome.org/GNOME/libsoup/-/archive/3.6.6/libsoup-3.6.6.tar.bz2
 https://gitlab.gnome.org/GNOME/libsoup/-/archive/3.8.0/libsoup-3.8.0.tar.bz2
 https://gitlab.gnome.org/GNOME/libsoup/-/archive/3.8.1/libsoup-3.8.1.tar.bz2
+https://gitlab.gnome.org/GNOME/libsoup/-/archive/3.8.2/libsoup-3.8.2.tar.bz2
 https://gitlab.gnome.org/GNOME/libspelling/-/archive/0.4.0/libspelling-0.4.0.tar.bz2
 https://gitlab.gnome.org/GNOME/libspelling/-/archive/0.4.1/libspelling-0.4.1.tar.bz2
 https://gitlab.gnome.org/GNOME/libspelling/-/archive/0.4.10/libspelling-0.4.10.tar.bz2
@@ -7901,6 +7978,7 @@ https://invent.kde.org/frameworks/kwindowsystem/-/archive/v6.18.0/kwindowsystem-
 https://invent.kde.org/frameworks/kwindowsystem/-/archive/v6.19.0/kwindowsystem-v6.19.0.tar.bz2
 https://invent.kde.org/frameworks/kwindowsystem/-/archive/v6.31.0/kwindowsystem-v6.31.0.tar.bz2
 https://invent.kde.org/frameworks/kwindowsystem/-/archive/v6.32.0/kwindowsystem-v6.32.0.tar.bz2
+https://invent.kde.org/frameworks/kwindowsystem/-/archive/v6.33.0/kwindowsystem-v6.33.0.tar.bz2
 https://invisible-island.net/archives/dialog/dialog-1.3-20240101.tgz
 https://invisible-island.net/archives/dialog/dialog-1.3-20250116.tgz
 https://invisible-island.net/archives/dialog/dialog-1.3-20250817.tgz
@@ -7991,6 +8069,7 @@ https://memcached.org/files/memcached-1.6.39.tar.gz
 https://memcached.org/files/memcached-1.6.40.tar.gz
 https://memcached.org/files/memcached-1.6.45.tar.gz
 https://memcached.org/files/memcached-1.6.46.tar.gz
+https://memcached.org/files/memcached-1.6.47.tar.gz
 https://mesa.freedesktop.org/archive/mesa-23.1.9.tar.xz
 https://mesa.freedesktop.org/archive/mesa-23.2.1.tar.xz
 https://mesa.freedesktop.org/archive/mesa-23.3.1.tar.xz
@@ -8145,6 +8224,7 @@ https://nheko.im/nheko-reborn/coeurl/-/archive/v0.3.2/coeurl-v0.3.2.tar.bz2
 https://nim-lang.org/download/nim-2.2.12.tar.xz
 https://nim-lang.org/download/nim-2.4.0.tar.xz
 https://nim-lang.org/download/nim-2.4.2.tar.xz
+https://nim-lang.org/download/nim-2.4.4.tar.xz
 https://nmap.org/dist/nmap-7.93.tar.bz2
 https://nmap.org/dist/nmap-7.95.tar.bz2
 https://nmap.org/dist/nmap-7.96.tar.bz2
@@ -8211,6 +8291,7 @@ https://raw.githubusercontent.com/Homebrew/patches/d8b2d8c2612fd251ac6de17bf0cc5
 https://raw.githubusercontent.com/macports/macports-ports/edf0ee1e2cf/devel/m4/files/secure_snprintf.patch
 https://raw.githubusercontent.com/orsonteodoro/oiledmachine-overlay/8b1ba379ee536397a77cf12156edce5b36bdeb56/app-admin/keepassxc/files/keepassxc-2.7.6-qt6-support.patch
 https://raw.githubusercontent.com/orsonteodoro/oiledmachine-overlay/master/app-admin/keepassxc/files/keepassxc-2.7.6-qt6-support.patch
+https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.10.0.tgz
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.4.0.tgz
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.5.0.tgz
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.5.2.tgz
@@ -8218,6 +8299,7 @@ https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.6
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.6.1.tgz
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.7.0.tgz
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.8.0.tgz
+https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.9.0.tgz
 https://registry.npmjs.org/@silvia-odwyer/photon-node/-/photon-node-0.3.4.tgz
 https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz
 https://releases.pagure.org/libaio/libaio-0.3.113.tar.gz
@@ -8259,6 +8341,7 @@ https://secure.nic.cz/files/knot-dns/knot-3.5.8.tar.xz
 https://secure.nic.cz/files/knot-dns/knot-3.6.0.tar.xz
 https://secure.nic.cz/files/knot-dns/knot-3.6.1.tar.xz
 https://secure.nic.cz/files/knot-dns/knot-3.6.2.tar.xz
+https://secure.nic.cz/files/knot-dns/knot-3.6.3.tar.xz
 https://secure.nic.cz/files/knot-resolver/knot-resolver-5.6.0.tar.xz
 https://secure.nic.cz/files/knot-resolver/knot-resolver-5.7.4.tar.xz
 https://secure.nic.cz/files/knot-resolver/knot-resolver-6.0.10.tar.xz
@@ -8321,6 +8404,7 @@ https://sourceware.org/pub/valgrind/valgrind-3.25.1.tar.bz2
 https://sourceware.org/pub/valgrind/valgrind-3.26.0.tar.bz2
 https://sourceware.org/pub/valgrind/valgrind-3.27.1.tar.bz2
 https://sourceware.org/pub/valgrind/valgrind-3.28.0.tar.bz2
+https://sourceware.org/pub/valgrind/valgrind-3.28.1.tar.bz2
 https://sqlite.org/2023/sqlite-autoconf-3430000.tar.gz
 https://sqlite.org/2023/sqlite-autoconf-3430100.tar.gz
 https://sqlite.org/2023/sqlite-autoconf-3430200.tar.gz
@@ -8420,6 +8504,7 @@ https://tukaani.org/xz/xz-5.4.5.tar.xz
 https://w1.fi/releases/wpa_supplicant-2.10.tar.gz
 https://w1.fi/releases/wpa_supplicant-2.11.tar.gz
 https://w1.fi/releases/wpa_supplicant-2.12.1.tar.gz
+https://w1.fi/releases/wpa_supplicant-2.12.2.tar.gz
 https://w1.fi/releases/wpa_supplicant-2.12.tar.gz
 https://waf.io/waf-2.0.26.tar.bz2
 https://waf.io/waf-2.0.27.tar.bz2
@@ -8798,6 +8883,7 @@ https://www.python.org/ftp/python/3.14.8/Python-3.14.8.tar.xz
 https://www.python.org/ftp/python/3.15.0/Python-3.15.0.tar.xz
 https://www.python.org/ftp/python/3.15.1/Python-3.15.1.tar.xz
 https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz
+https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz
 https://www.python.org/ftp/python/3.8.17/Python-3.8.17.tgz
 https://www.python.org/ftp/python/3.9.17/Python-3.9.17.tar.xz
 https://www.python.org/ftp/python/3.9.18/Python-3.9.18.tar.xz
@@ -8826,6 +8912,7 @@ https://www.rarlab.com/rar/unrarsrc-7.2.2.tar.gz
 https://www.rarlab.com/rar/unrarsrc-7.2.7.tar.gz
 https://www.rarlab.com/rar/unrarsrc-7.3.1.tar.gz
 https://www.rarlab.com/rar/unrarsrc-7.3.2.tar.gz
+https://www.rarlab.com/rar/unrarsrc-7.3.3.tar.gz
 https://www.sqlite.org/2024/sqlite-autoconf-3450000.tar.gz
 https://www.sqlite.org/2024/sqlite-autoconf-3450100.tar.gz
 https://www.sqlite.org/2024/sqlite-autoconf-3450200.tar.gz

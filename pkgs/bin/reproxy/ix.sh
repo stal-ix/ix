@@ -5,7 +5,7 @@ reproxy
 {% endblock %}
 
 {% block version %}
-1.7.5
+1.7.6
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/umputun/reproxy/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-bf64d3cc63e581c958216f1b4e8211a38332b0cb7994d0ff7be9e2d8c42fd5c5
+bbb5226b99d9fa4f9f9b951ecf53b9b0979ad55ef6cb92e4a985779ca4ce6c19
 {% endblock %}
 
 {% block go_tool %}

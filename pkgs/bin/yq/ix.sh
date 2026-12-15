@@ -5,7 +5,7 @@ yq
 {% endblock %}
 
 {% block version %}
-4.54.3
+4.55.1
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/mikefarah/yq/archive/refs/tags/v{{self.version().strip()}}.ta
 {% endblock %}
 
 {% block go_sha %}
-e3f90f392e41e0a0e07a96a7e6808b8518580bcaa12480347e6a0c5fa06384db
+c942ae935362d8c6bfeae7b81d6c3f59c18bfe2634a6de6e9d1cb76c4efcdd1e
 {% endblock %}
 
 {% block go_bins %}

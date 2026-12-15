@@ -5,12 +5,12 @@ procps
 {% endblock %}
 
 {% block version %}
-4.0.7
+4.0.8
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.com/procps-ng/procps/-/archive/v{{self.version().strip()}}/procps-v{{self.version().strip()}}.tar.bz2
-707d4d43c78b1ff9d0286a4839465e78fa1a82896ec97d3508765b31a808b4b2
+464f16b84d32475f9b12205d419447688e3a079200c392d3d316a75c3c262140
 {% endblock %}
 
 {% block lib_deps %}

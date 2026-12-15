@@ -5,12 +5,12 @@ lerc
 {% endblock %}
 
 {% block version %}
-4.3.0
+4.3.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/Esri/lerc/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-28d74992e0bc0f13ecdda1dd9ca3b40b1a87009369b9ec5a599853f6f311fee7
+38daedd29f8ad4648fe7176a5a0a846b6b9472d26ada08c626dde899cece0806
 {% endblock %}
 
 {% block lib_deps %}

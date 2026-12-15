@@ -5,10 +5,10 @@ wlroots
 {% endblock %}
 
 {% block version %}
-0.20.2
+0.20.3
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/{{self.version().strip()}}/wlroots-{{self.version().strip()}}.tar.bz2
-20c37b521dc3054b6e9627b79bdd45fc716db9ebc58bdf97e57e84d04b04610f
+86194f3360217e1aa65b48422f236d54659d5c1725e4354d64c100da4840be1e
 {% endblock %}

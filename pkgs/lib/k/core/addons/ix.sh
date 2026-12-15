@@ -5,12 +5,12 @@ kcoreaddons
 {% endblock %}
 
 {% block version %}
-6.32.0
+6.33.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KDE/kcoreaddons/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-d9a12bcd47fab45c8a1ee223e0dbda349028186b3aaed16be8f03417d184942e
+29e2c04f9ae2d376d614e113311d5a0cbd40b7f69e3a380135c6a11d5250824d
 {% endblock %}
 
 {% block lib_deps %}

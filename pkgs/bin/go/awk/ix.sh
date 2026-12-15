@@ -5,7 +5,7 @@ goawk
 {% endblock %}
 
 {% block version %}
-1.32.0
+1.33.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/benhoyt/goawk/archive/refs/tags/v{{self.version().strip()}}.t
 {% endblock %}
 
 {% block go_sha %}
-826b620ad9fcecb5989e9a41b051ce84d15ffa65a5000c630f81a88b5350a10b
+1452292fb9588d914678ab898518065ceeb56d99a58db2ab63b5e8fc0d09e65d
 {% endblock %}
 
 {% block go_bins %}
@@ -21,5 +21,5 @@ goawk
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/26
+bin/go/lang/27
 {% endblock %}

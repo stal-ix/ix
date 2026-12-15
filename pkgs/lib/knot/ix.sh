@@ -5,12 +5,12 @@ knot
 {% endblock %}
 
 {% block version %}
-3.6.2
+3.6.3
 {% endblock %}
 
 {% block fetch %}
 https://secure.nic.cz/files/knot-dns/knot-{{self.version().strip()}}.tar.xz
-2916ac117ac77d1f2341a6562e47d797493521b791b414960a382cb5bc113e21
+f757bdb6fe77c9818c503b7bdd6f7e11618cd26b4bcc00dbadb314b3b5fbfcdd
 {% endblock %}
 
 {% block lib_deps %}

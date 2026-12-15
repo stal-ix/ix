@@ -5,12 +5,12 @@ gtksourceview
 {% endblock %}
 
 {% block version %}
-5.22.0
+5.22.1
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/{{self.version().strip()}}/gtksourceview-{{self.version().strip()}}.tar.bz2
-f10f79865234b7c277b419a9647e78f329371d5ec3f5010dd0befbe75f3f123e
+7c56167344523f08d34c8e18a8c03e2643b1cca6ade35ea1a40ac75664110938
 {% endblock %}
 
 {% block lib_deps %}

@@ -5,12 +5,12 @@ curl
 {% endblock %}
 
 {% block version %}
-8.23.0
+8.24.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/curl/curl/archive/refs/tags/curl-{{self.version().strip().replace('.', '_')}}.tar.gz
-d0605d5883124ef5ae64c6d2b307e1417c482b362583b57491fdf37d9a99a792
+889729e3d720d3d50aecc11a7f28ad9a84d7eb32fa548e78f212640ac47f4932
 {% endblock %}
 
 {% block bld_tool %}

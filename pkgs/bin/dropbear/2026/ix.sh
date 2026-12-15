@@ -1,12 +1,12 @@
 {% extends '//bin/dropbear/t/ix.sh' %}
 
 {% block version %}
-2026.94
+2026.95
 {% endblock %}
 
 {% block fetch %}
 {{super()}}
-827d3f6e510e7554ee18d5c6a00dfee1a6a555559495e65e2e8f8d41c79eed84
+cf7de5b2e250a95046db6b2881a4220db7ca574bce2a9f8224dbcea79bec304b
 {% endblock %}
 
 {% block conf_ver %}

@@ -7,12 +7,12 @@ msquic
 {% endblock %}
 
 {% block version %}
-2.6.4
+2.6.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/microsoft/msquic/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-08dac7af2cebb41460d0b716dce82c9c923149b8f29ea6d32321c8794c440994
+9ebc4eeca8556cf2a4ea45584abaf6db4b776bb57572ed975cb7065e2f3635e3
 {% endblock %}
 
 {% block lib_deps %}
