@@ -5414,6 +5414,7 @@ https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v15.2.tar.gz
 https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v15.3.tar.gz
 https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v15.5.tar.gz
 https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v15.7.tar.gz
+https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v16.0.tar.gz
 https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v5.0.tar.gz
 https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v6.3.tar.gz
 https://github.com/nghttp2/nghttp2/archive/refs/tags/v1.56.0.tar.gz

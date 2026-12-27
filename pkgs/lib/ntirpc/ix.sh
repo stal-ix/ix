@@ -5,12 +5,12 @@ ntirpc
 {% endblock %}
 
 {% block version %}
-15.11
+16.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/nfs-ganesha/ntirpc/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-60f1101e9241660e27da71342b8e2b8c07912b9c67b278bcce084adf363d19dc
+9f95a55f13e73f7282f1a1758793181c69537344fcc9e37e41afde0230b47b1b
 {% endblock %}
 
 {% block lib_deps %}
