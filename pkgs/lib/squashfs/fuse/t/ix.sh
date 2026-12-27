@@ -5,12 +5,12 @@ squashfuse
 {% endblock %}
 
 {% block version %}
-0.6.5
+0.6.6
 {% endblock %}
 
 {% block fetch %}
 https://github.com/vasi/squashfuse/archive/refs/tags/{{self.version().strip()}}.tar.gz
-d7c324bd320c4e36de72b2b9db1d5c04c7c04ec57b03c29c7a4870e1ec58a018
+73fee6f9e48ac99eab60edbfdcdf27cf39b253feb4e1772d6daeba69fd3fb082
 {% endblock %}
 
 {% block lib_deps %}
