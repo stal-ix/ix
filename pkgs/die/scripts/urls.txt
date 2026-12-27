@@ -5924,6 +5924,7 @@ https://github.com/pwmt/girara/archive/refs/tags/2026.07.18.tar.gz
 https://github.com/pwmt/zathura-cb/archive/refs/tags/0.1.11.tar.gz
 https://github.com/pwmt/zathura-cb/archive/refs/tags/2026.07.18.tar.gz
 https://github.com/pwmt/zathura-djvu/archive/refs/tags/2026.07.18.tar.gz
+https://github.com/pwmt/zathura-djvu/archive/refs/tags/2026.12.22.tar.gz
 https://github.com/pwmt/zathura-pdf-mupdf/archive/refs/tags/0.4.0.tar.gz
 https://github.com/pwmt/zathura-pdf-mupdf/archive/refs/tags/0.4.4.tar.gz
 https://github.com/pwmt/zathura-pdf-mupdf/archive/refs/tags/2026.07.18.tar.gz
