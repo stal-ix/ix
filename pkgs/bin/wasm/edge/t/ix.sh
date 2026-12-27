@@ -19,6 +19,7 @@ lib/c++
 lib/zstd
 lib/boost
 lib/spdlog
+lib/tree/sitter
 {% endblock %}
 
 {% block cmake_flags %}
