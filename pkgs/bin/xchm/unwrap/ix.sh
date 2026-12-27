@@ -15,7 +15,7 @@ https://github.com/rzvncj/xCHM/archive/refs/tags/{{self.version().strip()}}.tar.
 
 {%block bld_libs %}
 lib/c
-lib/chm
+lib/mspack
 lib/wx/widgets
 {% endblock %}
 
