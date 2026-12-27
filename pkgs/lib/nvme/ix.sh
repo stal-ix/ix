@@ -5,12 +5,12 @@ libnvme
 {% endblock %}
 
 {% block version %}
-1.17
+1.17.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/linux-nvme/libnvme/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-a73e9d3d14bbd7d9d5c79c6d470bf136e94c76d89ce2dfbc384945ad9467d8d0
+4e935f8d23df7f4a77eec1d84b200ea862c051fc08c6981316d73b882e9689c2
 {% endblock %}
 
 {% block lib_deps %}
