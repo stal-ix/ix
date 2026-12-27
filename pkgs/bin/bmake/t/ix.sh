@@ -5,12 +5,12 @@ bmake
 {% endblock %}
 
 {% block version %}
-20261212
+20261221
 {% endblock %}
 
 {% block fetch %}
 https://www.crufty.net/ftp/pub/sjg/bmake-{{self.version().strip()}}.tar.gz
-a28f0b96120463a00cc6760a9d7b3bda312ba7ef7bf94d745d01ede6e7477bb9
+3301026c2f53ae5546d2fb6eb1edc01237c6513d30aaa61e3ba263a65ca665da
 {% endblock %}
 
 {% block bld_libs %}
