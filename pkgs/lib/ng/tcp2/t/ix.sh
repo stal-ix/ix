@@ -5,12 +5,12 @@ ngtcp2
 {% endblock %}
 
 {% block version %}
-1.27.0
+1.27.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/ngtcp2/ngtcp2/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-d06512282a247c4cceff43e0ccd97f1c911e972ca2da1686461834a2662d6141
+01a8357d3a99f3acff9ab030964ce956c323e339a91fbacb159e6b0e1e7956ed
 {% endblock %}
 
 {% block lib_deps %}
