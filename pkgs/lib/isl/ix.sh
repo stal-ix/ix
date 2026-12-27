@@ -5,12 +5,12 @@ isl
 {% endblock %}
 
 {% block version %}
-0.28
+0.28.1
 {% endblock %}
 
 {% block fetch %}
 https://libisl.sourceforge.io/isl-{{self.version().strip()}}.tar.xz
-3dc31b8e1b18329e42d5dfbf84dd55e15c59b61569a2ab246f61497d9592f727
+e8cd19c1647f98eeb331542b057507e6ed7159288ae0012781d7a481992a16ff
 {% endblock %}
 
 {% block lib_deps %}
