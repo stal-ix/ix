@@ -10,9 +10,9 @@ export CXX=c++
 # ftlc is its own linker; libtool wants a name
 export LD=cc
 
-# a library keeps what its objects were compiled from, see ftlcc;
-# ${out} is <store>/<uid>-<kind>-<name>
-K=
+# objects are compiled from a copy of their source and headers, see ftlcc;
+# a library keeps the copy: ${out} is <store>/<uid>-<kind>-<name>
+K=${tmp}/ftl
 N=${out##*/}
 
 case ${N#*-} in
