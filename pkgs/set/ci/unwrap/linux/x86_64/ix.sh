@@ -1086,4 +1086,6 @@ bin/java/21
 bin/java/25
 lib/str(kind=lib)
 bin/anti/gravity/cli/wrap
+bin/ftlc
+bin/pigz(c_compiler=bin/ftlc/full)
 {% endblock %}
