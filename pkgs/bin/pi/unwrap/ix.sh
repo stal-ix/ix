@@ -11,12 +11,12 @@ pi-coding-agent
 {% endblock %}
 
 {% block version %}
-1.11.0
+1.12.0
 {% endblock %}
 
 {% block fetch %}
 https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-{{self.version().strip()}}.tgz
-a8d6a684af4c6744dafc12a72a58e85aa188534f54dee4db03a277e3a9e2638e
+a5fc1fe385c0860780dac88ae5cd94282b099ec5da7ee397b11582de5713bf12
 https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz
 8dd0d365fb49c0e7cc42d6a00df6fb2da9056fc24492094346fc34ecdbcf28ca
 https://registry.npmjs.org/@silvia-odwyer/photon-node/-/photon-node-0.3.4.tgz
