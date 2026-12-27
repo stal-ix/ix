@@ -5981,6 +5981,7 @@ https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.2.3.tar.g
 https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.2.4.tar.gz
 https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.3.0.tar.gz
 https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.3.1.tar.gz
+https://github.com/qbittorrent/qBittorrent/archive/refs/tags/release-5.3.2.tar.gz
 https://github.com/qpdf/qpdf/archive/refs/tags/v11.10.0.tar.gz
 https://github.com/qpdf/qpdf/archive/refs/tags/v11.10.1.tar.gz
 https://github.com/qpdf/qpdf/archive/refs/tags/v11.6.1.tar.gz
