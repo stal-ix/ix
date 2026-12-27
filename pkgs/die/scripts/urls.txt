@@ -4289,6 +4289,7 @@ https://github.com/intel/intel-one-mono/releases/download/V1.2.1/otf.zip
 https://github.com/intel/intel-one-mono/releases/download/V1.4.0/otf.zip
 https://github.com/intel/libipt/archive/refs/tags/v2.0.6.tar.gz
 https://github.com/intel/libipt/archive/refs/tags/v2.1.2.tar.gz
+https://github.com/intel/libipt/archive/refs/tags/v2.2.1.tar.gz
 https://github.com/intel/libipt/archive/refs/tags/v2.2.tar.gz
 https://github.com/intel/thermal_daemon/archive/refs/tags/v2.15.10.tar.gz
 https://github.com/intel/thermal_daemon/archive/refs/tags/v2.5.12.tar.gz

@@ -5,12 +5,12 @@ libipt
 {% endblock %}
 
 {% block version %}
-2.2
+2.2.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/intel/libipt/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-f09a18fefba81d4fc2530d90858789e0c596f1b634e5777e6ccaf492966e9845
+e27a71b6023288d7a5658b99f65d5a9f2c9aea9813092a913a8070a784ea999e
 {% endblock %}
 
 {% block env %}
