@@ -5,12 +5,12 @@ nvtop
 {% endblock %}
 
 {% block version %}
-3.4.0
+4.0.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/Syllo/nvtop/archive/refs/tags/{{self.version().strip()}}.tar.gz
-7979f425dc2b748ff191e3999a0994af6154795e0e8640fae1e177684a296e08
+768d0f8f0d60c01cff8bdc78d5913f3be2e0fb0ecaa65aab7386307d8def3bff
 {% endblock %}
 
 {% block bld_libs %}

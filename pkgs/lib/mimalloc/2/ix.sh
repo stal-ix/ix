@@ -5,12 +5,12 @@ mimalloc
 {% endblock %}
 
 {% block version %}
-2.5.5
+2.5.6
 {% endblock %}
 
 {% block fetch %}
 https://github.com/microsoft/mimalloc/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-cf085da70eec8f57ff8e82b48c537de07351302152c5bd313fa71e6e7fbf4d52
+89694ebd01aaf7a19e10877e28ebb6d9e68463e7661b083c8adad927e3e6a5fe
 {% endblock %}
 
 {% block bld_libs %}

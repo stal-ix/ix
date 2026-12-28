@@ -5,7 +5,7 @@ viu
 {% endblock %}
 
 {% block version %}
-1.6.1
+1.8.0
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/atanunq/viu/archive/refs/tags/v{{self.version().strip()}}.tar
 {% endblock %}
 
 {% block cargo_sha %}
-c09f11f457c5f820de831fcfc7beaaeb6ce9db2367ee0f5f5e54039dd47f0d02
+1b87e82d0cf75f6403ae95b71f993be02027f4e734a3c871636578ac3f90191c
 {% endblock %}
 
 {% block patch %}
@@ -26,5 +26,5 @@ viu
 {% endblock %}
 
 {% block cargo_tool %}
-bld/cargo/86
+bld/cargo/96
 {% endblock %}

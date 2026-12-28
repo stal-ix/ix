@@ -5,12 +5,12 @@ screen
 {% endblock %}
 
 {% block version %}
-5.0.3
+5.0.4
 {% endblock %}
 
 {% block fetch %}
 https://ftp.gnu.org/gnu/screen/screen-{{self.version().strip()}}.tar.gz
-941c98ffecdca4bff4bbd1cd6f08fbd18967353affc46521040a999dafbd39a2
+8abd465f20e7f5e0eb506557bfdb8f9dea411667a34403aad20b6391c718aa21
 {% endblock %}
 
 {% block bld_libs %}

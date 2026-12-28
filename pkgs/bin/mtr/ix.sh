@@ -21,7 +21,7 @@ mtr
 {% endblock %}
 
 {% block version %}
-0.96
+0.97
 {% endblock %}
 
 {% block bld_libs %}

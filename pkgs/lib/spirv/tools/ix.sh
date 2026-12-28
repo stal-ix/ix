@@ -5,12 +5,12 @@ SPIRV-Tools
 {% endblock %}
 
 {% block version %}
-1.4.363.0
+1.4.370.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/vulkan-sdk-{{self.version().strip()}}.zip
-57eed292ddaa7a42fbcd3d6c67aeb1dcb944191d62c46dbe80979e691c7619d5
+41b15d87754de312dc6886e84a0d67b5298271d5164116ee504437c6a33ddb62
 {% include '//lib/spirv/headers/ver.sh' %}
 {% endblock %}
 

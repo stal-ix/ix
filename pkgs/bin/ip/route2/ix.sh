@@ -5,12 +5,12 @@ iproute2
 {% endblock %}
 
 {% block version %}
-7.3.0
+7.4.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/iproute2/iproute2/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-154088d6af9624dd0c864b029623503bb590c4901cb0a721d48a08a388ee97a5
+f4bc97627b4255dfe0f6d73b63f475cccc16c027a0fe8cf5ccc26d944b490245
 {% endblock %}
 
 {% block bld_libs %}

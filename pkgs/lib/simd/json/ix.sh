@@ -5,12 +5,12 @@ simdjson
 {% endblock %}
 
 {% block version %}
-5.4.1
+5.6.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/simdjson/simdjson/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-69441a278d01f834d3af21b6298ed7943afebfd04053b3830d584b2c4149f646
+c06a2f5a9d06affb1e6025203eb0b3fd7312ff7d69ab0cbd784cf1630a7b5c95
 {% endblock %}
 
 {% block lib_deps %}

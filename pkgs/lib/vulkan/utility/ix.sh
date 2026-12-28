@@ -5,12 +5,12 @@ Vulkan-Utility-Libraries
 {% endblock %}
 
 {% block version %}
-1.4.363.0
+1.4.370.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KhronosGroup/Vulkan-Utility-Libraries/archive/refs/tags/vulkan-sdk-{{self.version().strip()}}.tar.gz
-a5308b62e3bac84cf45c4d7dd5b830aabace4847fdb71f4fd7db3be034c2bebf
+41af4da957498ec60097b0a06c3cb24472dad1caa2f04e0a3c3ab3b9713e02b6
 {% endblock %}
 
 {% block lib_deps %}

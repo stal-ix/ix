@@ -5,12 +5,12 @@ mtools
 {% endblock %}
 
 {% block version %}
-4.0.50
+4.0.51
 {% endblock %}
 
 {% block fetch %}
 http://ftp.gnu.org/gnu/mtools/mtools-{{self.version().strip()}}.tar.lz
-6adccaf371081efb6cf2fe687c88746c0978bafeb9deed5c2b03992704a1a6ab
+b2ff1befd2b4635b6ff65dd658d83f70329394708c01369399aee3d65c19e611
 {% endblock %}
 
 {% block bld_libs %}

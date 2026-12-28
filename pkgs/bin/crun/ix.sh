@@ -5,7 +5,7 @@ crun
 {% endblock %}
 
 {% block version %}
-1.31
+1.32
 {% endblock %}
 
 {% block git_repo %}
@@ -17,7 +17,7 @@ https://github.com/containers/crun
 {% endblock %}
 
 {% block git_sha %}
-201bfe2033357d4a190fb24b15804f6648fedbb3efb98a1da55e50be2f2d781d
+b978ee847bffbac5a872e2281c431cb5a87e1dd6f43dfaa69e855630aa612e3a
 {% endblock %}
 
 {% block bld_libs %}

@@ -5,12 +5,12 @@ fuzzel
 {% endblock %}
 
 {% block version %}
-1.15.0
+1.15.1
 {% endblock %}
 
 {% block fetch %}
 https://codeberg.org/dnkl/fuzzel/archive/{{self.version().strip()}}.tar.gz
-95b6c022fc1f1c7ab586d47c1594417cc311bf41ea8f5f8b5641478da7b5cf3b
+c3ac956fc8dc1056d3db3a670efa2bbd9cb6be229f43fa3ca64d52f7445072af
 {% endblock %}
 
 {% block bld_libs %}

@@ -5,12 +5,12 @@ fsearch
 {% endblock %}
 
 {% block version %}
-0.3.2
+0.3.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/cboxdoerfer/fsearch/archive/refs/tags/{{self.version().strip()}}.tar.gz
-2c9bc7de9ac1ba72232cb4d66a750fe04210fdae96273f04316b6616fc098308
+ac63231d6ce5eeee3b6603220c5bedefd046fd4b436009308a42c7858cf1f605
 {% endblock %}
 
 {% block bld_libs %}

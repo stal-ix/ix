@@ -64,6 +64,32 @@ bld/meson/9
 {% endblock %}
 
 {% block patch %}
+# libgit2 2.0 compatibility, from upstream Nix commit 9b7e4d9ba0ac.
+patch -p1 <<'EOF'
+diff --git a/src/libfetchers/git-utils.cc b/src/libfetchers/git-utils.cc
+--- a/src/libfetchers/git-utils.cc
++++ b/src/libfetchers/git-utils.cc
+@@ -44,6 +44,10 @@
+ #include <git2/sys/mempack.h>
+ #include <git2/tag.h>
+ #include <git2/tree.h>
++/* TODO: Switch to git_status_workdir API. */
++#if LIBGIT2_VERSION_CHECK(2, 0, 0)
++#  include <git2/deprecated.h>
++#endif
+
+ #include <boost/unordered/concurrent_flat_set.hpp>
+ #include <boost/unordered/unordered_flat_map.hpp>
+@@ -142,7 +146,6 @@
+ typedef std::unique_ptr<git_commit, Deleter<git_commit_free>> Commit;
+ typedef std::unique_ptr<git_reference, Deleter<git_reference_free>> Reference;
+ typedef std::unique_ptr<git_describe_result, Deleter<git_describe_result_free>> DescribeResult;
+-typedef std::unique_ptr<git_status_list, Deleter<git_status_list_free>> StatusList;
+ typedef std::unique_ptr<git_remote, Deleter<git_remote_free>> Remote;
+ typedef std::unique_ptr<git_config, Deleter<git_config_free>> GitConfig;
+ typedef std::unique_ptr<git_config_backend, decltype([](git_config_backend * backend) {
+EOF
+
 find . -type f | while read l; do
     sed -e 's|-Werror=suggest-override||g' \
         -e 's|-Werror=switch-enum||g' \

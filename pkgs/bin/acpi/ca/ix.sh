@@ -5,12 +5,12 @@ acpica
 {% endblock %}
 
 {% block version %}
-20260930
+20261217
 {% endblock %}
 
 {% block fetch %}
 https://github.com/acpica/acpica/archive/refs/tags/{{self.version().strip()}}.tar.gz
-feddab0f42f1e01afa3b8ec04f3aaef5e61e891225b8dc8776953ca9f3df1449
+6c448eb13612a3bceba017021f2da88fea0de1323a072f91295b4f339ed30e5a
 {% endblock %}
 
 {% block bld_libs %}

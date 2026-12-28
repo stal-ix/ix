@@ -5,7 +5,7 @@ fzf
 {% endblock %}
 
 {% block version %}
-0.76.0
+0.77.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/junegunn/fzf/archive/refs/tags/v{{self.version().strip()}}.ta
 {% endblock %}
 
 {% block go_sha %}
-d91823777a22e841643645d13a522978e7ab0f4036b0dbdef5c0f4dfa3c6284f
+9ff31496271b7060976d924318d1d515bf6893cf4b59af1ddbb2fad13fdfab2e
 {% endblock %}
 
 {% block go_bins %}

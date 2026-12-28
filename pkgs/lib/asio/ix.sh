@@ -5,7 +5,7 @@ asio
 {% endblock %}
 
 {% block version %}
-1.38.2
+1.40.0
 {% endblock %}
 
 {% block fetch %}

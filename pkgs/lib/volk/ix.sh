@@ -5,12 +5,12 @@ volk
 {% endblock %}
 
 {% block version %}
-1.4.363.0
+1.4.370.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/zeux/volk/archive/refs/tags/vulkan-sdk-{{self.version().strip()}}.tar.gz
-1547d8d74395d4048fb3f4a6313da56db626e89b55db238d0d7e8944c8a645f3
+95a1baa6c87a59da748f16a8aa96e44e6b2a5ae37d5e4969d6a00f39a0024292
 {% endblock %}
 
 {% block lib_deps %}

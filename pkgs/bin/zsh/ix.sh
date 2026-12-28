@@ -5,12 +5,12 @@ zsh
 {% endblock %}
 
 {% block version %}
-5.9.2
+5.9.3
 {% endblock %}
 
 {% block fetch %}
 https://www.zsh.org/pub/zsh-{{self.version().strip()}}.tar.xz
-36fa734374b44783582cec09bcd67822e2f992c779ec1624ab5596df078d2f81
+460a07591097aab196da8befad6941e9495bd8412d1470e2fc3fac6b74d40c26
 {% endblock %}
 
 {% block bld_libs %}

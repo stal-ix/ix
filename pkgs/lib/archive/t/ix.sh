@@ -5,12 +5,12 @@ libarchive
 {% endblock %}
 
 {% block version %}
-3.8.11
+3.8.12
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libarchive/libarchive/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-6e9560b2e0659ff688c5efb7717a68bb06b28ef65a69addcd6c424eaf9c319b1
+3a4944481eaf483ce1773684aadffc6573a4b59943a0db8424cc18271e7b9ef4
 {% endblock %}
 
 {% block cmake_flags %}

@@ -5,12 +5,12 @@ oneTBB
 {% endblock %}
 
 {% block version %}
-2023.2.0
+2023.3.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/oneapi-src/oneTBB/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-80cb62e62defeee67ea1885a6f72d97ac81404f8fde9cded62fb51524808a30c
+f2d7d19d8ae965723bf28d39325c29b1eee4c2f7529adbd8a5853017014e0c20
 {% endblock %}
 
 {% block lib_deps %}

@@ -5,12 +5,12 @@ yquake2
 {% endblock %}
 
 {% block version %}
-8.70
+8.81
 {% endblock %}
 
 {% block fetch %}
 https://github.com/yquake2/yquake2/archive/refs/tags/QUAKE2_{{self.version().strip().replace('.', '_')}}.tar.gz
-ace0a4eb4326e6406519c1ffe378f08f59080c8d5272e814ee898fa28e5739c2
+0582568d9ee67963d7e5ec755ce34aee54571bbf38c09e56be7aefe444e7d9c9
 {% endblock %}
 
 {% block modules %}

@@ -5,7 +5,7 @@ forgejo
 {% endblock %}
 
 {% block version %}
-17.0.3
+17.0.5
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://codeberg.org/forgejo/forgejo/archive/v{{self.version().strip()}}.tar.gz
 {% endblock %}
 
 {% block go_sha %}
-677f452e11456841a6a5c050c402d3d47198ab9099568b46593f5b64b4b398c6
+88b4fef9466faed00daffd308a912a714d2686fb7df6f5e85178ec4297134ef2
 {% endblock %}
 
 {% block go_tool %}

@@ -5,12 +5,12 @@ libsodium
 {% endblock %}
 
 {% block version %}
-1.0.22
+1.0.23
 {% endblock %}
 
 {% block fetch %}
 https://github.com/jedisct1/libsodium/archive/refs/tags/{{self.version().strip()}}-RELEASE.tar.gz
-5838bb0c3da6148c24ebe531d1ed1297de9a87aea77d426bcd99f289e681631c
+c0c33f431c74b54b02375168589293bacba0cfb17dd5b0e801e4b06d47829b53
 {% endblock %}
 
 {% block lib_deps %}

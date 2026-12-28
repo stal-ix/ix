@@ -5,7 +5,7 @@ yggdrasil-go
 {% endblock %}
 
 {% block version %}
-0.5.15
+0.5.16
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/yggdrasil-network/yggdrasil-go/archive/refs/tags/v{{self.vers
 {% endblock %}
 
 {% block go_sha %}
-e837dd6215e6f04e8264fb636b605c356f78e8440d348714b8757ab6c6012f03
+55521a05e3ef9c4a37f3b368253349e75886d9790a633dfeb603390a389386ae
 {% endblock %}
 
 {% block go_tool %}

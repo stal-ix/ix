@@ -5,7 +5,7 @@ cosign
 {% endblock %}
 
 {% block version %}
-3.1.6
+3.1.7
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/sigstore/cosign/archive/refs/tags/v{{self.version().strip()}}
 {% endblock %}
 
 {% block go_sha %}
-a9327c090b0f90f7839ee3a3623f11c94b8032b5ed05432f2995a3bc6f8e7566
+ff8f9ea24702cf5c84f74ccf24fa28372e4905c28cd49ac1792d9a55d4541daa
 {% endblock %}
 
 {% block unpack %}

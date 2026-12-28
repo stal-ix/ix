@@ -5,12 +5,12 @@ nano
 {% endblock %}
 
 {% block version %}
-9.3
+9.4
 {% endblock %}
 
 {% block fetch %}
 https://www.nano-editor.org/dist/v{{self.version().strip() | field(0)}}/nano-{{self.version().strip()}}.tar.xz
-a9affc52c9596ee0682bcdd4ceb3c0b235eb221d83d733dfd9b0dff45897cb0d
+f3b688f50d7458cd6cfcea1200a8dad7405fe92da7036200eb7ecf42480c99be
 {% endblock %}
 
 {% block bld_libs %}

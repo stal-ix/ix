@@ -5,12 +5,12 @@ zathura
 {% endblock %}
 
 {% block version %}
-2026.10.23
+2026.12.22
 {% endblock %}
 
 {% block fetch %}
 https://github.com/pwmt/zathura/archive/refs/tags/{{self.version().strip()}}.tar.gz
-664e3770fd487e3a0a47b05bb53b25cf0deca4ca001c7b82b0fb2fbb754b37d8
+97f90ffc2ff4e867dc1ec74998f008ccc4cf005cc3fa798a5471a80bd4e40f90
 {% endblock %}
 
 {% block bld_libs %}

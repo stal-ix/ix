@@ -5,7 +5,7 @@ loksh
 {% endblock %}
 
 {% block version %}
-7.9
+8.0
 {% endblock %}
 
 {% block git_repo %}
@@ -17,7 +17,7 @@ https://github.com/dimkr/loksh
 {% endblock %}
 
 {% block git_sha %}
-3e046a38b747b072fe85e057f2e35932decdae329a445ac66d9523f1b131749b
+cb60fda6d105e501dc70a3956af591d029ac1354e316e84cfa29965a83f034ea
 {% endblock %}
 
 {% block lib_deps %}

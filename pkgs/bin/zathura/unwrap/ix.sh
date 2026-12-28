@@ -1,7 +1,7 @@
 {% extends '//bin/zathura/headers/ix.sh' %}
 
 {% block ver %}
-8_9
+9_10
 {% endblock %}
 
 {% block plugins %}

@@ -5,12 +5,12 @@ strace
 {% endblock %}
 
 {% block version %}
-7.3
+7.4
 {% endblock %}
 
 {% block fetch %}
 https://strace.io/files/{{self.version().strip()}}/strace-{{self.version().strip()}}.tar.xz
-529634c40910895a9a1f3c5c1e65da2ca9ed72fb158dfc4bcc89efdf05e39b72
+0f25f761009ddf1da342570ee30ebcda48306a30a88c3689aa99f7ee8f4ec2b4
 {% endblock %}
 
 {% block bld_libs %}

@@ -5,12 +5,12 @@ Vulkan-Headers
 {% endblock %}
 
 {% block version %}
-1.4.363.0
+1.4.370.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/vulkan-sdk-{{self.version().strip()}}.tar.gz
-4a078be12bef21cfebc09d878b77a63cff9d68f899254a0b00d0e37ef73e7f7e
+e5c30210ffe513138552c12f5e3cc98224c9982df6ed93a4b7c76e7a8524ac1e
 {% endblock %}
 
 {% block lib_deps %}

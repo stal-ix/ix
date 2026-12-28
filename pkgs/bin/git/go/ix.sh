@@ -5,7 +5,7 @@ go-git
 {% endblock %}
 
 {% block version %}
-5.19.2
+5.19.5
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/go-git/go-git/archive/refs/tags/v{{self.version().strip()}}.t
 {% endblock %}
 
 {% block go_sha %}
-e942426ed11fb857a766134dc3262b013c29efc963c59d8214009ca9a945db36
+7137fd50691118e4b3479b37076acec0cc40148588448de139ae19f7905affa4
 {% endblock %}
 
 {% block unpack %}
@@ -26,5 +26,5 @@ go-git
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/26
+bin/go/lang/27
 {% endblock %}

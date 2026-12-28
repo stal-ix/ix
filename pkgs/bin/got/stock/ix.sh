@@ -5,12 +5,12 @@ got-portable
 {% endblock %}
 
 {% block version %}
-0.131
+0.133
 {% endblock %}
 
 {% block fetch %}
 https://gameoftrees.org/releases/portable/got-portable-{{self.version().strip()}}.tar.gz
-7c0cde4201feaa398d1e9bf8a8bb697bb39b2dfba05a317d9fae20f1b19b51f1
+510dfeeaba4558253eadf313a48285da3ecc3cceaa5ac2ad28089d13da422f0c
 {% endblock %}
 
 {% block bld_libs %}

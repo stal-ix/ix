@@ -5,12 +5,12 @@ glib
 {% endblock %}
 
 {% block version %}
-2.90.2
+2.90.3
 {% endblock %}
 
 {% block fetch %}
 https://download.gnome.org/sources/glib/{{self.version()[:4]}}/glib-{{self.version().strip()}}.tar.xz
-edf473b4f5ee70a31d2410622ee605dc4a2c8c46dbc0ec53c9abbaf3960232fd
+03210c169b2e5f122fd7e12070c7423f4fbf9139cecdeb9c6a11ef4d46773574
 {% endblock %}
 
 {% block lib_deps %}

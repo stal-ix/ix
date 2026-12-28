@@ -5,7 +5,7 @@ oras
 {% endblock %}
 
 {% block version %}
-1.4.0
+1.5.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/oras-project/oras/archive/refs/tags/v{{self.version().strip()
 {% endblock %}
 
 {% block go_sha %}
-91d4717ef70fab2685127ed7c058a8f36cf86d589df11a852531285781744b6e
+8f0c0ba2c1d536e967fc84d5180f9d7a3c4021e96b3566aa2327bfbc731d45c4
 {% endblock %}
 
 {% block unpack %}

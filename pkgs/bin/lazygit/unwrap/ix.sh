@@ -5,7 +5,7 @@ lazygit
 {% endblock %}
 
 {% block version %}
-0.68.0
+0.69.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/jesseduffield/lazygit/archive/refs/tags/v{{self.version().str
 {% endblock %}
 
 {% block go_sha %}
-a376a1662a6515c6368550eec9af4efa00492f217f198d3e0818f385eb8d7e1e
+e798225d3df33aebab18d8767bcec722239f88fef2511375812aa2fb21f825ca
 {% endblock %}
 
 {% block go_tool %}

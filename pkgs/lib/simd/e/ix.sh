@@ -11,12 +11,12 @@ simde
 {% endblock %}
 
 {% block version %}
-0.8.2
+0.8.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/simd-everywhere/simde/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-ed2a3268658f2f2a9b5367628a85ccd4cf9516460ed8604eed369653d49b25fb
+922bd25ef695f5e518418170c9b91f14255eee9216447d63bc2bb61d92d39cd0
 {% endblock %}
 
 {% block lib_deps %}

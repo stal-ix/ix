@@ -5,7 +5,7 @@ gh-dash
 {% endblock %}
 
 {% block version %}
-4.27.0
+4.28.1
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/dlvhdr/gh-dash/archive/refs/tags/v{{self.version().strip()}}.
 {% endblock %}
 
 {% block go_sha %}
-060a3d5cdd8b4f5f8f64e5fbf0458b7caca0b9c8ff46997908ca1f265ec0461d
+3dfb6b7c22cc0e1bc4c1212370965035f4fc1ad11957b5b17cadfb79fc7a52b2
 {% endblock %}
 
 {% block go_bins %}

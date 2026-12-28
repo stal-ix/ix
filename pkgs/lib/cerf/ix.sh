@@ -5,12 +5,12 @@ libcerf
 {% endblock %}
 
 {% block version %}
-3.9
+3.10
 {% endblock %}
 
 {% block fetch %}
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v{{self.version().strip()}}/libcerf-v{{self.version().strip()}}.tar.bz2
-4c5266c08f7fc939b0f51ae546fa1a7eea2cbfb9484a2c6a88bbea0de005d17e
+548f0f260d3cdadc6dbe5c39cae06b7a682e151a8d6c45fc9f0dffb12bafc325
 {% endblock %}
 
 {% block lib_deps %}

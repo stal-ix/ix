@@ -5,7 +5,7 @@ just
 {% endblock %}
 
 {% block version %}
-1.59.0
+1.60.0
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/casey/just/archive/refs/tags/{{self.version().strip()}}.tar.g
 {% endblock %}
 
 {% block cargo_sha %}
-a6b80f88ef5a1176fddc9807779fa2aca719ce268a3692f201152850d82ccf17
+1b72e0924778aec328bebccc1575526f919138760842def5120cdfa299d0f9d1
 {% endblock %}
 
 {% block cargo_bins %}

@@ -5,12 +5,12 @@ tracy
 {% endblock %}
 
 {% block version %}
-0.15.0
+0.15.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/wolfpld/tracy/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-3d57da54aa67d7875da1e8fecd0bd5957675cef73c27dd52bffb6ab8d290a5e6
+a76f40ad734dcbf1f0fcb9b010b20be7aa61799ccd1f0cfd9204d741055625a4
 {% endblock %}
 
 {% block lib_deps %}

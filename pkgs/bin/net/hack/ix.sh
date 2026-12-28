@@ -21,7 +21,7 @@ nethack
 {% endblock %}
 
 {% block version %}
-5.0.0
+5.0.1
 {% endblock %}
 
 {% block bld_libs %}

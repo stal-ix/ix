@@ -5,7 +5,7 @@ hysteria
 {% endblock %}
 
 {% block version %}
-2.14.0
+2.14.1
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/apernet/hysteria/archive/refs/tags/app/v{{self.version().stri
 {% endblock %}
 
 {% block go_sha %}
-07baa0568e4e6aec945816428b7b849f87c2fbf9014f956620ba77572e602547
+d60006b15e283dd0df3df97af9c5f8cf8c7e9ccd7b9898287a6cdc77173e6928
 {% endblock %}
 
 {% block go_tool %}

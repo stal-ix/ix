@@ -5,12 +5,12 @@ nghttp2
 {% endblock %}
 
 {% block version %}
-1.71.0
+1.72.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/nghttp2/nghttp2/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-81c3702fdaee37145c875cb6d1288698e4f755558341fc85335d9750fb718f33
+0c26590f19f5f152fc05e67eef1d9bae41ffb334d813b8fbd0cb88c30178a4c5
 {% endblock %}
 
 {% block lib_deps %}

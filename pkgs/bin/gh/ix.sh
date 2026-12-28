@@ -5,7 +5,7 @@ cli
 {% endblock %}
 
 {% block version %}
-2.107.0
+2.108.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/cli/cli/archive/refs/tags/v{{self.version().strip()}}.tar.gz
 {% endblock %}
 
 {% block go_sha %}
-062dbef31bba2148cd3233b807047a0159c2fe9cf26d224a38a5e45beee4fc88
+4b9864402b2712ba0d7a2d0648a2650f448db038890adef6c0ad4df9ffb301ed
 {% endblock %}
 
 {% block unpack %}

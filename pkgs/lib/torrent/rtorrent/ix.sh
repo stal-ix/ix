@@ -5,12 +5,12 @@ libtorrent
 {% endblock %}
 
 {% block version %}
-0.16.29
+0.16.32
 {% endblock %}
 
 {% block fetch %}
 https://github.com/rakshasa/libtorrent/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-768beab0a37cf7a608bea4b5a73d07bc27e4f7e1429c566987680e5a8ca4bf43
+a49cbb1178dbfbceebbefb49a7a9a9a0eeef805b29d05513222c24d9652e2cab
 {% endblock %}
 
 {% block patch %}

@@ -5,12 +5,12 @@ granite
 {% endblock %}
 
 {% block version %}
-7.8.1
+7.9.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/elementary/granite/archive/refs/tags/{{self.version().strip()}}.tar.gz
-bc8e7946ca091fdeeeebeb64db4e95d33a3ffb879048137f8d8a41ecd76caa3f
+7568ca7b9f8954c80ee84754fb45b3676ad0bb8eab9c15c8d1aa428fa731f70b
 {% endblock %}
 
 {% block lib_deps %}

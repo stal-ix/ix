@@ -5,12 +5,12 @@ appstream
 {% endblock %}
 
 {% block version %}
-1.2.3
+1.2.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/ximion/appstream/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-12f01e127081c485a3e3056b6d30f54d003101689ff815adac6f1ef2b19af6ab
+c29d7f1985082ce1726b6b52e57197e49a4b194dff6afe54e191596d3ed66442
 {% endblock %}
 
 {% block lib_deps %}

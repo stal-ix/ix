@@ -5,12 +5,12 @@ iperf
 {% endblock %}
 
 {% block version %}
-3.22.1
+3.22.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/esnet/iperf/archive/refs/tags/{{self.version().strip()}}.tar.gz
-3551bec8ccd166f90404809dd962a62549fada39d98425921887ee13f0ed201c
+336c78cdccc3d46665b903e96b785ccda58d4856d8ce1404832711d10ef748fa
 {% endblock %}
 
 {% block bld_libs %}

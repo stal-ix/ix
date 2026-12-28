@@ -5,12 +5,12 @@ libpwquality
 {% endblock %}
 
 {% block version %}
-1.4.5
+1.5.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libpwquality/libpwquality/releases/download/libpwquality-{{self.version().strip()}}/libpwquality-{{self.version().strip()}}.tar.bz2
-6fcf18b75d305d99d04d2e42982ed5b787a081af2842220ed63287a2d6a10988
+d6919e7407be27828e3f1606c308562c2aa2497a33c156864056072b3d009d62
 {% endblock %}
 
 {% block lib_deps %}

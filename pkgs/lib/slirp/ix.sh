@@ -5,12 +5,12 @@ libslirp
 {% endblock %}
 
 {% block version %}
-4.9.8
+4.9.9
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v{{self.version().strip()}}/libslirp-v{{self.version().strip()}}.tar.bz2
-f801d68e0d296fea5df3bb450e5462f187d0a0c0ed9de9e49e4293007c012d2d
+687025a9920bbb2ac22359b7fba0a29f445d2707d40e3177b1c4609f5cadf2e3
 {% endblock %}
 
 {% block lib_deps %}

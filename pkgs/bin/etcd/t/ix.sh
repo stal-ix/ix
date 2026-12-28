@@ -5,7 +5,7 @@ etcd
 {% endblock %}
 
 {% block version %}
-3.7.4
+3.7.5
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/etcd-io/etcd/archive/refs/tags/v{{self.version().strip()}}.ta
 {% endblock %}
 
 {% block go_sha %}
-e50c562c39521b777620c53de8f52a26c19e12ba28793252371ad053de467f7b
+f1dffc8f0027c417104686fea388795b848a4a30a093ca57172e91ce43eb4b26
 {% endblock %}
 
 {% block bld_libs %}

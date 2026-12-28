@@ -5,12 +5,12 @@ WasmEdge
 {% endblock %}
 
 {% block version %}
-0.18.1
+0.19.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/WasmEdge/WasmEdge/archive/refs/tags/{{self.version().strip()}}.tar.gz
-2a04eae7111185289e611474e7fbd051b3c3734cc1ad21149c0a6ab93e3419ae
+44021d21515996e998447e747598b3b63e7fd3702fc02bbd932ac04add1c09d1
 {% endblock %}
 
 {% block bld_libs %}
@@ -19,6 +19,7 @@ lib/c++
 lib/zstd
 lib/boost
 lib/spdlog
+lib/tree/sitter
 {% endblock %}
 
 {% block cmake_flags %}

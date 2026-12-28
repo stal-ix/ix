@@ -1066,6 +1066,7 @@ bin/kernel/7/0
 bin/kernel/7/1
 bin/kernel/7/2
 bin/kernel/7/3
+bin/kernel/7/4
 bin/logcli
 bin/logovo
 bin/clang/22
@@ -1075,6 +1076,7 @@ bin/llvm/spirv/23
 bin/meson/1/10
 bin/meson/1/11
 bin/meson/1/12
+bin/meson/1/13
 bin/wine
 bld/java/27
 bin/java/8
@@ -1084,4 +1086,6 @@ bin/java/21
 bin/java/25
 lib/str(kind=lib)
 bin/anti/gravity/cli/wrap
+bin/ftlc
+bin/pigz(c_compiler=bin/ftlc/full)
 {% endblock %}

@@ -5,12 +5,12 @@ RHash
 {% endblock %}
 
 {% block version %}
-1.4.6
+1.4.7
 {% endblock %}
 
 {% block fetch %}
 https://github.com/rhash/RHash/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-9f6019cfeeae8ace7067ad22da4e4f857bb2cfa6c2deaa2258f55b2227ec937a
+fd0c9a540a542dfbdd3474edc2e15f4f77bc91db778e2581f6a2a80f1f5c82c6
 {% endblock %}
 
 {% block lib_deps %}

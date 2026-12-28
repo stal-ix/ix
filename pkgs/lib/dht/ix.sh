@@ -5,12 +5,12 @@ dht
 {% endblock %}
 
 {% block version %}
-0.28
+0.29
 {% endblock %}
 
 {% block fetch %}
 https://github.com/jech/dht/archive/refs/tags/dht-{{self.version().strip()}}.tar.gz
-2f91db29636ca84503b4bb59d7a4a6a681c3a547e12ef775f83e99b69be92f2d
+b2827b3bdcc5c620f301cae68760ee8a6064c04c4cefb2d406e15f5aea1617f6
 https://github.com/transmission/dht/commit/b02da598.patch
 91fb75029bf04456bb7fd9c7cc14d544e906d35a309cc8de5be081049aeb7649
 {% endblock %}

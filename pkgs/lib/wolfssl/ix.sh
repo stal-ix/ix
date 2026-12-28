@@ -5,12 +5,12 @@ wolfssl
 {% endblock %}
 
 {% block version %}
-5.9.4
+5.9.6
 {% endblock %}
 
 {% block fetch %}
 https://github.com/wolfSSL/wolfssl/archive/refs/tags/v{{self.version().strip()}}-stable.tar.gz
-7256bfc89b183a75183806c7debfa203443873b0b4a562e1b80d68e01b45ac57
+e22c032dd03c637f27907b56284d5f17cd3d811ec149fe25cefc6909179a56a2
 {% endblock %}
 
 {% block conf_ver %}

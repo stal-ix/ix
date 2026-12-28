@@ -5,12 +5,12 @@ qpdf
 {% endblock %}
 
 {% block version %}
-12.4.3
+12.4.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/qpdf/qpdf/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-92d3e8c7578569a44c54359fdf8a45bcbb42d2c0f5b9fa19311f878a3c88a896
+31986cd56d18568373f89e7970d1836333c0077e1d55f8923e15181b9c3969b5
 {% endblock %}
 
 {% block bld_libs %}

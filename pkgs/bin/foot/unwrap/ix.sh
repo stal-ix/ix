@@ -5,12 +5,12 @@ foot
 {% endblock %}
 
 {% block version %}
-1.28.0
+1.29.0
 {% endblock %}
 
 {% block fetch %}
 https://codeberg.org/dnkl/foot/archive/{{self.version().strip()}}.tar.gz
-4296be402b5684d049534598e69db92b918f92beac9dab76b585207045f0b037
+52020beae63a66e747d8712e07d5dbf36c2133b04b7153dc53e1366f085a4e38
 {% endblock %}
 
 {% block bld_libs %}

@@ -1,7 +1,9 @@
 {% extends '//die/hub.sh' %}
 
 {% block lib_deps %}
-{% if linux and libc_lite %}
+{% if c_compiler == 'bin/ftlc/full' %}
+{# FTLC gives every program its own libc, and links nothing it did not compile #}
+{% elif linux and libc_lite %}
 lib/musl/unwrap
 {% else %}
 {% if purec %}

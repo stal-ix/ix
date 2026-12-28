@@ -5,12 +5,12 @@ bind9
 {% endblock %}
 
 {% block version %}
-9.20.31
+9.20.32
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.isc.org/isc-projects/bind9/-/archive/v{{self.version().strip()}}/bind9-v{{self.version().strip()}}.tar.bz2?ref_type=tags
-c7f9fbfe2382c9cc6a9b1a6c4fa1261a37104ad3198d2d6b074d43e93dee7a20
+c63a3c3d37d7033ba3f257027552d50fcf709e1f46be24374657ace6f18960de
 {% endblock %}
 
 {% block bld_libs %}

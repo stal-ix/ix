@@ -5,12 +5,12 @@ fnott
 {% endblock %}
 
 {% block version %}
-1.8.0
+1.9.0
 {% endblock %}
 
 {% block fetch %}
 https://codeberg.org/dnkl/fnott/archive/{{self.version().strip()}}.tar.gz
-7e784133bec7cc197bbeed18daf92192f297f7c60d1c25cce318ae09f70ab0e1
+2921afc53fc12aafbe108bcd069e32fc3d4fc2950b25235bceeae27d985c7aa9
 {% endblock %}
 
 {% block bld_libs %}

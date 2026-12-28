@@ -5,12 +5,12 @@ nwipe
 {% endblock %}
 
 {% block version %}
-0.43.1
+0.43.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-134169dc2b0e11c1d3d6ea9c3d03b2dd0a69151cfb612e39ab17a81fd64eb02f
+a5a73e419070f8145746ec2412452478fe7c3759db94285bc2690a05be5d3b91
 {% endblock %}
 
 {% block conf_ver %}

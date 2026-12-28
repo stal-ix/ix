@@ -41,6 +41,13 @@ shut_up
 wrap_cc
 {% endblock %}
 
+{% block cpp_defines %}
+{% if vulkan %}
+{# dropped from Vulkan-Headers 1.4.370, upstream ffmpeg now spells it as a literal too #}
+VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME=\\\"VK_KHR_portability_subset\\\"
+{% endif %}
+{% endblock %}
+
 {% block configure_all_flags %}
 --enable-cross-compile
 --prefix=${out}

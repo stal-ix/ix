@@ -5,12 +5,12 @@ dav1d
 {% endblock %}
 
 {% block version %}
-1.5.5
+1.6.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/videolan/dav1d/archive/refs/tags/{{self.version().strip()}}.tar.gz
-76ad07ab121d68407b64a6f50f540c90ca0b066d178bdc9adbea14acf4ce25a9
+e3793e721f13318e5793f6c6d38dd4584a53870b24a39af76f1ad2cb2c6d294a
 {% endblock %}
 
 {% block lib_deps %}

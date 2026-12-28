@@ -5,7 +5,7 @@ ruff
 {% endblock %}
 
 {% block version %}
-0.17.7
+0.17.8
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/astral-sh/ruff/archive/refs/tags/{{self.version().strip()}}.t
 {% endblock %}
 
 {% block cargo_sha %}
-fccf47f4df673a83fbad09baa1ed4101e9ca524d2391c84032431cbe2e038ad6
+25a96ee1f1a4679e761ffa3bf85e14c456b587038d3586635063df30696be97c
 {% endblock %}
 
 {% block cargo_bins %}

@@ -5,12 +5,12 @@ shadow
 {% endblock %}
 
 {% block version %}
-4.20.4
+4.20.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/shadow-maint/shadow/archive/refs/tags/{{self.version().strip()}}.tar.gz
-7363ef795b6cce52e4fcfbd2a0dc127be94376f82bbb72d59a059b9e3b11aab6
+81333fe427f78d105aaa5d112a434ca931864b4a1411fabbb6746360ab5fb20c
 {% endblock %}
 
 {% block bld_libs %}

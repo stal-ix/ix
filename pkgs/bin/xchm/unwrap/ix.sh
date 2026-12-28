@@ -5,17 +5,17 @@ xCHM
 {% endblock %}
 
 {% block version %}
-1.40
+1.50
 {% endblock %}
 
 {% block fetch %}
 https://github.com/rzvncj/xCHM/archive/refs/tags/{{self.version().strip()}}.tar.gz
-b07e6459c90af4067d0c128cc86e8905c976b200e32cdb7cea64134609885ac3
+17839d6ef9575e8ca6fe3b30903a06242372fe9243edde9e2eac77633d6e5f0e
 {% endblock %}
 
 {%block bld_libs %}
 lib/c
-lib/chm
+lib/mspack
 lib/wx/widgets
 {% endblock %}
 

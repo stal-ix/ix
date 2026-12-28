@@ -5,12 +5,12 @@ rpm
 {% endblock %}
 
 {% block version %}
-6.1.0
+6.1.1
 {% endblock %}
 
 {% block fetch %}
 https://ftp.osuosl.org/pub/rpm/releases/rpm-{{self.version().strip() | field(0)}}.{{self.version().strip() | field(1)}}.x/rpm-{{self.version().strip()}}.tar.bz2
-f520810d27c74bf1c5d8b8885845c61e0c845f62d33e68b02e020633a8b62fe3
+9ae1074c9a2888d616b40ddbaa1477683914b76d05a02e9671f59b3e09b844ad
 https://github.com/rpm-software-management/rpmpgp_legacy/archive/30699f403450a8f076da450abb8301960d0cb441.tar.gz
 db6bbb7d8a5ee049b041c160e59326f4bf271aef31f0be4a91ae5ff844876476
 {% endblock %}

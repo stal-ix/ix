@@ -5,7 +5,7 @@ zellij
 {% endblock %}
 
 {% block version %}
-0.46.1
+0.46.2
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/zellij-org/zellij/archive/refs/tags/v{{self.version().strip()
 {% endblock %}
 
 {% block cargo_sha %}
-72f33122780177e44ce8c3947de53daefef598e431cf6aefea469ab821968f4b
+027876707cfe538c3b77f4a3fd2532c86488ec14ce691bc6baa86a41de3f67a8
 {% endblock %}
 
 {% block bld_libs %}
