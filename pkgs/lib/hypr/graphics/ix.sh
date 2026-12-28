@@ -5,12 +5,12 @@ hyprgraphics
 {% endblock %}
 
 {% block version %}
-0.8.0
+0.9.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/hyprwm/hyprgraphics/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-5e460b1d9750b5345d4a8510bcbe91c89d30489c7f8ca29787a980d88874cd91
+3767a6679f36b4c2ae5dacf42cf1f4d0cf9ba43752990ea15729461d141b9641
 {% endblock %}
 
 {% block lib_deps %}
