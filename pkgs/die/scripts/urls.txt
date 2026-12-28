@@ -4392,6 +4392,7 @@ https://github.com/jeaye/stdman/archive/refs/tags/2024.07.05.tar.gz
 https://github.com/jeaye/stdman/archive/refs/tags/2026.11.13.tar.gz
 https://github.com/jech/dht/archive/refs/tags/dht-0.27.tar.gz
 https://github.com/jech/dht/archive/refs/tags/dht-0.28.tar.gz
+https://github.com/jech/dht/archive/refs/tags/dht-0.29.tar.gz
 https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.18.tar.gz
 https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.19.tar.gz
 https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.20-RELEASE.tar.gz
