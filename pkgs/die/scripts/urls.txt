@@ -1712,6 +1712,7 @@ https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.34.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.34.1.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.34.2.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.35.0.tar.gz
+https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.35.1.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.4.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.5.0.tar.gz
 https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.5.1.tar.gz
