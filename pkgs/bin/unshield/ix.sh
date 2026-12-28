@@ -18,3 +18,7 @@ lib/c
 lib/z
 lib/openssl
 {% endblock %}
+
+{% block cmake_flags %}
+BUILD_STATIC=ON
+{% endblock %}
