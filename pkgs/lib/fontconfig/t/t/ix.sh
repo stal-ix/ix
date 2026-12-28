@@ -5,12 +5,12 @@ fontconfig
 {% endblock %}
 
 {% block version %}
-2.18.4
+2.19.0
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.freedesktop.org/fontconfig/fontconfig/-/archive/{{self.version().strip()}}/fontconfig-{{self.version().strip()}}.tar.bz2
-f10495c6d8cad87089b9bfa583491a7ef63180a7be19339e1f02c60c4f35a152
+9fe4b6893c600cae1e2e27feea8afd14a273f68f1a50c17db376a9314aeb2369
 {% endblock %}
 
 {% block bld_tool %}
