@@ -4292,6 +4292,7 @@ https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.302.tar.gz
 https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.310.tar.gz
 https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.312.tar.gz
 https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.318.tar.gz
+https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.322.tar.gz
 https://github.com/intel/intel-one-mono/releases/download/V1.2.1/otf.zip
 https://github.com/intel/intel-one-mono/releases/download/V1.4.0/otf.zip
 https://github.com/intel/libipt/archive/refs/tags/v2.0.6.tar.gz
