@@ -5,12 +5,12 @@ vkQuake
 {% endblock %}
 
 {% block version %}
-1.37.0
+1.38.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/Novum/vkQuake/archive/refs/tags/{{self.version().strip()}}.tar.gz
-955a7777ee9456973b1f3ea278d9f3b34538c788dc5938e42a734fad2e2d761a
+1293333ff0f12ad656a30dc4af1adb594f30a29a2fdf9b166fbbe408e8f0d5b7
 {% endblock %}
 
 {% block bld_libs %}
