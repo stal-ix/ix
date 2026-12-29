@@ -30,3 +30,9 @@ bin/scdoc
 {% block meson_flags %}
 svg-backend=nanosvg
 {% endblock %}
+
+{% block c_rename_symbol %}
+# foot also exports these generated tables when statically linked
+srgb_decode_8_to_16_table
+srgb_decode_8_to_8_table
+{% endblock %}
