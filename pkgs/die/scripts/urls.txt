@@ -2515,6 +2515,7 @@ https://github.com/YaLTeR/niri/archive/refs/tags/v25.05.tar.gz
 https://github.com/YaLTeR/niri/archive/refs/tags/v25.08.tar.gz
 https://github.com/YaLTeR/niri/archive/refs/tags/v25.11.tar.gz
 https://github.com/YaLTeR/niri/archive/refs/tags/v26.04.tar.gz
+https://github.com/YaLTeR/niri/archive/refs/tags/v26.12.tar.gz
 https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.12.2.tar.gz
 https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.12.3.tar.gz
 https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.12.4.tar.gz

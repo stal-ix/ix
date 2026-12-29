@@ -5,7 +5,7 @@ niri
 {% endblock %}
 
 {% block version %}
-26.04
+26.12
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/YaLTeR/niri/archive/refs/tags/v{{self.version().strip()}}.tar
 {% endblock %}
 
 {% block cargo_sha %}
-3a92792ea13febf0e6149890f504599a600497a2aa9b51242a85430e3400c31b
+f0f42ff920e4dec16826b969058e6f0905016f850a85d730c0a1ca53025d8b30
 {% endblock %}
 
 {% block lib_deps %}
