@@ -5,12 +5,12 @@ libatomic_ops
 {% endblock %}
 
 {% block version %}
-7.10.0
+7.10.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/ivmai/libatomic_ops/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-96443e58a6bb6c0ada61660ccb547254aaa97e44bceb10a340937f6ba3ba8243
+5882f1a3026cfdcdfcfc05ba4faf2e32b82faa923d963c77222b5056038ce47a
 {% endblock %}
 
 {% block lib_deps %}
