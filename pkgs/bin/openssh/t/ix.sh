@@ -1,7 +1,7 @@
 {% extends '//die/c/autorehell.sh' %}
 
 {% block version %}
-10.7p1
+10.7p2
 {% endblock %}
 
 {% block xver %}
@@ -14,7 +14,7 @@ openssh
 
 {% block fetch %}
 https://github.com/openssh/openssh-portable/archive/refs/tags/V_{{self.xver().strip()}}.tar.gz
-4623c1801019ccf1b6bcb85970eb774dbd76c39800af15aafa01dc377864acf0
+f6e889749ab641aa6b997a1a4f1ac284d82bee82df4cb1ecc6e298207155d5ea
 {% endblock %}
 
 {% block bld_libs %}
