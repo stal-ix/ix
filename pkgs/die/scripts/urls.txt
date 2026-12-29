@@ -2812,6 +2812,7 @@ https://github.com/axboe/liburing/archive/refs/tags/liburing-2.10.tar.gz
 https://github.com/axboe/liburing/archive/refs/tags/liburing-2.11.tar.gz
 https://github.com/axboe/liburing/archive/refs/tags/liburing-2.12.tar.gz
 https://github.com/axboe/liburing/archive/refs/tags/liburing-2.15.tar.gz
+https://github.com/axboe/liburing/archive/refs/tags/liburing-2.16.tar.gz
 https://github.com/axboe/liburing/archive/refs/tags/liburing-2.2.tar.gz
 https://github.com/axboe/liburing/archive/refs/tags/liburing-2.6.tar.gz
 https://github.com/axboe/liburing/archive/refs/tags/liburing-2.7.tar.gz
