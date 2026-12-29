@@ -1,7 +1,7 @@
 {% extends '//bin/sbcl/t/ix.sh' %}
 
 {% block version %}
-2.6.11
+2.7.0
 {% endblock %}
 
 {% block pkg_name %}
@@ -10,7 +10,7 @@ sbcl
 
 {% block fetch %}
 https://downloads.sourceforge.net/project/sbcl/sbcl/{{self.version().strip()}}/sbcl-{{self.version().strip()}}-source.tar.bz2
-198009fd584aa45e4a580d3f73957d50f549c4e9d98f51b08709d407ebbe634f
+e53a19dae911fd4071368b68701766cda4891c013fcbc1cc6ae0e72bc75a0d88
 {% endblock %}
 
 {% block bld_tool %}

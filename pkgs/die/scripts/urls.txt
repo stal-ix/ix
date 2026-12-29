@@ -925,6 +925,7 @@ https://downloads.sourceforge.net/project/sbcl/sbcl/2.6.10/sbcl-2.6.10-source.ta
 https://downloads.sourceforge.net/project/sbcl/sbcl/2.6.11/sbcl-2.6.11-source.tar.bz2
 https://downloads.sourceforge.net/project/sbcl/sbcl/2.6.8/sbcl-2.6.8-source.tar.bz2
 https://downloads.sourceforge.net/project/sbcl/sbcl/2.6.9/sbcl-2.6.9-source.tar.bz2
+https://downloads.sourceforge.net/project/sbcl/sbcl/2.7.0/sbcl-2.7.0-source.tar.bz2
 https://downloads.sourceforge.net/project/scons/scons/4.10.0/SCons-4.10.0.tar.gz
 https://downloads.sourceforge.net/project/scons/scons/4.10.1/SCons-4.10.1.tar.gz
 https://downloads.sourceforge.net/project/scons/scons/4.11.1/SCons-4.11.1.tar.gz
