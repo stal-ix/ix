@@ -15,6 +15,7 @@ https://github.com/Novum/vkQuake/archive/refs/tags/{{self.version().strip()}}.ta
 
 {% block bld_libs %}
 lib/c
+lib/curl
 lib/mad
 lib/opus
 lib/sdl/2
