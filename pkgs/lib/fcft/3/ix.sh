@@ -26,3 +26,7 @@ lib/fontconfig
 {% block bld_tool %}
 bin/scdoc
 {% endblock %}
+
+{% block meson_flags %}
+svg-backend=nanosvg
+{% endblock %}
