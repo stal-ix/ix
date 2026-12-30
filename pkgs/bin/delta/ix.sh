@@ -5,7 +5,7 @@ delta
 {% endblock %}
 
 {% block version %}
-0.26.0
+0.26.2
 {% endblock %}
 
 {% block cargo_url %}
@@ -13,7 +13,7 @@ https://github.com/dandavison/delta/archive/refs/tags/{{self.version().strip()}}
 {% endblock %}
 
 {% block cargo_sha %}
-2147ef6e452ad639fa5c59e9bf7890025d708b87ba6dde1e18f8cd63ab5469c3
+5b35e5098e5c28a173c756e43ead1cfdf6299292d49baccd01eeb48ded55ad30
 {% endblock %}
 
 {% block cargo_ver %}
