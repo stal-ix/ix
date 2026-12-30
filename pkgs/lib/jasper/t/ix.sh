@@ -5,12 +5,12 @@ jasper
 {% endblock %}
 
 {% block version %}
-4.3.0
+4.3.1
 {% endblock %}
 
 {% block fetch %}
 https://github.com/jasper-software/jasper/archive/refs/tags/version-{{self.version().strip()}}.tar.gz
-c76b4c08da4205476e3719a79540ac0408c35e5766121fa31041bcff4f05881b
+7024ef478b3fab60895e949205d0461521383279c99a1217ab89cdadfec33d0d
 {% endblock %}
 
 {% block lib_deps %}
