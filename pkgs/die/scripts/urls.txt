@@ -6867,6 +6867,7 @@ https://github.com/tmux/tmux/archive/refs/tags/3.5a.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.7c.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.8.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.8a.tar.gz
+https://github.com/tmux/tmux/archive/refs/tags/3.8b.tar.gz
 https://github.com/tmux/tmux/releases/download/3.3a/tmux-3.3a.tar.gz
 https://github.com/tmux/tmux/releases/download/3.4/tmux-3.4.tar.gz
 https://github.com/tmux/tmux/releases/download/3.5/tmux-3.5.tar.gz

@@ -1,7 +1,7 @@
 {% extends '//die/c/autorehell.sh' %}
 
 {% block version %}
-3.8a
+3.8b
 {% endblock %}
 
 {% block pkg_name %}
@@ -10,7 +10,7 @@ tmux
 
 {% block fetch %}
 https://github.com/tmux/tmux/archive/refs/tags/{{self.version().strip()}}.tar.gz
-89f808374732b8459d2adc03256c7020a8130c168c69d4fa22a57ce63442f8ad
+5a9ca193a76bb48cbd37266b2d3d6b34046cd87b577a7125a4a20bb325d6aebc
 {% endblock %}
 
 {% block bld_libs %}
