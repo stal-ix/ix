@@ -5,12 +5,12 @@ unshield
 {% endblock %}
 
 {% block version %}
-1.7.0
+1.8.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/twogood/unshield/archive/refs/tags/{{self.version().strip()}}.tar.gz
-50add1dd2a8889ff14fd56c2669e3ae3c7e51a10be64dfd086f375eae20600d2
+09de2a5ce990ea3df2f654e40c01420d043a5fab1c41abda0098d238b244c22b
 {% endblock %}
 
 {% block bld_libs %}
