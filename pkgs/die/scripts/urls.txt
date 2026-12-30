@@ -4038,6 +4038,7 @@ https://github.com/hluk/CopyQ/archive/refs/tags/v7.0.0.tar.gz
 https://github.com/hluk/CopyQ/archive/refs/tags/v7.1.0.tar.gz
 https://github.com/hluk/CopyQ/archive/refs/tags/v9.1.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.12.0.tar.gz
+https://github.com/homeport/dyff/archive/refs/tags/v1.13.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.9.4.tar.gz
 https://github.com/hoytech/lmdbxx/archive/refs/tags/1.0.0.tar.gz
 https://github.com/hoytech/lmdbxx/archive/refs/tags/1.0.2.tar.gz
