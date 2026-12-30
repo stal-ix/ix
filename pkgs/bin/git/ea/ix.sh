@@ -5,7 +5,7 @@ gitea
 {% endblock %}
 
 {% block version %}
-28.5.0
+29.0.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/go-gitea/gitea/archive/refs/tags/v{{self.version().strip()}}.
 {% endblock %}
 
 {% block go_sha %}
-957b4c0c94a7799b9e63ce21531799f5c52193464af3687011d5aef3419a7130
+a3f9d9b25dea8b2e75d4cc690500be77e9dd927a48a4017299a193a1ce0d3a9e
 {% endblock %}
 
 {% block go_tool %}

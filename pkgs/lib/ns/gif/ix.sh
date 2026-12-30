@@ -5,12 +5,12 @@ libnsgif
 {% endblock %}
 
 {% block version %}
-1.0.0
+1.0.1
 {% endblock %}
 
 {% block fetch %}
 https://download.netsurf-browser.org/libs/releases/libnsgif-{{self.version().strip()}}-src.tar.gz
-6014c842f61454d2f5a0f8243d7a8d7bde9b7da3ccfdca2d346c7c0b2c4c061b
+7a6a8451e2b48a13fce2d11c074821808f75f62cd1a99b0fb7cd7394966725e3
 {% endblock %}
 
 {% block bld_tool %}

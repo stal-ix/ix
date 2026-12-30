@@ -5,7 +5,7 @@ dnsproxy
 {% endblock %}
 
 {% block version %}
-0.87.1
+0.87.2
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/AdguardTeam/dnsproxy/archive/refs/tags/v{{self.version().stri
 {% endblock %}
 
 {% block go_sha %}
-e9a47d4e6128c86c89d190b1788e2577c70bb4239cf812b5ab2490674922f66b
+d9d98cc835cc3aa1ddb74aeec24b2cc0a89703d364097d8b1f2d3c55cee37b53
 {% endblock %}
 
 {% block go_tool %}

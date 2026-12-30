@@ -5,12 +5,12 @@ libksba
 {% endblock %}
 
 {% block version %}
-1.9.2
+1.9.3
 {% endblock %}
 
 {% block fetch %}
 https://www.gnupg.org/ftp/gcrypt/libksba/libksba-{{self.version().strip()}}.tar.bz2
-c7e7cf0fa8c556bcd80758bf2dc842bc023fd07461ea684789029db4252c1122
+56738cd7b2cf8f614dd3e6da5d54108b94c554d902054426ed479b92986c7217
 {% endblock %}
 
 {% block lib_deps %}

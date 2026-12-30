@@ -5,12 +5,12 @@ utfcpp
 {% endblock %}
 
 {% block version %}
-5.0.1
+5.0.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/nemtrif/utfcpp/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-e9f2bf7fa5f6a0729cbdb9084658951a05016962c223924b956b1f0f1f607942
+604220addebc0728d1b63b5c9669a8eaadecfc9a87dd2fb1766d90328cd634e8
 {% endblock %}
 
 {% block lib_deps %}

@@ -5,12 +5,12 @@ tomlplusplus
 {% endblock %}
 
 {% block version %}
-3.5.2
+3.5.3
 {% endblock %}
 
 {% block fetch %}
 https://github.com/marzer/tomlplusplus/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-d1fda591467cdf06f61ccf977cafca726c23a383445cbf3c41c1ba2457d6af17
+0ba539d97d351fb66484f8331ba5225706d4ec7060dfa544738efa2846675919
 {% endblock %}
 
 {% block lib_deps %}

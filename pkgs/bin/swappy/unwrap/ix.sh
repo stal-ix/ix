@@ -5,12 +5,12 @@ swappy
 {% endblock %}
 
 {% block version %}
-1.8.0
+1.9.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/jtheoof/swappy/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-11f5bedde6cce4db0d27eb7107d7ce46e20d021255450eeba2c2036e10570520
+658bed837bd83b70f4b2b8d5ececac0fc8697a32acb3e686ee8bd095f506b13b
 {% endblock %}
 
 {% block bld_libs %}

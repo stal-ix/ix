@@ -5,12 +5,12 @@ fcft
 {% endblock %}
 
 {% block version %}
-3.3.3
+3.4.1
 {% endblock %}
 
 {% block fetch %}
 https://codeberg.org/dnkl/fcft/archive/{{self.version().strip()}}.tar.gz
-c0d8d485b45b1af829f73101d6588f404a32bf3c7543236b1a4707d44be81b60
+fa3cb16c3e089f6fb2aa014d559a6af8e120651a5f25f48db3a73cbb1dd61bf8
 {% endblock %}
 
 {% block lib_deps %}
@@ -25,4 +25,14 @@ lib/fontconfig
 
 {% block bld_tool %}
 bin/scdoc
+{% endblock %}
+
+{% block meson_flags %}
+svg-backend=nanosvg
+{% endblock %}
+
+{% block c_rename_symbol %}
+# foot also exports these generated tables when statically linked
+srgb_decode_8_to_16_table
+srgb_decode_8_to_8_table
 {% endblock %}

@@ -1,7 +1,7 @@
 {% extends '//die/c/cmake.sh' %}
 
 {% block version %}
-1.18.0
+1.19.0
 {% endblock %}
 
 {% block pkg_name %}
@@ -10,7 +10,7 @@ doxygen
 
 {% block fetch %}
 https://github.com/doxygen/doxygen/archive/refs/tags/Release_{{self.version().strip().replace('.', '_')}}.tar.gz
-b32a3def78b0b75a2fd74ee6a63fb4a79cb6273fe31a570362e4e1871fa446da
+ee96512bf40caac55e7e98f68caa836d4a8b60fd91734287b2f6d12b4daf00a8
 {% endblock %}
 
 {% block bld_libs %}

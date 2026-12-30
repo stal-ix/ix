@@ -5,12 +5,12 @@ liburing
 {% endblock %}
 
 {% block version %}
-2.15
+2.16
 {% endblock %}
 
 {% block fetch %}
 https://github.com/axboe/liburing/archive/refs/tags/liburing-{{self.version().strip()}}.tar.gz
-8d052f2622dcb3678cbaee5ff582a87572672a6c0a56533cdda5b65cb636120a
+6120bdc3e5ee45ac05a55016355524c2532c3de9f62b945132b723ddf0d7604a
 {% endblock %}
 
 {% block lib_deps %}
