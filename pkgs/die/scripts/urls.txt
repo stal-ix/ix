@@ -3177,6 +3177,7 @@ https://github.com/dandavison/delta/archive/refs/tags/0.24.0.tar.gz
 https://github.com/dandavison/delta/archive/refs/tags/0.25.0.tar.gz
 https://github.com/dandavison/delta/archive/refs/tags/0.26.0.tar.gz
 https://github.com/dandavison/delta/archive/refs/tags/0.26.2.tar.gz
+https://github.com/dandavison/delta/archive/refs/tags/0.26.3.tar.gz
 https://github.com/darkhz/bluetuith/archive/refs/tags/v0.1.7.tar.gz
 https://github.com/darkhz/bluetuith/archive/refs/tags/v0.2.2.tar.gz
 https://github.com/darkhz/bluetuith/archive/refs/tags/v0.2.3.tar.gz
