@@ -5,12 +5,12 @@ tinyssh
 {% endblock %}
 
 {% block version %}
-20261101
+20261229
 {% endblock %}
 
 {% block fetch %}
 https://github.com/janmojzis/tinyssh/archive/refs/tags/{{self.version().strip()}}.tar.gz
-eb06d86c5858cfece45b9c02b7338ef0e24dfd84a39c1a963d461d022237f639
+db1f5594435cd1ffe3da454033b2314292913d852f92545e42868351197eac93
 {% endblock %}
 
 {% block bld_libs %}
