@@ -5,12 +5,12 @@ a52dec
 {% endblock %}
 
 {% block version %}
-0.8.0
+0.8.1
 {% endblock %}
 
 {% block fetch %}
 https://git.adelielinux.org/community/a52dec/-/archive/v{{self.version().strip()}}/a52dec-v{{self.version().strip()}}.tar.bz2
-d4f26685d32a8c85f86a5cb800554160fb85400298a0a27151c3d1e63a170943
+7dd15d5c538b3d75ad35ce4c36c693ac8024c9b78786640597a66783294e945d
 {% endblock %}
 
 {% block lib_deps %}

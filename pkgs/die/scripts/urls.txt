@@ -1358,6 +1358,7 @@ https://gameoftrees.org/releases/portable/got-portable-0.133.tar.gz
 https://gameoftrees.org/releases/portable/got-portable-0.92.tar.gz
 https://gameoftrees.org/releases/portable/got-portable-0.93.tar.gz
 https://git.adelielinux.org/community/a52dec/-/archive/v0.8.0/a52dec-v0.8.0.tar.bz2
+https://git.adelielinux.org/community/a52dec/-/archive/v0.8.1/a52dec-v0.8.1.tar.bz2
 https://git.alpinelinux.org/aports/plain/main/musl/getconf.c
 https://git.kernel.org/pub/scm/devel/pahole/pahole.git
 https://git.kernel.org/pub/scm/libs/libcap/libcap.git/snapshot/libcap-cap/v1.2.64.tar.gz
@@ -2416,6 +2417,7 @@ https://github.com/Syllo/nvtop/archive/refs/tags/3.2.0.tar.gz
 https://github.com/Syllo/nvtop/archive/refs/tags/3.3.2.tar.gz
 https://github.com/Syllo/nvtop/archive/refs/tags/3.4.0.tar.gz
 https://github.com/Syllo/nvtop/archive/refs/tags/4.0.0.tar.gz
+https://github.com/Syllo/nvtop/archive/refs/tags/4.1.0.tar.gz
 https://github.com/System64fumo/syshud/archive/734d632ca0665a288d1308f883d974462fa2d349.zip
 https://github.com/TartanLlama/expected/archive/refs/tags/v1.1.0.tar.gz
 https://github.com/TartanLlama/expected/archive/refs/tags/v1.2.0.tar.gz
@@ -3176,6 +3178,7 @@ https://github.com/dandavison/delta/archive/refs/tags/0.24.0.tar.gz
 https://github.com/dandavison/delta/archive/refs/tags/0.25.0.tar.gz
 https://github.com/dandavison/delta/archive/refs/tags/0.26.0.tar.gz
 https://github.com/dandavison/delta/archive/refs/tags/0.26.2.tar.gz
+https://github.com/dandavison/delta/archive/refs/tags/0.26.3.tar.gz
 https://github.com/darkhz/bluetuith/archive/refs/tags/v0.1.7.tar.gz
 https://github.com/darkhz/bluetuith/archive/refs/tags/v0.2.2.tar.gz
 https://github.com/darkhz/bluetuith/archive/refs/tags/v0.2.3.tar.gz
@@ -3560,6 +3563,7 @@ https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.70.0.tar.gz
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.71.0.tar.gz
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.72.0.tar.gz
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.73.1.tar.gz
+https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.74.0.tar.gz
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.8.10.tar.gz
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.8.2.tar.gz
 https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.8.3.tar.gz
@@ -4037,6 +4041,7 @@ https://github.com/hluk/CopyQ/archive/refs/tags/v7.0.0.tar.gz
 https://github.com/hluk/CopyQ/archive/refs/tags/v7.1.0.tar.gz
 https://github.com/hluk/CopyQ/archive/refs/tags/v9.1.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.12.0.tar.gz
+https://github.com/homeport/dyff/archive/refs/tags/v1.13.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.9.4.tar.gz
 https://github.com/hoytech/lmdbxx/archive/refs/tags/1.0.0.tar.gz
 https://github.com/hoytech/lmdbxx/archive/refs/tags/1.0.2.tar.gz
@@ -4310,6 +4315,8 @@ https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.318.tar.gz
 https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.322.tar.gz
 https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.330.tar.gz
 https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.334.tar.gz
+https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.342.tar.gz
+https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.346.tar.gz
 https://github.com/intel/intel-one-mono/releases/download/V1.2.1/otf.zip
 https://github.com/intel/intel-one-mono/releases/download/V1.4.0/otf.zip
 https://github.com/intel/libipt/archive/refs/tags/v2.0.6.tar.gz
@@ -4658,6 +4665,7 @@ https://github.com/kuroko-lang/kuroko/archive/refs/tags/v1.4.0.tar.gz
 https://github.com/l4l/yofi/archive/refs/tags/0.2.2.tar.gz
 https://github.com/labwc/labwc/archive/refs/tags/0.20.2.tar.gz
 https://github.com/labwc/labwc/archive/refs/tags/0.20.3.tar.gz
+https://github.com/labwc/labwc/archive/refs/tags/0.20.4.tar.gz
 https://github.com/labwc/labwc/archive/refs/tags/0.6.4.tar.gz
 https://github.com/labwc/labwc/archive/refs/tags/0.6.5.tar.gz
 https://github.com/labwc/labwc/archive/refs/tags/0.6.6.tar.gz
@@ -6863,6 +6871,7 @@ https://github.com/tmux/tmux/archive/refs/tags/3.5a.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.7c.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.8.tar.gz
 https://github.com/tmux/tmux/archive/refs/tags/3.8a.tar.gz
+https://github.com/tmux/tmux/archive/refs/tags/3.8b.tar.gz
 https://github.com/tmux/tmux/releases/download/3.3a/tmux-3.3a.tar.gz
 https://github.com/tmux/tmux/releases/download/3.4/tmux-3.4.tar.gz
 https://github.com/tmux/tmux/releases/download/3.5/tmux-3.5.tar.gz
@@ -6951,6 +6960,7 @@ https://github.com/tvrzna/emptty/archive/refs/tags/v0.16.1.tar.gz
 https://github.com/twogood/unshield/archive/refs/tags/1.6.0.tar.gz
 https://github.com/twogood/unshield/archive/refs/tags/1.6.2.tar.gz
 https://github.com/twogood/unshield/archive/refs/tags/1.7.0.tar.gz
+https://github.com/twogood/unshield/archive/refs/tags/1.8.0.tar.gz
 https://github.com/twvd/snow/archive/aa17746213d285e04251a4b904fab161a662d67f.zip
 https://github.com/tytso/e2fsprogs/archive/refs/tags/v1.46.6.tar.gz
 https://github.com/tytso/e2fsprogs/archive/refs/tags/v1.47.2.tar.gz
@@ -7185,6 +7195,7 @@ https://github.com/vim/vim/archive/refs/tags/v9.2.1590.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1600.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1611.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1622.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1629.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/1.3.1.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/2.0.0.tar.gz
 https://github.com/vmt/udis86/archive/refs/tags/v1.7.2.tar.gz

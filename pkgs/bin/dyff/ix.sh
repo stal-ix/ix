@@ -5,7 +5,7 @@ dyff
 {% endblock %}
 
 {% block version %}
-1.12.0
+1.13.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/homeport/dyff/archive/refs/tags/v{{self.version().strip()}}.t
 {% endblock %}
 
 {% block go_sha %}
-477846ee7bb3ce817b806e21788ad2090a74e1c93d2849a5cf51f888b0c2a398
+27508e57f99c096024fbd03d005584f12f42751392049c29d5252bb50b165fe7
 {% endblock %}
 
 {% block unpack %}
@@ -26,5 +26,5 @@ dyff
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/25
+bin/go/lang/27
 {% endblock %}
