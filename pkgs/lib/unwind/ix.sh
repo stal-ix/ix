@@ -5,12 +5,12 @@ libunwind
 {% endblock %}
 
 {% block version %}
-1.8.3
+1.8.4
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libunwind/libunwind/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-21b26bc75cd37b548d7952f2794cde711efa6c6151c4147cc3c52cfedbf11df4
+bd4e75ad86439426170637022cfcd0136e4935aac0b4c084f26756c56cfb9ab2
 {% endblock %}
 
 {# can not use full lib/c here, cause libc++-16 contains incompatible libunwind.h #}
