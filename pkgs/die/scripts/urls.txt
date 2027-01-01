@@ -6514,6 +6514,7 @@ https://github.com/simdjson/simdjson/archive/refs/tags/v5.4.0.tar.gz
 https://github.com/simdjson/simdjson/archive/refs/tags/v5.4.1.tar.gz
 https://github.com/simdjson/simdjson/archive/refs/tags/v5.5.0.tar.gz
 https://github.com/simdjson/simdjson/archive/refs/tags/v5.6.0.tar.gz
+https://github.com/simdjson/simdjson/archive/refs/tags/v5.6.1.tar.gz
 https://github.com/simdutf/simdutf/archive/refs/tags/v7.4.0.tar.gz
 https://github.com/simdutf/simdutf/archive/refs/tags/v7.5.0.tar.gz
 https://github.com/simdutf/simdutf/archive/refs/tags/v7.7.0.tar.gz
