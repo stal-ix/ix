@@ -17,7 +17,7 @@ https://github.com/ggreer/the_silver_searcher/archive/refs/tags/{{self.version()
 lib/c
 lib/z
 lib/xz
-lib/pcre
+lib/pcre/2
 {% endblock %}
 
 {% block c_flags %}
