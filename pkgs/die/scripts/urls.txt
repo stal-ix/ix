@@ -4980,6 +4980,7 @@ https://github.com/limine-bootloader/limine/releases/download/v12.11.0/limine-12
 https://github.com/limine-bootloader/limine/releases/download/v12.11.1/limine-12.11.1.tar.xz
 https://github.com/limine-bootloader/limine/releases/download/v12.11.3/limine-12.11.3.tar.xz
 https://github.com/limine-bootloader/limine/releases/download/v12.12.0/limine-12.12.0.tar.xz
+https://github.com/limine-bootloader/limine/releases/download/v12.13.0/limine-12.13.0.tar.xz
 https://github.com/limine-bootloader/limine/releases/download/v12.7.0/limine-12.7.0.tar.xz
 https://github.com/limine-bootloader/limine/releases/download/v12.8.0/limine-12.8.0.tar.xz
 https://github.com/limine-bootloader/limine/releases/download/v12.9.1/limine-12.9.1.tar.xz
