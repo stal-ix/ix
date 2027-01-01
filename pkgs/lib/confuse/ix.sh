@@ -5,12 +5,12 @@ libconfuse
 {% endblock %}
 
 {% block version %}
-3.4
+3.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libconfuse/libconfuse/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-be97bf64ab8052ef874e6c2cfabd2dacf7ad76575bb12c7c42df3fd23675d151
+6215f997d002f4e07430dcefad96727ae4f39e876ce197bde5c7bda8928817ba
 {% endblock %}
 
 {% block lib_deps %}
