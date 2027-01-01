@@ -9199,6 +9199,7 @@ https://www.x.org/releases/individual/proto/xorgproto-2023.2.tar.xz
 https://www.x.org/releases/individual/proto/xorgproto-2024.1.tar.xz
 https://www.x.org/releases/individual/proto/xorgproto-2025.1.tar.xz
 https://www.x.org/releases/individual/proto/xorgproto-2026.1.tar.xz
+https://www.x.org/releases/individual/proto/xorgproto-2026.2.tar.xz
 https://www.zsh.org/pub/zsh-5.9.2.tar.xz
 https://www.zsh.org/pub/zsh-5.9.3.tar.xz
 https://www.zsh.org/pub/zsh-5.9.tar.xz
