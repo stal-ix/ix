@@ -5,12 +5,12 @@ dosbox-x
 {% endblock %}
 
 {% block version %}
-2026.12.01
+2027.01.01
 {% endblock %}
 
 {% block fetch %}
 https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v{{self.version().strip()}}.tar.gz
-992444184a171980e7d9b729a6446bacd1ad42003f0314c18587c1fabf6007fe
+8295ef9e88ef92d6bcacb90fcb8ce38ca1b1ff6385c026be7e892919d4aca05b
 {% endblock %}
 
 {% block bld_libs %}
