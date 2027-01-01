@@ -14,6 +14,7 @@ lib/ffmpeg/9
 lib/openssl/4
 lib/mbedtls/4
 lib/glaze/9
+lib/glaze/10
 lib/boost/90
 lib/mimalloc/3
 lib/gperftools/19

@@ -5,12 +5,12 @@ SPIRV-LLVM-Translator
 {% endblock %}
 
 {% block version %}
-23.1.4
+23.1.5
 {% endblock %}
 
 {% block fetch %}
 https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-8fdf6e9f1991b883af31e7592bb535f7191a1f24438ad8b833099a0989725e86
+0cc0713460a560a8a3504a54eeb50c2816c8a75e4d267357c4411d52f9f12612
 {% endblock %}
 
 {% block lib_deps %}

@@ -5,12 +5,12 @@ weechat
 {% endblock %}
 
 {% block version %}
-4.10.6
+4.10.7
 {% endblock %}
 
 {% block fetch %}
 https://github.com/weechat/weechat/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-b7a9a6edaa3c1076233c3f50d15d3f1a25467410f55e78554495c8df5668eb79
+6ca5eae0bbb79bf648f2e9c6dbf35f45e1de3d1bbbb8e0f9e5224c8831b57f85
 {% endblock %}
 
 {% block bld_libs %}
