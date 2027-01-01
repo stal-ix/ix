@@ -5,7 +5,7 @@ gojq
 {% endblock %}
 
 {% block version %}
-0.12.21
+0.12.22
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/itchyny/gojq/archive/refs/tags/v{{self.version().strip()}}.ta
 {% endblock %}
 
 {% block go_sha %}
-939abd493e4e3c3c58c3877683c29897cbd7ca915677d8296cf096626e1ff496
+8b1e6f4630d8471a70d8c650c58bd10b1552d19bcb12b4bf33bf0a7b7bd58002
 {% endblock %}
 
 {% block unpack %}
