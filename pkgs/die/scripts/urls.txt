@@ -1359,6 +1359,7 @@ https://gameoftrees.org/releases/portable/got-portable-0.92.tar.gz
 https://gameoftrees.org/releases/portable/got-portable-0.93.tar.gz
 https://git.adelielinux.org/community/a52dec/-/archive/v0.8.0/a52dec-v0.8.0.tar.bz2
 https://git.adelielinux.org/community/a52dec/-/archive/v0.8.1/a52dec-v0.8.1.tar.bz2
+https://git.adelielinux.org/community/a52dec/-/archive/v0.8.2/a52dec-v0.8.2.tar.bz2
 https://git.alpinelinux.org/aports/plain/main/musl/getconf.c
 https://git.kernel.org/pub/scm/devel/pahole/pahole.git
 https://git.kernel.org/pub/scm/libs/libcap/libcap.git/snapshot/libcap-cap/v1.2.64.tar.gz
@@ -2680,6 +2681,7 @@ https://github.com/apernet/hysteria/archive/refs/tags/app/v2.12.3.tar.gz
 https://github.com/apernet/hysteria/archive/refs/tags/app/v2.13.0.tar.gz
 https://github.com/apernet/hysteria/archive/refs/tags/app/v2.14.0.tar.gz
 https://github.com/apernet/hysteria/archive/refs/tags/app/v2.14.1.tar.gz
+https://github.com/apernet/hysteria/archive/refs/tags/app/v2.14.2.tar.gz
 https://github.com/apernet/hysteria/archive/refs/tags/app/v2.2.0.tar.gz
 https://github.com/apernet/hysteria/archive/refs/tags/app/v2.2.1.tar.gz
 https://github.com/apernet/hysteria/archive/refs/tags/app/v2.2.3.tar.gz
@@ -4048,6 +4050,7 @@ https://github.com/hluk/CopyQ/archive/refs/tags/v9.1.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.12.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.13.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.13.1.tar.gz
+https://github.com/homeport/dyff/archive/refs/tags/v1.14.0.tar.gz
 https://github.com/homeport/dyff/archive/refs/tags/v1.9.4.tar.gz
 https://github.com/hoytech/lmdbxx/archive/refs/tags/1.0.0.tar.gz
 https://github.com/hoytech/lmdbxx/archive/refs/tags/1.0.2.tar.gz
@@ -4541,6 +4544,7 @@ https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2026.01.0
 https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2026.08.31.tar.gz
 https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2026.10.01.tar.gz
 https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2026.12.01.tar.gz
+https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2027.01.01.tar.gz
 https://github.com/joseluisq/macosx-sdks/releases/download/15.5/MacOSX15.5.sdk.tar.xz
 https://github.com/josuttis/jthread/archive/0fa8d394254886c555d6faccd0a3de819b7d47f8.tar.gz
 https://github.com/jovanlanik/gtklock/archive/refs/tags/v2.0.1.tar.gz
@@ -4767,6 +4771,7 @@ https://github.com/libcgroup/libcgroup/releases/download/v2.0.2/libcgroup-2.0.2.
 https://github.com/libcgroup/libcgroup/releases/download/v2.0.3/libcgroup-2.0.3.tar.gz
 https://github.com/libconfuse/libconfuse/archive/refs/tags/v3.3.tar.gz
 https://github.com/libconfuse/libconfuse/archive/refs/tags/v3.4.tar.gz
+https://github.com/libconfuse/libconfuse/archive/refs/tags/v3.5.tar.gz
 https://github.com/libcxxrt/libcxxrt/archive/fd484be8d1e94a1fcf6bc5c67e5c07b65ada19b6.tar.gz
 https://github.com/libevent/libevent/archive/refs/tags/release-2.1.12-stable.tar.gz
 https://github.com/libevent/libevent/archive/refs/tags/release-2.1.13-stable.tar.gz
@@ -4953,6 +4958,7 @@ https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.0.tar.gz
 https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.2.tar.gz
 https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.3.tar.gz
+https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.4.tar.gz
 https://github.com/libusb/hidapi/archive/refs/tags/hidapi-0.14.0.tar.gz
 https://github.com/libusb/hidapi/archive/refs/tags/hidapi-0.15.0.tar.gz
 https://github.com/libusb/hidapi/archive/refs/tags/hidapi-0.16.0.tar.gz
@@ -5920,6 +5926,7 @@ https://github.com/projectdiscovery/httpx/archive/refs/tags/v1.13.0.tar.gz
 https://github.com/projectdiscovery/httpx/archive/refs/tags/v1.13.1.tar.gz
 https://github.com/projectdiscovery/httpx/archive/refs/tags/v1.9.0.tar.gz
 https://github.com/projectdiscovery/nuclei/archive/refs/tags/v3.11.1.tar.gz
+https://github.com/projectdiscovery/nuclei/archive/refs/tags/v3.12.0.tar.gz
 https://github.com/projectdiscovery/nuclei/archive/refs/tags/v3.7.1.tar.gz
 https://github.com/prometheus/node_exporter/archive/refs/tags/v1.10.2.tar.gz
 https://github.com/prometheus/node_exporter/archive/refs/tags/v1.12.1.tar.gz
@@ -6319,6 +6326,7 @@ https://github.com/rrthomas/libpaper/releases/download/v2.3.1/libpaper-2.3.1.tar
 https://github.com/rs/curlie/archive/refs/tags/v1.6.9.tar.gz
 https://github.com/rs/curlie/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/rs/curlie/archive/refs/tags/v1.8.2.tar.gz
+https://github.com/rs/curlie/archive/refs/tags/v1.9.0.tar.gz
 https://github.com/rsms/inter/releases/download/v3.19/Inter-3.19.zip
 https://github.com/rsms/inter/releases/download/v4.0/Inter-4.0.zip
 https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
@@ -6845,6 +6853,7 @@ https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.3.tar.gz
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.4.tar.gz
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.5.tar.gz
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.6.tar.gz
+https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.7.tar.gz
 https://github.com/tetratelabs/wazero/archive/refs/tags/v1.10.0.tar.gz
 https://github.com/tetratelabs/wazero/archive/refs/tags/v1.10.1.tar.gz
 https://github.com/tetratelabs/wazero/archive/refs/tags/v1.12.0.tar.gz
@@ -7209,6 +7218,7 @@ https://github.com/vim/vim/archive/refs/tags/v9.2.1622.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1629.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1638.tar.gz
 https://github.com/vim/vim/archive/refs/tags/v9.2.1646.tar.gz
+https://github.com/vim/vim/archive/refs/tags/v9.2.1653.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/1.3.1.tar.gz
 https://github.com/vmatare/thinkfan/archive/refs/tags/2.0.0.tar.gz
 https://github.com/vmt/udis86/archive/refs/tags/v1.7.2.tar.gz
@@ -7714,6 +7724,7 @@ https://gitlab.freedesktop.org/serebit/waycheck/-/archive/v1.7.0/waycheck-v1.7.0
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.7.0/libslirp-v4.7.0.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.0/libslirp-v4.9.0.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.1/libslirp-v4.9.1.tar.bz2
+https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.10/libslirp-v4.9.10.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.4/libslirp-v4.9.4.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.5/libslirp-v4.9.5.tar.bz2
 https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.6/libslirp-v4.9.6.tar.bz2

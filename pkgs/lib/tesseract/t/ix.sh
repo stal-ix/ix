@@ -5,12 +5,12 @@ tesseract
 {% endblock %}
 
 {% block version %}
-5.5.6
+5.5.7
 {% endblock %}
 
 {% block fetch %}
 https://github.com/tesseract-ocr/tesseract/archive/refs/tags/{{self.version().strip()}}.tar.gz
-0344a7f4dee60cb59aa3898537db71e704657e7ed5d1ab3d4abf21f15c8a6cdd
+0894a9a2082a6053a765843bf99802536e3640c8cc859711ae5d4c51bc0b821e
 {% endblock %}
 
 {% block lib_deps %}

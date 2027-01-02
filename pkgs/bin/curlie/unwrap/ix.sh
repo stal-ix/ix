@@ -5,7 +5,7 @@ curlie
 {% endblock %}
 
 {% block version %}
-1.8.2
+1.9.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/rs/curlie/archive/refs/tags/v{{self.version().strip()}}.tar.g
 {% endblock %}
 
 {% block go_sha %}
-9e36af1f7f963d06b31ec743c73fb9b592e6a79f9bc29f85e4ad447b615309c5
+70581008de1b104fd209e93098bae16e27c68793f384c2de24b65bad3ceb382f
 {% endblock %}
 
 {% block go_bins %}
@@ -21,5 +21,5 @@ curlie
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/24
+bin/go/lang/27
 {% endblock %}

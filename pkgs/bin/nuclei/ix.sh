@@ -5,7 +5,7 @@ nuclei
 {% endblock %}
 
 {% block version %}
-3.11.1
+3.12.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,11 +13,15 @@ https://github.com/projectdiscovery/nuclei/archive/refs/tags/v{{self.version().s
 {% endblock %}
 
 {% block go_sha %}
-e4285ba07e168a2b2ec5f427b7199cd403adbeca692fbe51565e450b2a66743a
+1efd5e2e9cbd183b8010454a024cf29a5689659450ee6e38458acdfa040088ef
 {% endblock %}
 
 {% block unpack %}
 {{super()}}
+# goimpacket uses struct timeval in its CGo preamble without the
+# header that defines it on musl.
+sed -e '/#include <sys\/socket.h>/a #include <sys/time.h>' \
+    -i vendor/github.com/projectdiscovery/goimpacket/pkg/transport/direct_libc.go
 cd cmd/nuclei
 {% endblock %}
 
@@ -26,5 +30,5 @@ nuclei
 {% endblock %}
 
 {% block go_tool %}
-bin/go/lang/26
+bin/go/lang/27
 {% endblock %}

@@ -5,7 +5,7 @@ dyff
 {% endblock %}
 
 {% block version %}
-1.13.1
+1.14.0
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/homeport/dyff/archive/refs/tags/v{{self.version().strip()}}.t
 {% endblock %}
 
 {% block go_sha %}
-a61aa7f637208685247d8822e845cf89e02a4bc7e9fafe410dbe4f156f100723
+9ef5746c26f369e7b947c2d2367e956ab1790ad058251538573744fecb296e1f
 {% endblock %}
 
 {% block unpack %}
