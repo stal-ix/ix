@@ -6325,6 +6325,7 @@ https://github.com/rrthomas/libpaper/releases/download/v2.3.1/libpaper-2.3.1.tar
 https://github.com/rs/curlie/archive/refs/tags/v1.6.9.tar.gz
 https://github.com/rs/curlie/archive/refs/tags/v1.8.1.tar.gz
 https://github.com/rs/curlie/archive/refs/tags/v1.8.2.tar.gz
+https://github.com/rs/curlie/archive/refs/tags/v1.9.0.tar.gz
 https://github.com/rsms/inter/releases/download/v3.19/Inter-3.19.zip
 https://github.com/rsms/inter/releases/download/v4.0/Inter-4.0.zip
 https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
